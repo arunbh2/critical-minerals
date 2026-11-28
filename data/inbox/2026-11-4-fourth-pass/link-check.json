@@ -42,7 +42,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:35:19.126Z"
     },
     {
       "source": "northernminer-gcmo-2025",
@@ -63,7 +64,8 @@
             "2024"
           ]
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:35:19.126Z"
     },
     {
       "source": "iea-gcmo-2025-overview",
@@ -145,7 +147,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:35:19.126Z"
     },
     {
       "source": "iea-gcmo-2026",
@@ -223,7 +226,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:35:19.126Z"
     },
     {
       "source": "invezz-cm-2023",
@@ -306,7 +310,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:35:19.126Z"
     },
     {
       "source": "prs-mmdr-2023",
@@ -327,7 +332,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:35:19.126Z"
     },
     {
       "source": "iea-policy-mmdr-2023",
@@ -392,7 +398,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:35:19.126Z"
     },
     {
       "source": "pib-bwmr-2022",
@@ -472,7 +479,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:35:19.126Z"
     },
     {
       "source": "iea-policy-indonesia-nickel",
@@ -510,7 +518,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:35:19.126Z"
     },
     {
       "source": "nrf-nickel-regulation",
@@ -553,7 +562,8 @@
             "death toll"
           ]
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:35:19.126Z"
     },
     {
       "source": "jakpost-morowali-2023-12-27",
@@ -576,7 +586,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:35:19.126Z"
     },
     {
       "source": "bhrrc-morowali-2023",
@@ -620,7 +631,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:35:19.126Z"
     },
     {
       "source": "usgs-mcs-2025",
@@ -642,7 +654,8 @@
             "290,000"
           ]
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:35:19.126Z"
     },
     {
       "source": "iea-policy-drc-cobalt",
@@ -684,7 +697,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:35:19.126Z"
     },
     {
       "source": "mw-drc-quotas-2025",
@@ -761,7 +775,8 @@
             "yttrium"
           ]
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:35:19.126Z"
     },
     {
       "source": "csis-ree-2025",
@@ -774,8 +789,7 @@
       "checks": [
         {
           "claim": "c-china-ree-2025",
-          "found": [],
-          "missing": [
+          "found": [
             "samarium",
             "gadolinium",
             "terbium",
@@ -785,9 +799,12 @@
             "yttrium",
             "april",
             "2025"
-          ]
+          ],
+          "missing": []
         }
-      ]
+      ],
+      "carriedForwardFrom": "2026-11-21T19:05:36.409Z",
+      "lastReadAt": "2026-11-21T19:05:36.409Z"
     },
     {
       "source": "council-crma",
@@ -831,7 +848,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:35:19.126Z"
     },
     {
       "source": "te-crma-2024",
@@ -875,7 +893,8 @@
             "13 strategic projects | 13 overseas | 13 projects | 13 new"
           ]
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:35:19.126Z"
     },
     {
       "source": "nsenergy-eu-13-2025",
@@ -896,7 +915,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:35:19.126Z"
     },
     {
       "source": "spg-eu-13-projects",
@@ -930,8 +950,7 @@
       "checks": [
         {
           "claim": "c-eu-batteries",
-          "found": [],
-          "missing": [
+          "found": [
             "50%",
             "80%",
             "90%",
@@ -942,9 +961,12 @@
             "2027",
             "2031",
             "passport"
-          ]
+          ],
+          "missing": []
         }
-      ]
+      ],
+      "carriedForwardFrom": "2026-11-21T19:05:36.409Z",
+      "lastReadAt": "2026-11-21T19:05:36.409Z"
     },
     {
       "source": "erp-batteries-2023",
@@ -972,7 +994,8 @@
             "85%"
           ]
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:35:19.126Z"
     },
     {
       "source": "fieldfisher-batteries",
@@ -1020,7 +1043,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:35:19.126Z"
     },
     {
       "source": "iisd-un-panel-2024",
@@ -1054,14 +1078,17 @@
       "checks": [
         {
           "claim": "c-jetp-indonesia",
-          "found": [],
+          "found": [
+            "20bn | 20 billion"
+          ],
           "missing": [
             "just energy transition partnership",
-            "20bn | 20 billion",
             "comprehensive investment and policy plan"
           ]
         }
-      ]
+      ],
+      "carriedForwardFrom": "2026-11-21T19:05:36.409Z",
+      "lastReadAt": "2026-11-21T19:05:36.409Z"
     },
     {
       "source": "eeas-jetp-cipp",
@@ -1081,7 +1108,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:35:19.126Z"
     },
     {
       "source": "miningcom-csm-2019",
@@ -1103,7 +1131,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:35:19.126Z"
     },
     {
       "source": "wb-csm",
@@ -1126,7 +1155,8 @@
             "german government"
           ]
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:35:19.126Z"
     }
   ]
 }

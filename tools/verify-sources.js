@@ -4,7 +4,8 @@
 // so it runs in the source-verification workflow. Opening a page is not evidence:
 // only found terms count.
 import { readJson, writeJson, batchName, normalise } from './research-lib.js';
-import { fetchText, findTerm } from './fetch-lib.js';
+import { fetchText, findTerm, carryForward } from './fetch-lib.js';
+import { exists } from './research-lib.js';
 
 const batch = batchName(process.argv[2]);
 const { sources } = readJson(`data/inbox/${batch}/sources.json`);
@@ -31,6 +32,11 @@ for (const s of sources) {
   console.log(`${String(r.status).padStart(3)} ${norm.length.toString().padStart(7)} chars  ${s.id}${r.error ? `  (${r.error})` : ''}`);
 }
 const checkedAt = new Date().toISOString();
-writeJson(`data/inbox/${batch}/link-check.json`, { batch, checkedAt, results });
-writeJson(`data/inbox/${batch}/excerpts.json`, { batch, checkedAt, note: 'Short excerpts (about 180 characters) around each found term, kept as evidence. Not for republication.', excerpts });
+const prevCheck = exists(`data/inbox/${batch}/link-check.json`) ? readJson(`data/inbox/${batch}/link-check.json`) : null;
+const prevEx = exists(`data/inbox/${batch}/excerpts.json`) ? readJson(`data/inbox/${batch}/excerpts.json`).excerpts : [];
+const merged = carryForward(prevCheck, { batch, checkedAt, results });
+const carried = new Set(merged.results.filter((r) => r.carriedForwardFrom).map((r) => r.source));
+writeJson(`data/inbox/${batch}/link-check.json`, merged);
+writeJson(`data/inbox/${batch}/excerpts.json`, { batch, checkedAt, note: 'Short excerpts (about 180 characters) around each found term, kept as evidence. Not for republication. Excerpts for sources that could not be read this run are carried forward from their last successful reading.', excerpts: [...excerpts, ...prevEx.filter((e) => carried.has(e.source))] });
+if (carried.size) console.log(`Carried forward the last successful reading for ${carried.size} unreadable source(s): ${[...carried].join(', ')}`);
 console.log(`Checked ${results.length} sources.`);

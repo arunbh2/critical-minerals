@@ -77,7 +77,8 @@
             "90%"
           ]
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:34:55.034Z"
     },
     {
       "source": "northernminer-gcmo-2025",
@@ -116,7 +117,8 @@
             "graphite"
           ]
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:34:55.034Z"
     },
     {
       "source": "iea-news-2026",
@@ -154,7 +156,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:34:55.034Z"
     },
     {
       "source": "iea-policy-indonesia-nickel",
@@ -192,7 +195,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:34:55.034Z"
     },
     {
       "source": "nrf-nickel-regulation",
@@ -231,7 +235,8 @@
             "60% | 62% | 61.6% | 60.2%"
           ]
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:34:55.034Z"
     },
     {
       "source": "nasdaq-nickel-producers",
@@ -309,7 +314,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:34:55.034Z"
     },
     {
       "source": "mw-drc-quotas-2025",
@@ -392,7 +398,8 @@
             "65%"
           ]
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:34:55.034Z"
     },
     {
       "source": "te-crma-2024",
@@ -433,7 +440,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:34:55.034Z"
     },
     {
       "source": "nsenergy-eu-13-2025",
@@ -453,7 +461,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:34:55.034Z"
     },
     {
       "source": "spg-eu-13-projects",
@@ -486,17 +495,19 @@
       "checks": [
         {
           "claim": "c-eu-batteries",
-          "found": [],
-          "missing": [
+          "found": [
             "50%",
             "80%",
             "16%",
             "6%",
             "85%",
             "passport"
-          ]
+          ],
+          "missing": []
         }
-      ]
+      ],
+      "carriedForwardFrom": "2026-11-21T19:05:14.442Z",
+      "lastReadAt": "2026-11-21T19:05:14.442Z"
     },
     {
       "source": "erp-batteries-2023",
@@ -520,7 +531,8 @@
             "85%"
           ]
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:34:55.034Z"
     },
     {
       "source": "fieldfisher-batteries",
@@ -619,7 +631,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:34:55.034Z"
     },
     {
       "source": "miningcom-csm-2019",
@@ -640,7 +653,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:34:55.034Z"
     },
     {
       "source": "wb-csm",
@@ -662,7 +676,8 @@
             "50m | 50 million"
           ]
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:34:55.034Z"
     }
   ]
 }

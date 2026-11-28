@@ -604,11 +604,12 @@
       "csis-ree-2025",
       "orf-china-controls"
     ],
-    "verification": "not-verified",
+    "verification": "secondary",
     "asOf": "April 2025",
     "checkedAt": "2026-11-28",
     "batch": "2026-11-4-fourth-pass",
     "evidenceSources": [
+      "csis-ree-2025",
       "orf-china-controls"
     ],
     "kind": "reported-fact",
@@ -711,11 +712,12 @@
       "erp-batteries-2023",
       "fieldfisher-batteries"
     ],
-    "verification": "not-verified",
+    "verification": "original-checked",
     "asOf": "Regulation (EU) 2023/1542, as summarised",
     "checkedAt": "2026-11-28",
     "batch": "2026-11-4-fourth-pass",
     "evidenceSources": [
+      "eurlex-batteries",
       "erp-batteries-2023"
     ],
     "kind": "reported-fact",
@@ -788,7 +790,8 @@
     "checkedAt": "2026-11-28",
     "batch": "2026-11-4-fourth-pass",
     "evidenceSources": [
-      "eeas-jetp-cipp"
+      "eeas-jetp-cipp",
+      "chn-jetp-2022"
     ],
     "kind": "reported-fact",
     "review": {

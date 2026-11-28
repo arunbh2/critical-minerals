@@ -1,6 +1,6 @@
 {
   "batch": "2026-11-4-fourth-pass",
-  "gatedAt": "2026-11-28T06:35:19.286Z",
+  "gatedAt": "2026-11-28T06:41:26.455Z",
   "checkedAt": "2026-11-28T06:35:19.126Z",
   "results": [
     {
@@ -389,58 +389,66 @@
     },
     {
       "claim": "c-china-ree-2025",
-      "status": "not-verified",
+      "status": "secondary",
       "terms": [
         {
           "term": "samarium",
-          "foundIn": []
+          "foundIn": [
+            "csis-ree-2025"
+          ]
         },
         {
           "term": "gadolinium",
-          "foundIn": []
+          "foundIn": [
+            "csis-ree-2025"
+          ]
         },
         {
           "term": "terbium",
-          "foundIn": []
+          "foundIn": [
+            "csis-ree-2025"
+          ]
         },
         {
           "term": "dysprosium",
-          "foundIn": []
+          "foundIn": [
+            "csis-ree-2025"
+          ]
         },
         {
           "term": "lutetium",
-          "foundIn": []
+          "foundIn": [
+            "csis-ree-2025"
+          ]
         },
         {
           "term": "scandium",
-          "foundIn": []
+          "foundIn": [
+            "csis-ree-2025"
+          ]
         },
         {
           "term": "yttrium",
-          "foundIn": []
+          "foundIn": [
+            "csis-ree-2025"
+          ]
         },
         {
           "term": "april",
           "foundIn": [
-            "orf-china-controls"
+            "orf-china-controls",
+            "csis-ree-2025"
           ]
         },
         {
           "term": "2025",
           "foundIn": [
-            "orf-china-controls"
+            "orf-china-controls",
+            "csis-ree-2025"
           ]
         }
       ],
-      "missing": [
-        "samarium",
-        "gadolinium",
-        "terbium",
-        "dysprosium",
-        "lutetium",
-        "scandium",
-        "yttrium"
-      ]
+      "missing": []
     },
     {
       "claim": "c-eu-crma",
@@ -515,68 +523,77 @@
     },
     {
       "claim": "c-eu-batteries",
-      "status": "not-verified",
+      "status": "original-checked",
       "terms": [
         {
           "term": "50%",
           "foundIn": [
+            "eurlex-batteries",
             "erp-batteries-2023"
           ]
         },
         {
           "term": "80%",
           "foundIn": [
+            "eurlex-batteries",
             "erp-batteries-2023"
           ]
         },
         {
           "term": "90%",
           "foundIn": [
+            "eurlex-batteries",
             "erp-batteries-2023"
           ]
         },
         {
           "term": "95%",
           "foundIn": [
+            "eurlex-batteries",
             "erp-batteries-2023"
           ]
         },
         {
           "term": "16%",
-          "foundIn": []
+          "foundIn": [
+            "eurlex-batteries"
+          ]
         },
         {
           "term": "6%",
-          "foundIn": []
+          "foundIn": [
+            "eurlex-batteries"
+          ]
         },
         {
           "term": "85%",
-          "foundIn": []
+          "foundIn": [
+            "eurlex-batteries"
+          ]
         },
         {
           "term": "2027",
           "foundIn": [
+            "eurlex-batteries",
             "erp-batteries-2023"
           ]
         },
         {
           "term": "2031",
           "foundIn": [
+            "eurlex-batteries",
             "erp-batteries-2023"
           ]
         },
         {
           "term": "passport",
           "foundIn": [
+            "eurlex-batteries",
             "erp-batteries-2023"
           ]
         }
       ],
-      "missing": [
-        "16%",
-        "6%",
-        "85%"
-      ]
+      "missing": []
     },
     {
       "claim": "c-un-panel-2024",
@@ -622,6 +639,7 @@
         {
           "term": "20bn | 20 billion",
           "foundIn": [
+            "chn-jetp-2022",
             "eeas-jetp-cipp"
           ]
         },

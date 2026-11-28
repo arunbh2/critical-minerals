@@ -1,6 +1,6 @@
 # Research ledger: 2026-11-3-third-pass
 
-Sources fetched: 2026-11-28T06:34:57.604Z. Gate run: 2026-11-28T06:34:57.635Z.
+Sources fetched: 2026-11-28T06:34:57.604Z. Gate run: 2026-11-28T06:41:26.325Z.
 
 ## Passage located (2)
 
@@ -14,6 +14,6 @@ Sources fetched: 2026-11-28T06:34:57.604Z. Gate run: 2026-11-28T06:34:57.635Z.
 
 ## Sources that could not be read
 
-- rs-dmf-2024: HTTP 0 (fetch failed), 0 characters extracted. https://rsdebate.nic.in/bitstream/123456789/752721/1/PQ_266_16122024_U2348_p513_p513.pdf
-- mw-eu-47-projects: HTTP 403, 0 characters extracted. https://www.miningweekly.com/article/eu-designates-47-strategic-raw-materials-projects-to-strengthen-supply-chain-2025-03-26
-- spg-eu-13-projects: HTTP 403, 0 characters extracted. https://www.spglobal.com/commodity-insights/en/news-research/latest-news/metals/060425-eu-identifies-13-new-strategic-critical-mineral-projects-located-outside-bloc
+- rs-dmf-2024: HTTP 0 (fetch failed), 0 characters extracted. No earlier reading to carry forward. https://rsdebate.nic.in/bitstream/123456789/752721/1/PQ_266_16122024_U2348_p513_p513.pdf
+- mw-eu-47-projects: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.miningweekly.com/article/eu-designates-47-strategic-raw-materials-projects-to-strengthen-supply-chain-2025-03-26
+- spg-eu-13-projects: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.spglobal.com/commodity-insights/en/news-research/latest-news/metals/060425-eu-identifies-13-new-strategic-critical-mineral-projects-located-outside-bloc

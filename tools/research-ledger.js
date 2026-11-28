@@ -29,7 +29,7 @@ if (exists(`research/${batch}/review.json`)) {
 L.push('', '## Sources that could not be read', '');
 const unread = check.results.filter((r) => r.status !== 200 || r.textLength < 200);
 if (!unread.length) L.push('- None.');
-for (const r of unread) L.push(`- ${r.source}: HTTP ${r.status}${r.error ? ` (${r.error})` : ''}, ${r.textLength} characters extracted. ${r.url}`);
+for (const r of unread) L.push(`- ${r.source}: HTTP ${r.status}${r.error ? ` (${r.error})` : ''}, ${r.textLength} characters extracted. ${r.carriedForwardFrom ? `Last successful reading (${r.carriedForwardFrom.slice(0, 10)}) carried forward; an access failure is not evidence that the passage has gone.` : r.carryForwardExpired ? `Not read successfully since ${r.carryForwardExpired.slice(0, 10)}; carry-forward limit passed.` : 'No earlier reading to carry forward.'} ${r.url}`);
 if (notes.heldBack?.length) { L.push('', '## Editorial holds', ''); for (const n of notes.heldBack) L.push(`- ${n}`); }
 writeFileSync(join(ROOT, `research/${batch}/ledger.md`), L.join('\n') + '\n');
 console.log(`Wrote research/${batch}/ledger.md: ${used.length} used, ${held.length} held back.`);

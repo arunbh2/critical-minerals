@@ -1,6 +1,6 @@
 {
   "batch": "2026-11-1-initial",
-  "appliedAt": "2026-11-28T06:33:53.830Z",
+  "appliedAt": "2026-11-28T06:41:26.086Z",
   "changes": [
     {
       "claim": "c-refining-top3-2024",
@@ -131,9 +131,11 @@
     },
     {
       "claim": "c-china-ree-2025",
-      "from": "secondary",
-      "to": "not-verified",
-      "evidenceSources": []
+      "from": "not-verified",
+      "to": "secondary",
+      "evidenceSources": [
+        "csis-ree-2025"
+      ]
     },
     {
       "claim": "c-eu-crma",
@@ -149,9 +151,11 @@
     },
     {
       "claim": "c-eu-batteries",
-      "from": "original-checked",
-      "to": "not-verified",
-      "evidenceSources": []
+      "from": "not-verified",
+      "to": "original-checked",
+      "evidenceSources": [
+        "eurlex-batteries"
+      ]
     },
     {
       "claim": "c-un-panel-2024",
@@ -164,9 +168,10 @@
     {
       "claim": "c-jetp-indonesia",
       "from": "original-checked",
-      "to": "not-verified",
+      "to": "secondary",
       "evidenceSources": [
-        "eeas-jetp-cipp"
+        "eeas-jetp-cipp",
+        "chn-jetp-2022"
       ]
     },
     {

@@ -215,7 +215,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:33:53.600Z"
     },
     {
       "source": "invezz-cm-2023",
@@ -293,7 +294,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:33:53.600Z"
     },
     {
       "source": "prs-mmdr-2023",
@@ -313,7 +315,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:33:53.600Z"
     },
     {
       "source": "iea-policy-mmdr-2023",
@@ -405,7 +408,8 @@
             "spent"
           ]
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:33:53.600Z"
     },
     {
       "source": "pib-bwmr-2022",
@@ -481,7 +485,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:33:53.600Z"
     },
     {
       "source": "spg-indonesia-2024",
@@ -528,7 +533,8 @@
             "290,000"
           ]
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:33:53.600Z"
     },
     {
       "source": "jakpost-morowali-2023-12-24",
@@ -548,7 +554,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:33:53.600Z"
     },
     {
       "source": "jakpost-morowali-2023-12-27",
@@ -568,7 +575,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:33:53.600Z"
     },
     {
       "source": "bhrrc-morowali-2023",
@@ -608,7 +616,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:33:53.600Z"
     },
     {
       "source": "iea-policy-drc-cobalt",
@@ -680,7 +689,8 @@
             "yttrium"
           ]
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:33:53.600Z"
     },
     {
       "source": "csis-ree-2025",
@@ -693,8 +703,7 @@
       "checks": [
         {
           "claim": "c-china-ree-2025",
-          "found": [],
-          "missing": [
+          "found": [
             "samarium",
             "gadolinium",
             "terbium",
@@ -702,9 +711,12 @@
             "lutetium",
             "scandium",
             "yttrium"
-          ]
+          ],
+          "missing": []
         }
-      ]
+      ],
+      "carriedForwardFrom": "2026-11-21T19:04:13.882Z",
+      "lastReadAt": "2026-11-21T19:04:13.882Z"
     },
     {
       "source": "council-crma",
@@ -778,17 +790,19 @@
       "checks": [
         {
           "claim": "c-eu-batteries",
-          "found": [],
-          "missing": [
+          "found": [
             "50%",
             "80%",
             "16%",
             "6%",
             "85%",
             "passport"
-          ]
+          ],
+          "missing": []
         }
-      ]
+      ],
+      "carriedForwardFrom": "2026-11-21T19:04:13.882Z",
+      "lastReadAt": "2026-11-21T19:04:13.882Z"
     },
     {
       "source": "un-panel-cetm",
@@ -808,7 +822,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:33:53.600Z"
     },
     {
       "source": "iisd-un-panel-2024",
@@ -841,14 +856,17 @@
       "checks": [
         {
           "claim": "c-jetp-indonesia",
-          "found": [],
+          "found": [
+            "20bn"
+          ],
           "missing": [
             "just energy transition partnership",
-            "20bn",
             "comprehensive investment and policy plan"
           ]
         }
-      ]
+      ],
+      "carriedForwardFrom": "2026-11-21T19:04:13.882Z",
+      "lastReadAt": "2026-11-21T19:04:13.882Z"
     },
     {
       "source": "eeas-jetp-cipp",
@@ -869,7 +887,8 @@
             "20bn"
           ]
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:33:53.600Z"
     },
     {
       "source": "miningcom-csm-2019",
@@ -890,7 +909,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:33:53.600Z"
     },
     {
       "source": "wb-csm",
@@ -912,7 +932,8 @@
             "50"
           ]
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:33:53.600Z"
     }
   ]
 }

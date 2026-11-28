@@ -1,6 +1,6 @@
 {
   "batch": "2026-11-2-second-pass",
-  "gatedAt": "2026-11-28T06:34:55.072Z",
+  "gatedAt": "2026-11-28T06:41:26.191Z",
   "checkedAt": "2026-11-28T06:34:55.034Z",
   "results": [
     {
@@ -222,44 +222,49 @@
     },
     {
       "claim": "c-eu-batteries",
-      "status": "not-verified",
+      "status": "original-checked",
       "terms": [
         {
           "term": "50%",
           "foundIn": [
+            "eurlex-batteries",
             "erp-batteries-2023"
           ]
         },
         {
           "term": "80%",
           "foundIn": [
+            "eurlex-batteries",
             "erp-batteries-2023"
           ]
         },
         {
           "term": "16%",
-          "foundIn": []
+          "foundIn": [
+            "eurlex-batteries"
+          ]
         },
         {
           "term": "6%",
-          "foundIn": []
+          "foundIn": [
+            "eurlex-batteries"
+          ]
         },
         {
           "term": "85%",
-          "foundIn": []
+          "foundIn": [
+            "eurlex-batteries"
+          ]
         },
         {
           "term": "passport",
           "foundIn": [
+            "eurlex-batteries",
             "erp-batteries-2023"
           ]
         }
       ],
-      "missing": [
-        "16%",
-        "6%",
-        "85%"
-      ]
+      "missing": []
     },
     {
       "claim": "c-india-bwmr-2022",

@@ -55,3 +55,25 @@ export function findTerm(text, term) {
   return null;
 }
 
+
+/**
+ * A source that cannot be read this run (blocked, timed out, error page) is not evidence
+ * that its passage has gone. Carry forward the last successful reading of that source,
+ * for up to maxDays since it was last read, and mark it as carried forward. A source that
+ * was read and no longer contains a term is never carried forward.
+ */
+export function carryForward(prev, current, maxDays = 90) {
+  if (!prev?.results) return current;
+  const readable = (r) => r && r.status === 200 && r.textLength >= 200;
+  const now = Date.parse(current.checkedAt);
+  const results = current.results.map((r) => {
+    if (readable(r)) return { ...r, lastReadAt: current.checkedAt };
+    const p = prev.results.find((x) => x.source === r.source);
+    const lastReadAt = p?.lastReadAt ?? (readable(p) ? prev.checkedAt : null);
+    const pReadableChecks = p && (readable(p) || p.carriedForwardFrom) ? p.checks : null;
+    if (!lastReadAt || !pReadableChecks) return r;
+    if ((now - Date.parse(lastReadAt)) / 86400000 > maxDays) return { ...r, carryForwardExpired: lastReadAt };
+    return { ...r, checks: pReadableChecks, carriedForwardFrom: lastReadAt, lastReadAt };
+  });
+  return { ...current, results };
+}
