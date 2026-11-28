@@ -969,5 +969,60 @@
     "retrieved": "2026-11-28",
     "reuse": "Link and short attributed quotation only.",
     "note": "Official aid-transparency record of the programme. Budget figures load separately and were not read."
+  },
+  {
+    "id": "pib-dmf-2025",
+    "title": "District Mineral Foundation (DMF): written reply on collections, spending and the 2024 PMKKKY guidelines",
+    "publisher": "Press Information Bureau, Government of India",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2099731",
+    "type": "official",
+    "published": "2025-02-04",
+    "retrieved": "2026-11-28",
+    "reuse": "Link and short attributed quotation only.",
+    "note": "Release ID 2099731. Figures are cumulative to November 2024."
+  },
+  {
+    "id": "pib-recycling-guidelines-2025",
+    "title": "Ministry of Mines Issues Guidelines for ₹1,500 Crore Critical Mineral Recycling Incentive Scheme",
+    "publisher": "Press Information Bureau, Government of India",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2174715",
+    "type": "official",
+    "published": "2025-10",
+    "retrieved": "2026-11-28",
+    "reuse": "Link and short attributed quotation only.",
+    "note": "Release ID 2174715."
+  },
+  {
+    "id": "pib-recycling-push-2025",
+    "title": "A strong push for critical mineral extraction from recycling",
+    "publisher": "Press Information Bureau, Government of India",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2182108",
+    "type": "official",
+    "published": "2025-10-24",
+    "retrieved": "2026-11-28",
+    "reuse": "Link and short attributed quotation only.",
+    "note": "Release ID 2182108."
+  },
+  {
+    "id": "ceew-liion-recycling",
+    "title": "Lithium-ion battery waste recycling",
+    "publisher": "Council on Energy, Environment and Water (CEEW)",
+    "url": "https://www.ceew.in/sites/default/files/lithium-ion-battery-waste-recycling.pdf",
+    "type": "research",
+    "published": null,
+    "retrieved": "2026-11-28",
+    "reuse": "Link and short attributed quotation only.",
+    "note": "A study focused on Odisha. Page numbers refer to the PDF."
+  },
+  {
+    "id": "cse-ev-battery-epr-2026",
+    "title": "Electric vehicle battery recycling and extended producer responsibility (EPR): reform the terms of action",
+    "publisher": "Centre for Science and Environment",
+    "url": "https://www.cseindia.org/content/downloadreports/12987",
+    "type": "research",
+    "published": "2026",
+    "retrieved": "2026-11-28",
+    "reuse": "Link and short attributed quotation only.",
+    "note": "Policy brief. Page numbers refer to the PDF. Its framing of the informal sector is partly about malpractice and competition with formal recyclers."
   }
 ]

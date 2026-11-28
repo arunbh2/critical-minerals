@@ -431,5 +431,83 @@
     ],
     "lastChecked": "2026-11-28",
     "reviewDue": "2026-12-05"
+  },
+  {
+    "id": "india-recycling-incentive-window-2025",
+    "title": "Critical mineral recycling incentive: application window, 2025–26",
+    "shortTitle": "India recycling incentive window",
+    "summary": "The first application window for India's ₹1,500 crore incentive for recyclers that extract critical minerals. Open from 2 October 2025 to 1 April 2026.",
+    "type": "grant",
+    "organisation": "ministry-of-mines-india",
+    "programme": "india-recycling-incentive",
+    "administrator": null,
+    "instrument": "public-budget",
+    "relevance": "direct",
+    "status": "closed",
+    "statusBasis": "The window the Ministry announced ended on 1 April 2026.",
+    "eligibleApplicants": "Recyclers extracting critical minerals from e-waste, lithium-ion battery scrap and other scrap; large and small firms, including start-ups.",
+    "applicantLocation": "India",
+    "beneficiaryGeography": "India",
+    "exclusions": "Activity limited to black mass production.",
+    "funding": {
+      "max": 500000000,
+      "currency": "INR",
+      "basis": "ceiling-per-recipient",
+      "display": "Up to ₹50 crore per large entity; ₹25 crore per small entity"
+    },
+    "fee": null,
+    "partnership": null,
+    "coFinancing": null,
+    "opens": {
+      "date": "2025-10-02",
+      "time": null,
+      "utcOffset": null,
+      "stated": "effective 02.10.2025"
+    },
+    "deadline": {
+      "date": "2026-04-01",
+      "time": null,
+      "utcOffset": null,
+      "stated": "up to 01.04.2026"
+    },
+    "published": null,
+    "applicationSteps": null,
+    "documents": null,
+    "questions": [
+      "Whether a further application window will open.",
+      "How many applicants were approved, and how much went to small recyclers."
+    ],
+    "roleFamilies": [],
+    "seniority": null,
+    "location": null,
+    "remote": null,
+    "duration": null,
+    "workAuthorisation": null,
+    "lifecycle": [
+      "collection-recycling"
+    ],
+    "countries": [
+      "india"
+    ],
+    "minerals": [
+      "lithium",
+      "cobalt",
+      "nickel"
+    ],
+    "issues": [
+      "circularity-recovery"
+    ],
+    "sources": [
+      "pib-recycling-guidelines-2025",
+      "pib-recycling-2025"
+    ],
+    "passages": [
+      {
+        "source": "pib-recycling-guidelines-2025",
+        "quote": "open for applications effective 02.10.2025 for a period of six (6) months i.e. up to 01.04.2026"
+      }
+    ],
+    "lastChecked": "2026-11-28",
+    "reviewDue": "2027-02-28"
   }
 ]

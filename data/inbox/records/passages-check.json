@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-11-21T19:05:44.648Z",
+  "checkedAt": "2026-11-28T06:31:54.221Z",
   "note": "Technical check of recorded passages. Not an editorial review; never changes record status.",
   "sources": [
     {
-      "source": "eiti-consultancies",
-      "url": "https://eiti.org/consultancy-opportunities",
+      "source": "pib-recycling-2025",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163454",
       "status": 403,
       "error": null,
       "textLength": 0,
@@ -13,16 +13,256 @@
       "changedSinceLastCheck": false,
       "passages": [
         {
+          "file": "dossiers",
+          "record": "india-battery-recovery-livelihoods",
+          "quote": "small, new recyclers (including start-ups), for whom one-third of the scheme outlay has been earmarked",
+          "located": null
+        },
+        {
+          "file": "dossiers",
+          "record": "india-battery-recovery-livelihoods",
+          "quote": "not the value chain involved in only black mass production",
+          "located": null
+        },
+        {
+          "file": "organisations",
+          "record": "ministry-of-mines-india",
+          "quote": "approved a Rs.1,500 crore Incentive Scheme to develop recycling capacity in the country for the separation and production of critical minerals from secondary sources",
+          "located": null
+        },
+        {
+          "file": "programmes",
+          "record": "india-recycling-incentive",
+          "quote": "total incentive (Capex plus Opex subsidy) per entity will be subject to an overall ceiling of Rs.50 crore for large entities and Rs.25 crore for small entities",
+          "located": null
+        },
+        {
+          "file": "programmes",
+          "record": "india-recycling-incentive",
+          "quote": "a tenure of six years from FY 2025-26 to FY 2030-31",
+          "located": null
+        },
+        {
+          "file": "programmes",
+          "record": "india-recycling-incentive",
+          "quote": "small, new recyclers (including start-ups), for whom one-third of the scheme outlay has been earmarked",
+          "located": null
+        },
+        {
+          "file": "programmes",
+          "record": "india-recycling-incentive",
+          "quote": "not the value chain involved in only black mass production",
+          "located": null
+        }
+      ]
+    },
+    {
+      "source": "pib-recycling-guidelines-2025",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2174715",
+      "status": 403,
+      "error": null,
+      "textLength": 0,
+      "readable": false,
+      "textHash": null,
+      "changedSinceLastCheck": false,
+      "passages": [
+        {
+          "file": "dossiers",
+          "record": "india-battery-recovery-livelihoods",
+          "quote": "open for applications effective 02.10.2025 for a period of six (6) months i.e. up to 01.04.2026",
+          "located": null
+        },
+        {
+          "file": "programmes",
+          "record": "india-recycling-incentive",
+          "quote": "open for applications effective 02.10.2025 for a period of six (6) months i.e. up to 01.04.2026",
+          "located": null
+        },
+        {
+          "file": "opportunities",
+          "record": "india-recycling-incentive-window-2025",
+          "quote": "open for applications effective 02.10.2025 for a period of six (6) months i.e. up to 01.04.2026",
+          "located": null
+        }
+      ]
+    },
+    {
+      "source": "pib-recycling-push-2025",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2182108",
+      "status": 403,
+      "error": null,
+      "textLength": 0,
+      "readable": false,
+      "textHash": null,
+      "changedSinceLastCheck": false,
+      "passages": [
+        {
+          "file": "dossiers",
+          "record": "india-battery-recovery-livelihoods",
+          "quote": "especially upstream entities like dismantlers, crushers and shredders, into the formal system",
+          "located": null
+        },
+        {
+          "file": "programmes",
+          "record": "india-recycling-incentive",
+          "quote": "especially upstream entities like dismantlers, crushers and shredders, into the formal system",
+          "located": null
+        }
+      ]
+    },
+    {
+      "source": "ceew-liion-recycling",
+      "url": "https://www.ceew.in/sites/default/files/lithium-ion-battery-waste-recycling.pdf",
+      "status": 200,
+      "error": null,
+      "textLength": 55105,
+      "readable": true,
+      "textHash": "53437a64b1bf24ad",
+      "changedSinceLastCheck": false,
+      "passages": [
+        {
+          "file": "dossiers",
+          "record": "india-battery-recovery-livelihoods",
+          "quote": "Most of the collection of LIB waste found in e-waste (such as mobiles and laptops) remains in the unorganised/informal sector.",
+          "located": true
+        },
+        {
+          "file": "dossiers",
+          "record": "india-battery-recovery-livelihoods",
+          "quote": "to recognise informal workers and facilitate the formation of groups to set up facilities for primary activities such as sorting batteries",
+          "located": true
+        }
+      ]
+    },
+    {
+      "source": "cse-ev-battery-epr-2026",
+      "url": "https://www.cseindia.org/content/downloadreports/12987",
+      "status": 200,
+      "error": null,
+      "textLength": 120921,
+      "readable": true,
+      "textHash": "d908e3538f363672",
+      "changedSinceLastCheck": false,
+      "passages": [
+        {
+          "file": "dossiers",
+          "record": "india-battery-recovery-livelihoods",
+          "quote": "This dependence on the informal sector in battery collection and dismantling creates serious risks of chemical exposure, fire, and environmental damage.",
+          "located": true
+        }
+      ]
+    },
+    {
+      "source": "pib-dmf-2025",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2099731",
+      "status": 403,
+      "error": null,
+      "textLength": 0,
+      "readable": false,
+      "textHash": null,
+      "changedSinceLastCheck": false,
+      "passages": [
+        {
+          "file": "dossiers",
+          "record": "india-mineral-revenues-community-benefit",
+          "quote": "Till November 2024, cumulative amount of Rs 1,02,083.03 Cr. has been collected in DMFs across country, out of which Rs 87,357.28 Cr. has been sanctioned for 3.60 lakh projects.",
+          "located": null
+        },
+        {
+          "file": "dossiers",
+          "record": "india-mineral-revenues-community-benefit",
+          "quote": "utilisation of at least 70% of DMF funds in the directly affected area and high priority sectors, mandatory audit of DMF accounts by C&AG, inclusion of elected representatives i.e. MPs, MLAs and MLCs in the Governing Council",
+          "located": null
+        },
+        {
+          "file": "dossiers",
+          "record": "india-mineral-revenues-community-benefit",
+          "quote": "The PMKKKY guidelines 2024 provides that Gram Sabha/ Local Bodies may aid in preparation of perspective plan.",
+          "located": null
+        },
+        {
+          "file": "dossiers",
+          "record": "india-mineral-revenues-community-benefit",
+          "quote": "PMKKKY mandates DMFs to spend funds on priority sectors viz. Drinking Water, Environment Preservation and Pollution Control measures, Health Care, Education",
+          "located": null
+        },
+        {
+          "file": "dossiers",
+          "record": "india-mineral-revenues-community-benefit",
+          "quote": "establishment of State Level Monitoring Committee under the chairmanship of Chief Secretary",
+          "located": null
+        }
+      ]
+    },
+    {
+      "source": "jakpost-morowali-2023-12-27",
+      "url": "https://www.thejakartapost.com/business/2023/12/27/as-death-toll-rises-morowali-blast-brings-work-safety-squarely-into-focus.html",
+      "status": 200,
+      "error": null,
+      "textLength": 9820,
+      "readable": true,
+      "textHash": "fc453cdca2cd7c9d",
+      "changedSinceLastCheck": false,
+      "passages": [
+        {
+          "file": "dossiers",
+          "record": "indonesia-nickel-industrial-parks",
+          "quote": "ITSS operates as one of the tenants at the IMIP",
+          "located": true
+        },
+        {
+          "file": "dossiers",
+          "record": "indonesia-nickel-industrial-parks",
+          "quote": "the government is increasing scrutiny of work safety amid calls for regular audits",
+          "located": true
+        }
+      ]
+    },
+    {
+      "source": "devtracker-semesta",
+      "url": "https://devtracker.fcdo.gov.uk/programme/GB-GOV-1-400230/summary",
+      "status": 200,
+      "error": null,
+      "textLength": 3746,
+      "readable": true,
+      "textHash": "680e4dc12cf939e7",
+      "changedSinceLastCheck": false,
+      "passages": [
+        {
+          "file": "dossiers",
+          "record": "indonesia-nickel-industrial-parks",
+          "quote": "establish national system for other strategic commodities, including nickel",
+          "located": true
+        },
+        {
+          "file": "programmes",
+          "record": "semesta",
+          "quote": "establish national system for other strategic commodities, including nickel",
+          "located": true
+        }
+      ]
+    },
+    {
+      "source": "eiti-consultancies",
+      "url": "https://eiti.org/consultancy-opportunities",
+      "status": 200,
+      "error": null,
+      "textLength": 7017,
+      "readable": true,
+      "textHash": "8674c3bc3c334462",
+      "changedSinceLastCheck": false,
+      "passages": [
+        {
           "file": "organisations",
           "record": "eiti",
           "quote": "The EITI International Secretariat administers entrusted funds on behalf of its donors",
-          "located": null
+          "located": true
         },
         {
           "file": "opportunities",
           "record": "eiti-kazakhstan-independent-administrator-2026",
           "quote": "The following opportunities are currently open for applications or bids.",
-          "located": null
+          "located": true
         }
       ]
     },
@@ -219,36 +459,6 @@
       ]
     },
     {
-      "source": "pib-recycling-2025",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163454",
-      "status": 403,
-      "error": null,
-      "textLength": 0,
-      "readable": false,
-      "textHash": null,
-      "changedSinceLastCheck": false,
-      "passages": [
-        {
-          "file": "organisations",
-          "record": "ministry-of-mines-india",
-          "quote": "approved a Rs.1,500 crore Incentive Scheme to develop recycling capacity in the country for the separation and production of critical minerals from secondary sources",
-          "located": null
-        },
-        {
-          "file": "programmes",
-          "record": "india-recycling-incentive",
-          "quote": "total incentive (Capex plus Opex subsidy) per entity will be subject to an overall ceiling of Rs.50 crore for large entities and Rs.25 crore for small entities",
-          "located": null
-        },
-        {
-          "file": "programmes",
-          "record": "india-recycling-incentive",
-          "quote": "a tenure of six years from FY 2025-26 to FY 2030-31",
-          "located": null
-        }
-      ]
-    },
-    {
       "source": "rvo-fft",
       "url": "https://english.rvo.nl/subsidies-financing/fair-focus-trade",
       "status": 200,
@@ -357,6 +567,204 @@
       ]
     },
     {
+      "source": "hewlett-grants-minerals",
+      "url": "https://hewlett.org/grants/?_grant_search=minerals",
+      "status": 200,
+      "error": null,
+      "textLength": 6740,
+      "readable": true,
+      "textHash": "e952b6fb27ce08e4",
+      "changedSinceLastCheck": false,
+      "passages": [
+        {
+          "file": "organisations",
+          "record": "hewlett",
+          "quote": "for a program on the responsible and equitable sourcing of minerals for energy transition",
+          "located": true
+        },
+        {
+          "file": "organisations",
+          "record": "african-climate-foundation",
+          "quote": "The African Climate Foundation is a regranter working on climate change and development.",
+          "located": true
+        },
+        {
+          "file": "organisations",
+          "record": "tjna",
+          "quote": "This support will strengthen community participation in benefit-sharing and accountability processes",
+          "located": true
+        },
+        {
+          "file": "organisations",
+          "record": "conservation-science-partners",
+          "quote": "for critical minerals mapping and convening project",
+          "located": true
+        },
+        {
+          "file": "organisations",
+          "record": "resource-justice-network",
+          "quote": "for building civil society understanding on transition minerals with Chinese stakeholders in Africa",
+          "located": true
+        },
+        {
+          "file": "organisations",
+          "record": "stimson",
+          "quote": "for Minerals for a New Industrial Age",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "hewlett-tjna-2025",
+          "quote": "for a program on the responsible and equitable sourcing of minerals for energy transition",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "hewlett-tjna-2025",
+          "quote": "Awarded: November 8, 2025",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "hewlett-acf-2025",
+          "quote": "for responsible and equitable sourcing of minerals for energy transition",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "hewlett-acf-2025",
+          "quote": "Awarded: November 4, 2025",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "hewlett-climateworks-2025",
+          "quote": "for Minerals for the Energy Transition Program",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "hewlett-climateworks-2025",
+          "quote": "Awarded: October 14, 2025",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "hewlett-csp-2025",
+          "quote": "for critical minerals mapping and convening project",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "hewlett-csp-2025",
+          "quote": "Awarded: October 7, 2025",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "hewlett-stimson-2025",
+          "quote": "for Minerals for a New Industrial Age",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "hewlett-stimson-2025",
+          "quote": "Awarded: November 6, 2025",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "hewlett-rjn-2024",
+          "quote": "for building civil society understanding on transition minerals with Chinese stakeholders in Africa",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "hewlett-rjn-2024",
+          "quote": "Awarded: September 28, 2024",
+          "located": true
+        }
+      ]
+    },
+    {
+      "source": "hewlett-grants-mining",
+      "url": "https://hewlett.org/grants/?_grant_search=mining",
+      "status": 200,
+      "error": null,
+      "textLength": 2724,
+      "readable": true,
+      "textHash": "b7a22e8d6bcf41ba",
+      "changedSinceLastCheck": false,
+      "passages": [
+        {
+          "file": "organisations",
+          "record": "wcs",
+          "quote": "for engagement with Chinese mining sector to improve and incorporate community benefit into country and corporate standards",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "hewlett-irma-2025",
+          "quote": "Initiative for Responsible Mining Assurance",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "hewlett-irma-2025",
+          "quote": "Awarded: November 4, 2025",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "hewlett-wcs-2024",
+          "quote": "for engagement with Chinese mining sector to improve and incorporate community benefit into country and corporate standards",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "hewlett-wcs-2024",
+          "quote": "Awarded: September 28, 2024",
+          "located": true
+        }
+      ]
+    },
+    {
+      "source": "rvo-ddp-countries",
+      "url": "https://www.rvo.nl/subsidies-financiering/partnerlanden-ddp",
+      "status": 200,
+      "error": null,
+      "textLength": 2331,
+      "readable": true,
+      "textHash": "72b975ab94acdcf1",
+      "changedSinceLastCheck": false,
+      "passages": [
+        {
+          "file": "programmes",
+          "record": "dutch-diamonds-partnerships",
+          "quote": "Landbouw, tuinbouw, afvalmanagement, CRM",
+          "located": true
+        },
+        {
+          "file": "programmes",
+          "record": "dutch-diamonds-partnerships",
+          "quote": "Tuinbouw, groene waterstof, CRM",
+          "located": true
+        },
+        {
+          "file": "programmes",
+          "record": "dutch-diamonds-partnerships",
+          "quote": "Tuinbouw (open en bedekte teelt en zaadsector ontwikkeling), palmolie",
+          "located": true
+        },
+        {
+          "file": "opportunities",
+          "record": "dutch-diamonds-partnerships-2026-27",
+          "quote": "Landbouw, tuinbouw, afvalmanagement, CRM",
+          "located": true
+        }
+      ]
+    },
+    {
       "source": "rvo-eprm",
       "url": "https://english.rvo.nl/subsidies-financing/eprm",
       "status": 200,
@@ -399,14 +807,32 @@
       ]
     },
     {
+      "source": "devtracker-emerge",
+      "url": "https://devtracker.fcdo.gov.uk/programme/GB-GOV-1-400214/summary",
+      "status": 200,
+      "error": null,
+      "textLength": 3410,
+      "readable": true,
+      "textHash": "d611f7a01bdb8587",
+      "changedSinceLastCheck": false,
+      "passages": [
+        {
+          "file": "awards",
+          "record": "fcdo-nrgi-emerge",
+          "quote": "This programme will spend up to £3.015 million over two years",
+          "located": true
+        }
+      ]
+    },
+    {
       "source": "eiti-kz-ia-2026",
       "url": "https://eiti.org/call-for-proposals/consultancy-opportunity-independent-administrator-kazakhstan-eiti-reporting",
       "status": 200,
       "error": null,
-      "textLength": 5637,
+      "textLength": 5640,
       "readable": true,
-      "textHash": "f74ece1b93f05e1a",
-      "changedSinceLastCheck": false,
+      "textHash": "747d14ba8d8a0fbb",
+      "changedSinceLastCheck": true,
       "passages": [
         {
           "file": "opportunities",
@@ -418,6 +844,36 @@
           "file": "opportunities",
           "record": "eiti-kazakhstan-independent-administrator-2026",
           "quote": "by the close of 31 December 2026",
+          "located": true
+        }
+      ]
+    },
+    {
+      "source": "eiti-validation-pool-2026",
+      "url": "https://eiti.org/call-for-proposals/consultancy-opportunity-consultants-support-international-secretariats-validation",
+      "status": 200,
+      "error": null,
+      "textLength": 5209,
+      "readable": true,
+      "textHash": "7b7cc0178f471821",
+      "changedSinceLastCheck": false,
+      "passages": [
+        {
+          "file": "opportunities",
+          "record": "eiti-validation-consultant-pool-2026",
+          "quote": "Each assignment relates to one Validation and is expected to take 15–25 consultancy days over 6–8 months.",
+          "located": true
+        },
+        {
+          "file": "opportunities",
+          "record": "eiti-validation-consultant-pool-2026",
+          "quote": "complete all three steps by 31 December 2026",
+          "located": true
+        },
+        {
+          "file": "opportunities",
+          "record": "eiti-validation-consultant-pool-2026",
+          "quote": "It does not constitute accreditation, certification or endorsement by the EITI, and it does not guarantee any assignment.",
           "located": true
         }
       ]

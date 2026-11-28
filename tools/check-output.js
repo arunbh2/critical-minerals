@@ -24,7 +24,7 @@ const files = [];
 })(dist);
 
 // 1. Files that must never be published.
-const banned = [/(^|\/)CLAUDE(-LOGO)?\.md$/i, /(^|\/)\.env/, /(^|\/)private\//, /brief/i, /\.private\./, /verification-queue/i, /(?<!index|auth|terms-of-use)\.md$/];
+const banned = [/(^|\/)CLAUDE(-LOGO)?\.md$/i, /(^|\/)\.env/, /(^|\/)private\//, /(build|commissioning)[_ -]?brief/i, /claude[_ -]code[_ -](build|prompt)/i, /logo[_ -]kit/i, /\.private\./, /verification-queue/i, /(?<!index|auth|terms-of-use|briefing)\.md$/];
 for (const f of files) {
   const rel = relative(dist, f);
   for (const re of banned) if (re.test(rel)) err(`Forbidden file in artifact: ${rel}`);

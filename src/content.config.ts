@@ -280,6 +280,33 @@ const opportunities = defineCollection({
   }),
 });
 
+// Flagship dossiers: one development question, worked through from problem to possible
+// contributions. Facts carry passages; interpretation and hypotheses are labelled.
+const basis = z.enum(['reported', 'interpretation', 'hypothesis']);
+const dossiers = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/dossiers' }),
+  schema: z.object({
+    title: z.string(), shortTitle: z.string().optional(), summary: z.string().max(320), question: z.string(),
+    country: z.string(), order: z.number().int(),
+    published: date, reviewed: date, reviewDue: date, draft: z.boolean().default(false),
+    problem: z.string(),
+    facts: z.array(z.object({ text: z.string(), source: z.string(), quote: z.string().max(400), locator: z.string().optional() })).min(3),
+    claims: z.array(z.string()).default([]),
+    affected: z.array(z.object({ who: z.string(), how: z.string(), basis, source: z.string().optional() })).min(2),
+    actors: z.array(z.object({ name: z.string(), role: z.enum(['decides', 'pays', 'delivers', 'oversees', 'affected', 'advises']), what: z.string(), org: z.string().optional(), source: z.string().optional(), basis })).min(4),
+    responses: z.array(z.object({ what: z.string(), who: z.string(), status: z.string(), source: z.string().optional(), basis })).min(1),
+    financing: z.array(z.object({ payer: z.string(), instrument: z.string(), paysFor: z.string(), record: z.object({ type: z.enum(['programmes', 'finance', 'awards', 'opportunities']), id: z.string() }).optional(), status: z.string(), basis })).min(1),
+    financingHypothesis: z.string(),
+    cases: z.array(z.string()).default([]),
+    gaps: z.array(z.string()).min(2),
+    missing: z.array(z.string()).min(1),
+    contributions: z.array(z.object({ who: z.string(), what: z.string(), pathway: z.string().optional() })).min(2),
+    questions: z.array(z.string()).min(3),
+    minerals: z.array(z.string()).default([]), issues: z.array(z.string()).default([]), lifecycle: z.array(ids('lifecycle')).default([]),
+    sources: z.array(z.string()).min(1),
+  }),
+});
+
 // Career pathways: evergreen guidance, labelled as our interpretation. Illustrative job
 // titles are examples, not vacancies.
 const pathways = defineCollection({
@@ -343,12 +370,12 @@ const claims = defineCollection({
 });
 
 export const schemas = Object.fromEntries(
-  Object.entries({ learn, minerals, countries, issues, cases, updates, organisations, finance, policies, sources, claims, programmes, awards, opportunities, pathways })
+  Object.entries({ learn, minerals, countries, issues, cases, updates, organisations, finance, policies, sources, claims, programmes, awards, opportunities, pathways, dossiers })
     .map(([k, c]) => [k, (c as any).schema]),
 ) as Record<string, z.ZodType>;
 
 export const collections = {
   learn, minerals, countries, issues, cases, updates,
   organisations, finance, policies, sources, claims,
-  programmes, awards, opportunities, pathways,
+  programmes, awards, opportunities, pathways, dossiers,
 };
