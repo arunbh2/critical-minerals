@@ -58,9 +58,9 @@ const home = absoluteUrl('', Astro.site);
     const dossiers = D.dossiers.filter((d: any) => (country === 'global' ? false : d.country === country) && (!issue || d.issues.includes(issue)));
     const used = [...new Set([...known, ...auth, ...aff, ...money].map((x: any) => x.src).filter(Boolean))];
     const today = new Date().toISOString().slice(0, 10);
-    const sec = (h: string, items: string[], empty: string) => `<section><h2>${h}</h2>${items.length ? `<ul>${items.map((i) => `<li>${i}</li>`).join('')}</ul>` : `<p class="empty">${empty}</p>`}</section>`;
+    const sec = (h: string, items: string[], empty: string) => `<section><h3>${h}</h3>${items.length ? `<ul>${items.map((i) => `<li>${i}</li>`).join('')}</ul>` : `<p class="empty">${empty}</p>`}</section>`;
     art.innerHTML = `
-      <header><p class="kicker">Critical Minerals briefing · ${esc(purpose.label)} · assembled ${today}</p><h1>${esc(placeName)}: ${esc(issueName)}</h1>
+      <header><p class="kicker">Critical Minerals briefing · ${esc(purpose.label)} · assembled ${today}</p><h2 class="b-title">${esc(placeName)}: ${esc(issueName)}</h2>
       <p class="meta">Assembled from published records. "Reported" items come from cited sources; "Our interpretation" is editorial. Check originals before relying on them.</p></header>
       ${sec('What is known', known.map((k: any) => `${esc(k.text)}${src(k.src)}`), 'No reported facts on this combination yet. That is a gap in our coverage, not evidence that nothing is happening.')}
       ${sec('Who has authority', auth.map((a: any) => `${esc(a.text)} <span class="src">[${esc(a.label)}]</span>`), 'No actor map for this combination yet. The flagship dossiers have actor maps for three questions.')}
@@ -71,18 +71,18 @@ const home = absoluteUrl('', Astro.site);
       ${sec('Questions to ask', purpose.questions.map((q: string) => esc(q)), '')}
       ${sec('Evidence limits', [...gaps.map((g: any) => esc(g.text)), 'Coverage is deeper for India and Indonesia than elsewhere, and English only.'], '')}
       ${dossiers.length ? sec('Go deeper', dossiers.map((d: any) => `<a href="${d.href}">${esc(d.title)}</a>`), '') : ''}
-      <section><h2>Sources</h2><ol class="srcs">${used.map((s) => `<li>${esc(D.sources[s].label)}. ${esc(D.sources[s].title)}. ${esc(D.sources[s].url)}</li>`).join('')}</ol></section>`;
+      <section><h3>Sources</h3><ol class="srcs">${used.map((s) => `<li>${esc(D.sources[s].label)}. ${esc(D.sources[s].title)}. ${esc(D.sources[s].url)}</li>`).join('')}</ol></section>`;
     const strip = (h: string) => h.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"');
     lastMd = '';
     out.hidden = false;
   }
   function toMarkdown() {
     const lines: string[] = [];
-    art.querySelectorAll('h1, h2, p, li').forEach((el) => {
+    art.querySelectorAll('h2, h3, p, li').forEach((el) => {
       const t = (el.textContent ?? '').trim();
       if (!t) return;
-      if (el.tagName === 'H1') lines.push(`# ${t}`, '');
-      else if (el.tagName === 'H2') lines.push('', `## ${t}`);
+      if (el.tagName === 'H2') lines.push(`# ${t}`, '');
+      else if (el.tagName === 'H3') lines.push('', `## ${t}`);
       else if (el.tagName === 'LI') lines.push(`- ${t}`);
       else lines.push(t, '');
     });
@@ -115,8 +115,8 @@ const home = absoluteUrl('', Astro.site);
   .actions .btn { white-space: normal; }
   .briefing { background: var(--color-surface); border: 1px solid var(--color-rule); padding: 1.25rem; margin: 1rem 0 2rem; font-family: var(--font-sans); font-size: 0.95rem; line-height: 1.45; }
   .briefing:focus-visible { outline: 3px solid var(--color-focus); }
-  .briefing :global(h1) { font-size: 1.5rem; margin: 0.2rem 0; }
-  .briefing :global(h2) { font-family: var(--font-sans); font-size: 1rem; text-transform: uppercase; letter-spacing: 0.04em; margin: 1rem 0 0.3rem; border-top: 2px solid var(--london-20); padding-top: 4px; }
+  .briefing :global(h2.b-title) { font-size: 1.5rem; margin: 0.2rem 0; border: 0; padding: 0; text-transform: none; letter-spacing: 0; font-family: var(--font-serif); }
+  .briefing :global(h3) { font-family: var(--font-sans); font-size: 1rem; text-transform: uppercase; letter-spacing: 0.04em; margin: 1rem 0 0.3rem; border-top: 2px solid var(--london-20); padding-top: 4px; }
   .briefing :global(.src), .briefing :global(.empty) { color: var(--color-text-muted); font-size: 0.85rem; }
   .briefing :global(.srcs) { font-size: 0.8rem; overflow-wrap: anywhere; }
   @media print {

@@ -20,7 +20,7 @@ const H = level === 2 ? 'h2' : 'h3';
         <dt>Who should pay attention</dt><dd>{it.who.join('; ')}</dd>
         <dt>What remains uncertain</dt><dd>{it.uncertain}</dd>
         <dt>Go deeper</dt><dd>{it.deeper.map((d: any, i: number) => <>{i > 0 && ' · '}<a href={url(d.path)}>{d.label}</a></>)}</dd>
-        <dt>Source</dt><dd><a href={s?.url} rel="noopener">{s?.publisher}</a>. <details class="inspect"><summary>Inspect evidence</summary><blockquote>{it.quote}</blockquote></details></dd>
+        <dt>Source</dt><dd><a href={s?.url} rel="noopener">{s?.publisher}</a>. <details class="inspect" data-pagefind-ignore><summary>Inspect evidence</summary><blockquote>{it.quote}</blockquote></details></dd>
       </dl>
     </li>
   ); })}
@@ -29,6 +29,6 @@ const H = level === 2 ? 'h2' : 'h3';
   .brief-items { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--color-rule); }
   .brief-items > li { padding: 1rem 0; border-bottom: 1px solid var(--color-rule); }
   .item-title { font-size: 1.25rem; margin: 0.2rem 0 0.4rem; }
-  .inspect { display: inline; } .inspect summary { display: inline; cursor: pointer; text-decoration: underline; }
+  .inspect { display: inline; } .inspect summary { display: inline-block; min-height: 24px; line-height: 24px; cursor: pointer; text-decoration: underline; }
   .inspect blockquote { margin: 6px 0; font-size: 0.95rem; }
 </style>

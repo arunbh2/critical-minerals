@@ -65,3 +65,15 @@ If automated ingestion is added later, it must propose changes into review. It m
 
 Follow [`templates/funding-careers.md`](templates/funding-careers.md). Read the issuer's own page, copy short passages for every amount, date, eligibility rule and status, write unknowns as unknown, and set `lastChecked` to the day you read it. The weekly content-health issue lists what to re-check. When a call or job closes, set its status to `closed` and keep it as a precedent.
 
+## Dossiers
+
+A dossier answers one development question. Before adding one, check there is enough sourced material for at least three facts with passages, an actor map with at least four roles, and honest evidence gaps. Mark every actor, response and financing row as `reported` (with a source), `interpretation` or `hypothesis`. After editing, print the briefing to PDF and check it still fits two A4 pages.
+
+## Fortnightly briefing
+
+Every 14 days: up to seven items, each dated by when the development happened (not when we saw it), with a source passage. Aim for a spread across policy implementation, awards, evaluations, worker and community developments and opportunities, and say in the edition note when a category had nothing that met the standard. Prefer a useful older item to a fresh unsourced one.
+
+## When a source blocks automated reading
+
+The pipeline keeps the last successful reading for up to 90 days and the weekly review queue lists the source. Read it by hand; if the passage is still there, nothing changes. If it has gone, narrow or hold back the claim in a new batch.
+

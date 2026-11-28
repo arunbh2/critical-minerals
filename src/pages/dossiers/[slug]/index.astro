@@ -40,7 +40,7 @@ const allSources = [...new Set([...x.sources, ...x.facts.map((f) => f.source), .
       <p>{x.problem}</p>
       <h2 id="known">What is known</h2>
       <ul class="claim-list">
-        {x.facts.map((f) => <li>{f.text} <span class="claim-cite">Reported fact. {srcLabel(f.source)}{f.locator && `, ${f.locator}`}. <details class="inspect"><summary>Inspect evidence</summary><blockquote>{f.quote}</blockquote><p><a href={sources.get(f.source)?.url} rel="noopener">{sources.get(f.source)?.title}</a></p></details></span></li>)}
+        {x.facts.map((f) => <li>{f.text} <span class="claim-cite">Reported fact. {srcLabel(f.source)}{f.locator && `, ${f.locator}`}. <details class="inspect" data-pagefind-ignore><summary>Inspect evidence</summary><blockquote>{f.quote}</blockquote><p><a href={sources.get(f.source)?.url} rel="noopener">{sources.get(f.source)?.title}</a></p></details></span></li>)}
         {claims.map((c) => <li>{c.data.text} <span class="claim-cite">Reported fact. {c.data.sources.slice(0, 2).map(srcLabel).join('; ')}. <a href={url(`sources/#${c.data.sources[0]}`)}>Sources and review</a>.</span></li>)}
       </ul>
       <h2 id="people">Who is affected</h2>
@@ -61,13 +61,13 @@ const allSources = [...new Set([...x.sources, ...x.facts.map((f) => f.source), .
         ))}
       </div>
       <h2 id="responses">What exists already</h2>
-      <div class="table-wrap">
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Existing responses">
         <table><caption>Existing responses</caption><thead><tr><th scope="col">Response</th><th scope="col">Who</th><th scope="col">Status</th></tr></thead>
           <tbody>{x.responses.map((r) => <tr><td>{r.what}<br /><span class="basis">{BASIS_LABEL[r.basis]}{r.source && `: ${srcLabel(r.source)}`}</span></td><td>{r.who}</td><td>{r.status}</td></tr>)}</tbody></table>
       </div>
       {cases.length > 0 && <p class="sans">Practice case: {cases.map((c, i) => <>{i > 0 && ', '}<a href={hrefFor('cases', c.id)}>{c.data.title}</a></>)}</p>}
       <h2 id="money">Who pays</h2>
-      <div class="table-wrap">
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Financing table">
         <table><caption>Financing: documented routes and hypotheses</caption><thead><tr><th scope="col">Payer</th><th scope="col">Instrument</th><th scope="col">Pays for</th><th scope="col">Status</th></tr></thead>
           <tbody>{financing.map((f) => <tr><td>{f.link ? <a href={f.link.href}>{f.payer}</a> : f.payer}<br /><span class="basis">{BASIS_LABEL[f.basis]}</span></td><td>{f.instrument}</td><td>{f.paysFor}</td><td>{f.status}</td></tr>)}</tbody></table>
       </div>
@@ -101,7 +101,7 @@ const allSources = [...new Set([...x.sources, ...x.facts.map((f) => f.source), .
   .actor-map h3 { font-size: 1.05rem; margin: 0.2rem 0 0.4rem; font-family: var(--font-sans); }
   .actor-map ul { padding-left: 1.1em; margin: 0; }
   .inspect { display: inline; }
-  .inspect summary { display: inline; cursor: pointer; text-decoration: underline; min-height: 24px; }
+  .inspect summary { display: inline-block; min-height: 24px; line-height: 24px; cursor: pointer; text-decoration: underline; }
   .inspect blockquote { margin: 6px 0; font-size: 0.95rem; }
   .next-action { display: flex; flex-wrap: wrap; gap: 8px; margin: 1rem 0; }
   .next-action .btn { white-space: normal; }
