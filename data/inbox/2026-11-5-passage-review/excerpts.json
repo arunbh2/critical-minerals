@@ -1,7 +1,7 @@
 {
   "batch": "2026-11-5-passage-review",
-  "checkedAt": "2026-11-28T06:35:22.935Z",
-  "note": "Short excerpts (about 180 characters) around each found term, kept as evidence. Not for republication.",
+  "checkedAt": "2026-11-28T06:44:04.674Z",
+  "note": "Short excerpts (about 180 characters) around each found term, kept as evidence. Not for republication. Excerpts for sources that could not be read this run are carried forward from their last successful reading.",
   "excerpts": [
     {
       "source": "tribune-ncmm-2025",

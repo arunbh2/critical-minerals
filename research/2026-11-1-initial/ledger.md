@@ -1,6 +1,6 @@
 # Research ledger: 2026-11-1-initial
 
-Sources fetched: 2026-11-28T06:33:53.600Z. Gate run: 2026-11-28T06:41:26.051Z.
+Sources fetched: 2026-11-28T06:42:38.804Z. Gate run: 2026-11-28T06:42:38.839Z.
 
 ## Passage located (13)
 

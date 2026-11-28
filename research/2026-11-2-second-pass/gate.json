@@ -1,7 +1,7 @@
 {
   "batch": "2026-11-2-second-pass",
-  "gatedAt": "2026-11-28T06:41:26.191Z",
-  "checkedAt": "2026-11-28T06:34:55.034Z",
+  "gatedAt": "2026-11-28T06:43:38.794Z",
+  "checkedAt": "2026-11-28T06:43:38.762Z",
   "results": [
     {
       "claim": "c-refining-top3-2024",
@@ -273,12 +273,14 @@
         {
           "term": "battery waste management rules",
           "foundIn": [
+            "lawrbit-bwmr-2022",
             "mondaq-bwmr-2022"
           ]
         },
         {
           "term": "extended producer responsibility",
           "foundIn": [
+            "lawrbit-bwmr-2022",
             "mondaq-bwmr-2022"
           ]
         }

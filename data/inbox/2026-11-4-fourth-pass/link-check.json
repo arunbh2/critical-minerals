@@ -1,6 +1,6 @@
 {
   "batch": "2026-11-4-fourth-pass",
-  "checkedAt": "2026-11-28T06:35:19.126Z",
+  "checkedAt": "2026-11-28T06:44:00.622Z",
   "results": [
     {
       "source": "iea-gcmo-2025-es",
@@ -43,7 +43,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:19.126Z"
+      "lastReadAt": "2026-11-28T06:44:00.622Z"
     },
     {
       "source": "northernminer-gcmo-2025",
@@ -65,7 +65,7 @@
           ]
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:19.126Z"
+      "lastReadAt": "2026-11-28T06:44:00.622Z"
     },
     {
       "source": "iea-gcmo-2025-overview",
@@ -148,7 +148,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:19.126Z"
+      "lastReadAt": "2026-11-28T06:44:00.622Z"
     },
     {
       "source": "iea-gcmo-2026",
@@ -227,7 +227,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:19.126Z"
+      "lastReadAt": "2026-11-28T06:44:00.622Z"
     },
     {
       "source": "invezz-cm-2023",
@@ -311,7 +311,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:19.126Z"
+      "lastReadAt": "2026-11-28T06:44:00.622Z"
     },
     {
       "source": "prs-mmdr-2023",
@@ -333,7 +333,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:19.126Z"
+      "lastReadAt": "2026-11-28T06:44:00.622Z"
     },
     {
       "source": "iea-policy-mmdr-2023",
@@ -399,7 +399,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:19.126Z"
+      "lastReadAt": "2026-11-28T06:44:00.622Z"
     },
     {
       "source": "pib-bwmr-2022",
@@ -445,21 +445,22 @@
       "source": "lawrbit-bwmr-2022",
       "url": "https://www.lawrbit.com/article/batteries-waste-management-rules/",
       "finalUrl": "https://www.lawrbit.com/article/batteries-waste-management-rules/",
-      "status": 403,
-      "contentType": "text/html",
-      "textLength": 0,
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "textLength": 13351,
       "error": null,
       "checks": [
         {
           "claim": "c-india-bwmr-2022",
-          "found": [],
-          "missing": [
+          "found": [
             "battery waste management rules",
             "extended producer responsibility",
             "2022"
-          ]
+          ],
+          "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:44:00.622Z"
     },
     {
       "source": "mondaq-bwmr-2022",
@@ -480,7 +481,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:19.126Z"
+      "lastReadAt": "2026-11-28T06:44:00.622Z"
     },
     {
       "source": "iea-policy-indonesia-nickel",
@@ -519,7 +520,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:19.126Z"
+      "lastReadAt": "2026-11-28T06:44:00.622Z"
     },
     {
       "source": "nrf-nickel-regulation",
@@ -563,7 +564,7 @@
           ]
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:19.126Z"
+      "lastReadAt": "2026-11-28T06:44:00.622Z"
     },
     {
       "source": "jakpost-morowali-2023-12-27",
@@ -587,7 +588,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:19.126Z"
+      "lastReadAt": "2026-11-28T06:44:00.622Z"
     },
     {
       "source": "bhrrc-morowali-2023",
@@ -632,7 +633,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:19.126Z"
+      "lastReadAt": "2026-11-28T06:44:00.622Z"
     },
     {
       "source": "usgs-mcs-2025",
@@ -655,7 +656,7 @@
           ]
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:19.126Z"
+      "lastReadAt": "2026-11-28T06:44:00.622Z"
     },
     {
       "source": "iea-policy-drc-cobalt",
@@ -698,7 +699,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:19.126Z"
+      "lastReadAt": "2026-11-28T06:44:00.622Z"
     },
     {
       "source": "mw-drc-quotas-2025",
@@ -776,7 +777,7 @@
           ]
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:19.126Z"
+      "lastReadAt": "2026-11-28T06:44:00.622Z"
     },
     {
       "source": "csis-ree-2025",
@@ -849,7 +850,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:19.126Z"
+      "lastReadAt": "2026-11-28T06:44:00.622Z"
     },
     {
       "source": "te-crma-2024",
@@ -879,7 +880,7 @@
       "finalUrl": "https://www.miningweekly.com/article/eu-designates-47-strategic-raw-materials-projects-to-strengthen-supply-chain-2025-03-26",
       "status": 200,
       "contentType": "text/html; charset=UTF-8",
-      "textLength": 17052,
+      "textLength": 17058,
       "error": null,
       "checks": [
         {
@@ -894,7 +895,7 @@
           ]
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:19.126Z"
+      "lastReadAt": "2026-11-28T06:44:00.622Z"
     },
     {
       "source": "nsenergy-eu-13-2025",
@@ -916,7 +917,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:19.126Z"
+      "lastReadAt": "2026-11-28T06:44:00.622Z"
     },
     {
       "source": "spg-eu-13-projects",
@@ -995,7 +996,7 @@
           ]
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:19.126Z"
+      "lastReadAt": "2026-11-28T06:44:00.622Z"
     },
     {
       "source": "fieldfisher-batteries",
@@ -1044,7 +1045,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:19.126Z"
+      "lastReadAt": "2026-11-28T06:44:00.622Z"
     },
     {
       "source": "iisd-un-panel-2024",
@@ -1109,7 +1110,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:19.126Z"
+      "lastReadAt": "2026-11-28T06:44:00.622Z"
     },
     {
       "source": "miningcom-csm-2019",
@@ -1132,7 +1133,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:19.126Z"
+      "lastReadAt": "2026-11-28T06:44:00.622Z"
     },
     {
       "source": "wb-csm",
@@ -1156,7 +1157,7 @@
           ]
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:19.126Z"
+      "lastReadAt": "2026-11-28T06:44:00.622Z"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "batch": "2026-11-5-passage-review",
-  "checkedAt": "2026-11-28T06:35:22.935Z",
+  "checkedAt": "2026-11-28T06:44:04.674Z",
   "results": [
     {
       "source": "pmindia-ncmm-2025",
@@ -45,7 +45,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:22.935Z"
+      "lastReadAt": "2026-11-28T06:44:04.674Z"
     },
     {
       "source": "prs-mmdr-2023",
@@ -68,7 +68,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:22.935Z"
+      "lastReadAt": "2026-11-28T06:44:04.674Z"
     },
     {
       "source": "iea-policy-mmdr-2023",
@@ -131,7 +131,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:22.935Z"
+      "lastReadAt": "2026-11-28T06:44:04.674Z"
     },
     {
       "source": "nrf-nickel-regulation",
@@ -176,7 +176,7 @@
           ]
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:22.935Z"
+      "lastReadAt": "2026-11-28T06:44:04.674Z"
     },
     {
       "source": "jakpost-morowali-2023-12-27",
@@ -200,7 +200,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:22.935Z"
+      "lastReadAt": "2026-11-28T06:44:04.674Z"
     },
     {
       "source": "bhrrc-morowali-2023",
@@ -264,7 +264,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:22.935Z"
+      "lastReadAt": "2026-11-28T06:44:04.674Z"
     },
     {
       "source": "mw-drc-quotas-2025",
@@ -324,7 +324,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:22.935Z"
+      "lastReadAt": "2026-11-28T06:44:04.674Z"
     },
     {
       "source": "council-crma",
@@ -369,7 +369,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:22.935Z"
+      "lastReadAt": "2026-11-28T06:44:04.674Z"
     },
     {
       "source": "te-crma-2024",
@@ -414,7 +414,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:35:22.935Z"
+      "lastReadAt": "2026-11-28T06:44:04.674Z"
     },
     {
       "source": "iisd-un-panel-2024",

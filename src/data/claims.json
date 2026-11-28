@@ -370,6 +370,7 @@
     "checkedAt": "2026-11-28",
     "batch": "2026-11-4-fourth-pass",
     "evidenceSources": [
+      "lawrbit-bwmr-2022",
       "mondaq-bwmr-2022"
     ],
     "kind": "reported-fact",

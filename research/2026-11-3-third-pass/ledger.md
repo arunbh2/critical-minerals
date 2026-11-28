@@ -1,6 +1,6 @@
 # Research ledger: 2026-11-3-third-pass
 
-Sources fetched: 2026-11-28T06:34:57.604Z. Gate run: 2026-11-28T06:41:26.325Z.
+Sources fetched: 2026-11-28T06:43:40.884Z. Gate run: 2026-11-28T06:43:40.911Z.
 
 ## Passage located (2)
 

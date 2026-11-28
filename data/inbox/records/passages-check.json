@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-28T06:35:32.155Z",
+  "checkedAt": "2026-11-28T06:44:18.240Z",
   "note": "Technical check of recorded passages. Not an editorial review; never changes record status.",
   "sources": [
     {
@@ -69,6 +69,12 @@
         {
           "file": "dossiers",
           "record": "india-battery-recovery-livelihoods",
+          "quote": "open for applications effective 02.10.2025 for a period of six (6) months i.e. up to 01.04.2026",
+          "located": null
+        },
+        {
+          "file": "briefings",
+          "record": "2026-11-28",
           "quote": "open for applications effective 02.10.2025 for a period of six (6) months i.e. up to 01.04.2026",
           "located": null
         },
@@ -202,7 +208,7 @@
       "textLength": 9820,
       "readable": true,
       "textHash": "f7d625c85bb3fec9",
-      "changedSinceLastCheck": true,
+      "changedSinceLastCheck": false,
       "passages": [
         {
           "file": "dossiers",
@@ -243,8 +249,50 @@
       ]
     },
     {
-      "source": "eiti-consultancies",
-      "url": "https://eiti.org/consultancy-opportunities",
+      "source": "rvo-ddp-countries",
+      "url": "https://www.rvo.nl/subsidies-financiering/partnerlanden-ddp",
+      "status": 200,
+      "error": null,
+      "textLength": 2331,
+      "readable": true,
+      "textHash": "72b975ab94acdcf1",
+      "changedSinceLastCheck": false,
+      "passages": [
+        {
+          "file": "briefings",
+          "record": "2026-11-28",
+          "quote": "Landbouw, tuinbouw, afvalmanagement, CRM",
+          "located": true
+        },
+        {
+          "file": "programmes",
+          "record": "dutch-diamonds-partnerships",
+          "quote": "Landbouw, tuinbouw, afvalmanagement, CRM",
+          "located": true
+        },
+        {
+          "file": "programmes",
+          "record": "dutch-diamonds-partnerships",
+          "quote": "Tuinbouw, groene waterstof, CRM",
+          "located": true
+        },
+        {
+          "file": "programmes",
+          "record": "dutch-diamonds-partnerships",
+          "quote": "Tuinbouw (open en bedekte teelt en zaadsector ontwikkeling), palmolie",
+          "located": true
+        },
+        {
+          "file": "opportunities",
+          "record": "dutch-diamonds-partnerships-2026-27",
+          "quote": "Landbouw, tuinbouw, afvalmanagement, CRM",
+          "located": true
+        }
+      ]
+    },
+    {
+      "source": "eiti-validation-pool-2026",
+      "url": "https://eiti.org/call-for-proposals/consultancy-opportunity-consultants-support-international-secretariats-validation",
       "status": 403,
       "error": null,
       "textLength": 0,
@@ -253,16 +301,202 @@
       "changedSinceLastCheck": false,
       "passages": [
         {
+          "file": "briefings",
+          "record": "2026-11-28",
+          "quote": "complete all three steps by 31 December 2026",
+          "located": null
+        },
+        {
+          "file": "opportunities",
+          "record": "eiti-validation-consultant-pool-2026",
+          "quote": "Each assignment relates to one Validation and is expected to take 15–25 consultancy days over 6–8 months.",
+          "located": null
+        },
+        {
+          "file": "opportunities",
+          "record": "eiti-validation-consultant-pool-2026",
+          "quote": "complete all three steps by 31 December 2026",
+          "located": null
+        },
+        {
+          "file": "opportunities",
+          "record": "eiti-validation-consultant-pool-2026",
+          "quote": "It does not constitute accreditation, certification or endorsement by the EITI, and it does not guarantee any assignment.",
+          "located": null
+        }
+      ]
+    },
+    {
+      "source": "hewlett-grants-minerals",
+      "url": "https://hewlett.org/grants/?_grant_search=minerals",
+      "status": 200,
+      "error": null,
+      "textLength": 6740,
+      "readable": true,
+      "textHash": "e952b6fb27ce08e4",
+      "changedSinceLastCheck": false,
+      "passages": [
+        {
+          "file": "briefings",
+          "record": "2026-11-28",
+          "quote": "This support will strengthen community participation in benefit-sharing and accountability processes",
+          "located": true
+        },
+        {
+          "file": "organisations",
+          "record": "hewlett",
+          "quote": "for a program on the responsible and equitable sourcing of minerals for energy transition",
+          "located": true
+        },
+        {
+          "file": "organisations",
+          "record": "african-climate-foundation",
+          "quote": "The African Climate Foundation is a regranter working on climate change and development.",
+          "located": true
+        },
+        {
+          "file": "organisations",
+          "record": "tjna",
+          "quote": "This support will strengthen community participation in benefit-sharing and accountability processes",
+          "located": true
+        },
+        {
+          "file": "organisations",
+          "record": "conservation-science-partners",
+          "quote": "for critical minerals mapping and convening project",
+          "located": true
+        },
+        {
+          "file": "organisations",
+          "record": "resource-justice-network",
+          "quote": "for building civil society understanding on transition minerals with Chinese stakeholders in Africa",
+          "located": true
+        },
+        {
+          "file": "organisations",
+          "record": "stimson",
+          "quote": "for Minerals for a New Industrial Age",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "hewlett-tjna-2025",
+          "quote": "for a program on the responsible and equitable sourcing of minerals for energy transition",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "hewlett-tjna-2025",
+          "quote": "Awarded: November 8, 2025",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "hewlett-acf-2025",
+          "quote": "for responsible and equitable sourcing of minerals for energy transition",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "hewlett-acf-2025",
+          "quote": "Awarded: November 4, 2025",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "hewlett-climateworks-2025",
+          "quote": "for Minerals for the Energy Transition Program",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "hewlett-climateworks-2025",
+          "quote": "Awarded: October 14, 2025",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "hewlett-csp-2025",
+          "quote": "for critical minerals mapping and convening project",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "hewlett-csp-2025",
+          "quote": "Awarded: October 7, 2025",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "hewlett-stimson-2025",
+          "quote": "for Minerals for a New Industrial Age",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "hewlett-stimson-2025",
+          "quote": "Awarded: November 6, 2025",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "hewlett-rjn-2024",
+          "quote": "for building civil society understanding on transition minerals with Chinese stakeholders in Africa",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "hewlett-rjn-2024",
+          "quote": "Awarded: September 28, 2024",
+          "located": true
+        }
+      ]
+    },
+    {
+      "source": "devtracker-emerge",
+      "url": "https://devtracker.fcdo.gov.uk/programme/GB-GOV-1-400214/summary",
+      "status": 200,
+      "error": null,
+      "textLength": 3410,
+      "readable": true,
+      "textHash": "d611f7a01bdb8587",
+      "changedSinceLastCheck": false,
+      "passages": [
+        {
+          "file": "briefings",
+          "record": "2026-11-28",
+          "quote": "This programme will spend up to £3.015 million over two years",
+          "located": true
+        },
+        {
+          "file": "awards",
+          "record": "fcdo-nrgi-emerge",
+          "quote": "This programme will spend up to £3.015 million over two years",
+          "located": true
+        }
+      ]
+    },
+    {
+      "source": "eiti-consultancies",
+      "url": "https://eiti.org/consultancy-opportunities",
+      "status": 200,
+      "error": null,
+      "textLength": 7017,
+      "readable": true,
+      "textHash": "58bfd6665579b7af",
+      "changedSinceLastCheck": false,
+      "passages": [
+        {
           "file": "organisations",
           "record": "eiti",
           "quote": "The EITI International Secretariat administers entrusted funds on behalf of its donors",
-          "located": null
+          "located": true
         },
         {
           "file": "opportunities",
           "record": "eiti-kazakhstan-independent-administrator-2026",
           "quote": "The following opportunities are currently open for applications or bids.",
-          "located": null
+          "located": true
         }
       ]
     },
@@ -459,6 +693,24 @@
       ]
     },
     {
+      "source": "cse-jobs",
+      "url": "https://www.cseindia.org/jobs",
+      "status": 200,
+      "error": null,
+      "textLength": 3032,
+      "readable": true,
+      "textHash": "98b6e7689de97834",
+      "changedSinceLastCheck": false,
+      "passages": [
+        {
+          "file": "organisations",
+          "record": "cse",
+          "quote": "Currently we do not have any vacancies.",
+          "located": true
+        }
+      ]
+    },
+    {
       "source": "rvo-fft",
       "url": "https://english.rvo.nl/subsidies-financing/fair-focus-trade",
       "status": 200,
@@ -567,126 +819,6 @@
       ]
     },
     {
-      "source": "hewlett-grants-minerals",
-      "url": "https://hewlett.org/grants/?_grant_search=minerals",
-      "status": 200,
-      "error": null,
-      "textLength": 6740,
-      "readable": true,
-      "textHash": "e952b6fb27ce08e4",
-      "changedSinceLastCheck": false,
-      "passages": [
-        {
-          "file": "organisations",
-          "record": "hewlett",
-          "quote": "for a program on the responsible and equitable sourcing of minerals for energy transition",
-          "located": true
-        },
-        {
-          "file": "organisations",
-          "record": "african-climate-foundation",
-          "quote": "The African Climate Foundation is a regranter working on climate change and development.",
-          "located": true
-        },
-        {
-          "file": "organisations",
-          "record": "tjna",
-          "quote": "This support will strengthen community participation in benefit-sharing and accountability processes",
-          "located": true
-        },
-        {
-          "file": "organisations",
-          "record": "conservation-science-partners",
-          "quote": "for critical minerals mapping and convening project",
-          "located": true
-        },
-        {
-          "file": "organisations",
-          "record": "resource-justice-network",
-          "quote": "for building civil society understanding on transition minerals with Chinese stakeholders in Africa",
-          "located": true
-        },
-        {
-          "file": "organisations",
-          "record": "stimson",
-          "quote": "for Minerals for a New Industrial Age",
-          "located": true
-        },
-        {
-          "file": "awards",
-          "record": "hewlett-tjna-2025",
-          "quote": "for a program on the responsible and equitable sourcing of minerals for energy transition",
-          "located": true
-        },
-        {
-          "file": "awards",
-          "record": "hewlett-tjna-2025",
-          "quote": "Awarded: November 8, 2025",
-          "located": true
-        },
-        {
-          "file": "awards",
-          "record": "hewlett-acf-2025",
-          "quote": "for responsible and equitable sourcing of minerals for energy transition",
-          "located": true
-        },
-        {
-          "file": "awards",
-          "record": "hewlett-acf-2025",
-          "quote": "Awarded: November 4, 2025",
-          "located": true
-        },
-        {
-          "file": "awards",
-          "record": "hewlett-climateworks-2025",
-          "quote": "for Minerals for the Energy Transition Program",
-          "located": true
-        },
-        {
-          "file": "awards",
-          "record": "hewlett-climateworks-2025",
-          "quote": "Awarded: October 14, 2025",
-          "located": true
-        },
-        {
-          "file": "awards",
-          "record": "hewlett-csp-2025",
-          "quote": "for critical minerals mapping and convening project",
-          "located": true
-        },
-        {
-          "file": "awards",
-          "record": "hewlett-csp-2025",
-          "quote": "Awarded: October 7, 2025",
-          "located": true
-        },
-        {
-          "file": "awards",
-          "record": "hewlett-stimson-2025",
-          "quote": "for Minerals for a New Industrial Age",
-          "located": true
-        },
-        {
-          "file": "awards",
-          "record": "hewlett-stimson-2025",
-          "quote": "Awarded: November 6, 2025",
-          "located": true
-        },
-        {
-          "file": "awards",
-          "record": "hewlett-rjn-2024",
-          "quote": "for building civil society understanding on transition minerals with Chinese stakeholders in Africa",
-          "located": true
-        },
-        {
-          "file": "awards",
-          "record": "hewlett-rjn-2024",
-          "quote": "Awarded: September 28, 2024",
-          "located": true
-        }
-      ]
-    },
-    {
       "source": "hewlett-grants-mining",
       "url": "https://hewlett.org/grants/?_grant_search=mining",
       "status": 200,
@@ -724,42 +856,6 @@
           "file": "awards",
           "record": "hewlett-wcs-2024",
           "quote": "Awarded: September 28, 2024",
-          "located": true
-        }
-      ]
-    },
-    {
-      "source": "rvo-ddp-countries",
-      "url": "https://www.rvo.nl/subsidies-financiering/partnerlanden-ddp",
-      "status": 200,
-      "error": null,
-      "textLength": 2331,
-      "readable": true,
-      "textHash": "72b975ab94acdcf1",
-      "changedSinceLastCheck": false,
-      "passages": [
-        {
-          "file": "programmes",
-          "record": "dutch-diamonds-partnerships",
-          "quote": "Landbouw, tuinbouw, afvalmanagement, CRM",
-          "located": true
-        },
-        {
-          "file": "programmes",
-          "record": "dutch-diamonds-partnerships",
-          "quote": "Tuinbouw, groene waterstof, CRM",
-          "located": true
-        },
-        {
-          "file": "programmes",
-          "record": "dutch-diamonds-partnerships",
-          "quote": "Tuinbouw (open en bedekte teelt en zaadsector ontwikkeling), palmolie",
-          "located": true
-        },
-        {
-          "file": "opportunities",
-          "record": "dutch-diamonds-partnerships-2026-27",
-          "quote": "Landbouw, tuinbouw, afvalmanagement, CRM",
           "located": true
         }
       ]
@@ -807,24 +903,6 @@
       ]
     },
     {
-      "source": "devtracker-emerge",
-      "url": "https://devtracker.fcdo.gov.uk/programme/GB-GOV-1-400214/summary",
-      "status": 200,
-      "error": null,
-      "textLength": 3410,
-      "readable": true,
-      "textHash": "d611f7a01bdb8587",
-      "changedSinceLastCheck": false,
-      "passages": [
-        {
-          "file": "awards",
-          "record": "fcdo-nrgi-emerge",
-          "quote": "This programme will spend up to £3.015 million over two years",
-          "located": true
-        }
-      ]
-    },
-    {
       "source": "eiti-kz-ia-2026",
       "url": "https://eiti.org/call-for-proposals/consultancy-opportunity-independent-administrator-kazakhstan-eiti-reporting",
       "status": 200,
@@ -844,36 +922,6 @@
           "file": "opportunities",
           "record": "eiti-kazakhstan-independent-administrator-2026",
           "quote": "by the close of 31 December 2026",
-          "located": true
-        }
-      ]
-    },
-    {
-      "source": "eiti-validation-pool-2026",
-      "url": "https://eiti.org/call-for-proposals/consultancy-opportunity-consultants-support-international-secretariats-validation",
-      "status": 200,
-      "error": null,
-      "textLength": 5209,
-      "readable": true,
-      "textHash": "7b7cc0178f471821",
-      "changedSinceLastCheck": false,
-      "passages": [
-        {
-          "file": "opportunities",
-          "record": "eiti-validation-consultant-pool-2026",
-          "quote": "Each assignment relates to one Validation and is expected to take 15–25 consultancy days over 6–8 months.",
-          "located": true
-        },
-        {
-          "file": "opportunities",
-          "record": "eiti-validation-consultant-pool-2026",
-          "quote": "complete all three steps by 31 December 2026",
-          "located": true
-        },
-        {
-          "file": "opportunities",
-          "record": "eiti-validation-consultant-pool-2026",
-          "quote": "It does not constitute accreditation, certification or endorsement by the EITI, and it does not guarantee any assignment.",
           "located": true
         }
       ]

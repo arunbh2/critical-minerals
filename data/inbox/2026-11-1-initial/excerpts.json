@@ -1,7 +1,7 @@
 {
   "batch": "2026-11-1-initial",
-  "checkedAt": "2026-11-28T06:33:53.600Z",
-  "note": "Short excerpts (about 180 characters) around each found term, kept as evidence. Not for republication.",
+  "checkedAt": "2026-11-28T06:42:38.804Z",
+  "note": "Short excerpts (about 180 characters) around each found term, kept as evidence. Not for republication. Excerpts for sources that could not be read this run are carried forward from their last successful reading.",
   "excerpts": [
     {
       "source": "iep-cm-2023",

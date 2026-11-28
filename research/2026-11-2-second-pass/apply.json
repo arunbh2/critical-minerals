@@ -1,6 +1,6 @@
 {
   "batch": "2026-11-2-second-pass",
-  "appliedAt": "2026-11-28T06:41:26.223Z",
+  "appliedAt": "2026-11-28T06:43:38.819Z",
   "changes": [
     {
       "claim": "c-refining-top3-2024",
@@ -88,6 +88,7 @@
       "from": "not-verified",
       "to": "secondary",
       "evidenceSources": [
+        "lawrbit-bwmr-2022",
         "mondaq-bwmr-2022"
       ]
     },
