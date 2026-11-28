@@ -1,0 +1,62 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import RecordMeta from '../../../components/RecordMeta.astro';
+import OpStatus from '../../../components/funding/OpStatus.astro';
+import { hrefFor, vocabLabel } from '../../../lib/content';
+import { formatMoney } from '../../../lib/opportunity.js';
+import { url } from '../../../lib/url';
+export async function getStaticPaths() {
+  return (await getCollection('goals')).filter((g) => !g.data.draft).map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const g = entry.data;
+const lookup = async (type: string, id: string) => (await getCollection(type as any)).find((e: any) => e.id === id) as any;
+const precedents = await Promise.all(g.precedents.map(async (p) => ({ ...p, e: await lookup(p.type, p.id) })));
+const dossiers = (await getCollection('dossiers')).filter((d) => g.dossiers.includes(d.id));
+const kindLabel: Record<string, string> = { awards: 'Award', programmes: 'Programme', finance: 'Finance record', opportunities: 'Opportunity' };
+const amountOf = (p: any) => p.type === 'awards' ? formatMoney(p.e.data.amount) : p.type === 'programmes' ? (p.e.data.envelope ? formatMoney(p.e.data.envelope) : null) : null;
+---
+<Base title={g.title} shortTitle={g.shortTitle} description={g.summary} type="article" searchType="Funding"
+  jsonld={[{ '@context': 'https://schema.org', '@type': 'Article', headline: g.title, description: g.summary, datePublished: g.published, dateModified: g.reviewed }]}>
+  <div class="wrap">
+    <Breadcrumbs items={[{ label: 'Funding', href: url('funding/') }, { label: 'What are you trying to finance?', href: url('funding/finance-a-change/') }, { label: g.shortTitle ?? g.title }]} />
+    <article class="reading">
+      <p class="kicker red-rule">What are you trying to finance?</p>
+      <h1>{g.title}</h1>
+      <p class="standfirst">{g.question}</p>
+      <RecordMeta published={g.published} reviewed={g.reviewed} reviewDue={g.reviewDue} />
+      <p><strong>The change:</strong> {g.change}</p>
+      <h2>Kinds of money that could support it</h2>
+      <dl class="facts">{g.instruments.map((i) => <><dt>{i.instrument}</dt><dd>{i.why} <span class="meta">Typical payers: {i.payer}.</span></dd></>)}</dl>
+      <h2>What has been funded before</h2>
+      <p class="meta">Documented precedents from our records. A precedent is not an open call.</p>
+      <ul class="record-list">
+        {precedents.map((p) => p.e && (
+          <li data-op-scope>
+            <p class="kicker">{kindLabel[p.type]}</p>
+            <h3><a href={hrefFor(p.type as any, p.id)}>{p.e.data.title}</a></h3>
+            <p>{p.note}{amountOf(p) && <> <span class="meta">{amountOf(p)}.</span></>}</p>
+            {p.type === 'opportunities' && <OpStatus op={p.e.data} />}
+          </li>
+        ))}
+      </ul>
+      <h2>Eligibility constraints to expect</h2>
+      <ul>{g.constraints.map((c) => <li>{c}</li>)}</ul>
+      <h2>Who usually needs to be in the partnership</h2>
+      <ul>{g.partnerships.map((c) => <li>{c}</li>)}</ul>
+      <section class="evidence evidence-meaning" aria-labelledby="hyp-h">
+        <h2 id="hyp-h">A financing hypothesis</h2>
+        <p class="meta">Hypothesis to test, not a confirmed funding package.</p>
+        <p>{g.hypothesis}</p>
+      </section>
+      <h2>Questions to resolve first</h2>
+      <ol>{g.questions.map((q) => <li>{q}</li>)}</ol>
+      {dossiers.length > 0 && <><h2>See it worked through</h2><ul>{dossiers.map((d) => <li><a href={hrefFor('dossiers', d.id)}>{d.data.title}</a></li>)}</ul></>}
+      <p class="next-action"><a class="btn btn-primary" href={url(`tools/briefing-builder/?purpose=funding&issue=${g.issues[0] ?? ''}`)}>Prepare a funding-conversation briefing</a></p>
+      {g.pathways.length > 0 && <p class="sans">People who do this work: {g.pathways.map((p, i) => <>{i > 0 && ', '}<a href={url(`careers/pathways/${p}/`)}>{vocabLabel('roleFamilies', p)}</a></>)}</p>}
+    </article>
+  </div>
+</Base>
+<style>.next-action { margin: 1.5rem 0; } .next-action .btn { white-space: normal; }</style>

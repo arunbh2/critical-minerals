@@ -307,6 +307,20 @@ const dossiers = defineCollection({
   }),
 });
 
+// Financing goals: "What are you trying to finance?" Problem-based funding guidance that
+// links to existing records. Hypotheses are labelled; precedents are not opportunities.
+const goals = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/goals' }),
+  schema: z.object({
+    title: z.string(), shortTitle: z.string().optional(), summary: z.string().max(320), question: z.string(), change: z.string(), order: z.number().int(),
+    instruments: z.array(z.object({ instrument: z.string(), why: z.string(), payer: z.string() })).min(2),
+    precedents: z.array(z.object({ type: z.enum(['programmes', 'finance', 'awards', 'opportunities']), id: z.string(), note: z.string() })).min(1),
+    constraints: z.array(z.string()).min(1), partnerships: z.array(z.string()).min(1), hypothesis: z.string(), questions: z.array(z.string()).min(3),
+    dossiers: z.array(z.string()).default([]), pathways: z.array(z.string()).default([]), issues: z.array(z.string()).default([]),
+    published: date, reviewed: date, reviewDue: date, draft: z.boolean().default(false),
+  }),
+});
+
 // Career pathways: evergreen guidance, labelled as our interpretation. Illustrative job
 // titles are examples, not vacancies.
 const pathways = defineCollection({
@@ -370,12 +384,12 @@ const claims = defineCollection({
 });
 
 export const schemas = Object.fromEntries(
-  Object.entries({ learn, minerals, countries, issues, cases, updates, organisations, finance, policies, sources, claims, programmes, awards, opportunities, pathways, dossiers })
+  Object.entries({ learn, minerals, countries, issues, cases, updates, organisations, finance, policies, sources, claims, programmes, awards, opportunities, pathways, dossiers, goals })
     .map(([k, c]) => [k, (c as any).schema]),
 ) as Record<string, z.ZodType>;
 
 export const collections = {
   learn, minerals, countries, issues, cases, updates,
   organisations, finance, policies, sources, claims,
-  programmes, awards, opportunities, pathways, dossiers,
+  programmes, awards, opportunities, pathways, dossiers, goals,
 };

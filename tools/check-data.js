@@ -35,7 +35,7 @@ function loadJson(p) {
   return arr.map((r) => ({ id: r.id, data: r }));
 }
 
-const md = Object.fromEntries(['learn', 'minerals', 'countries', 'issues', 'cases', 'updates', 'pathways', 'dossiers'].map((c) => [c, loadMd(`src/content/${c}`)]));
+const md = Object.fromEntries(['learn', 'minerals', 'countries', 'issues', 'cases', 'updates', 'pathways', 'dossiers', 'goals'].map((c) => [c, loadMd(`src/content/${c}`)]));
 const js = {
   organisations: loadJson('src/data/organisations.json'),
   finance: loadJson('src/data/finance.json'),
@@ -162,6 +162,12 @@ for (const d of md.dossiers) {
   for (const f of x.financing ?? []) if (f.record && !(md[f.record.type] ?? js[f.record.type])?.some((e) => e.id === f.record.id)) err(`${w}: financing links to unknown ${f.record.type} "${f.record.id}"`);
   for (const c of x.contributions ?? []) if (c.pathway && !vset('roleFamilies').has(c.pathway)) err(`${w}: unknown pathway "${c.pathway}"`);
   for (const a of [...(x.affected ?? []), ...(x.actors ?? []), ...(x.responses ?? [])]) if (a.basis === 'reported' && !a.source) err(`${w}: an item marked "reported" needs a source ("${(a.who ?? a.name ?? a.what).slice(0, 40)}")`);
+}
+for (const g of md.goals) {
+  const w = `goals/${g.id}`;
+  for (const p of g.data.precedents ?? []) if (!(js[p.type] ?? []).some((e) => e.id === p.id)) err(`${w}: precedent links to unknown ${p.type} "${p.id}"`);
+  for (const d of g.data.dossiers ?? []) if (!md.dossiers.some((e) => e.id === d)) err(`${w}: unknown dossier "${d}"`);
+  for (const p of g.data.pathways ?? []) if (!vset('roleFamilies').has(p)) err(`${w}: unknown pathway "${p}"`);
 }
 for (const p of md.pathways) {
   for (const l of p.data.learning ?? []) if (!known.sources.has(l.source)) err(`pathways/${p.id}: unknown learning source "${l.source}"`);

@@ -26,6 +26,7 @@ const nrgiScreen = screening.find((s) => s.source === 'nrgi-funders')!;
       <p class="standfirst">Who supplies the money, who manages it, who has received it, and whether anyone can apply now. These are different questions, and the answers are often different organisations.</p>
     </header>
 
+    <p class="lead-entrance reading"><a class="btn btn-primary" href={url('funding/finance-a-change/')}>What are you trying to finance?</a> <span class="meta">Start from the change: community participation, worker protection, responsible recycling, water and preparedness, revenue accountability, or research and preparation.</span></p>
     <ul class="entrances grid grid-3" role="list">
       <li class="panel">
         <h2><a href={url('funding/funders/')}>Explore funders</a></h2>
@@ -95,4 +96,6 @@ const nrgiScreen = screening.find((s) => s.source === 'nrgi-funders')!;
   .entrances h2 { font-size: 1.25rem; margin: 0 0 0.4rem; }
   .entrances p { margin: 0; font-family: var(--font-sans); font-size: 0.95rem; }
   .insights > li { padding: 16px 0; }
+  .lead-entrance { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; margin: 1rem 0 0; }
+  .lead-entrance .btn { white-space: normal; }
 </style>
