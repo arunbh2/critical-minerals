@@ -1,6 +1,6 @@
 {
   "batch": "2026-11-4-fourth-pass",
-  "checkedAt": "2026-11-21T19:05:36.409Z",
+  "checkedAt": "2026-11-28T06:35:19.126Z",
   "results": [
     {
       "source": "iea-gcmo-2025-es",
@@ -29,7 +29,7 @@
       "finalUrl": "https://www.mining.com/iea-sees-little-progress-in-critical-minerals-supply-diversification-urges-policy-action/",
       "status": 200,
       "contentType": "text/html; charset=UTF-8",
-      "textLength": 9548,
+      "textLength": 9613,
       "error": null,
       "checks": [
         {
@@ -50,7 +50,7 @@
       "finalUrl": "https://www.northernminer.com/subscribe-login/?id=1003878837",
       "status": 200,
       "contentType": "text/html; charset=UTF-8",
-      "textLength": 4983,
+      "textLength": 4871,
       "error": null,
       "checks": [
         {
@@ -133,7 +133,7 @@
       "finalUrl": "https://www.globalminingreview.com/mining/17072026/supply-concentration-export-restrictions-and-declining-investment-put-critical-mineral-security-at-risk/",
       "status": 200,
       "contentType": "text/html; charset=utf-8",
-      "textLength": 9061,
+      "textLength": 9078,
       "error": null,
       "checks": [
         {
@@ -314,7 +314,7 @@
       "finalUrl": "https://prsindia.org/billtrack/the-mines-and-minerals-development-and-regulation-amendment-bill-2023",
       "status": 200,
       "contentType": "text/html; charset=UTF-8",
-      "textLength": 7503,
+      "textLength": 7467,
       "error": null,
       "checks": [
         {
@@ -460,7 +460,7 @@
       "finalUrl": "https://www.legal500.com/intelligence/india/environment/navigating-india%27s-battery-waste-regulation",
       "status": 200,
       "contentType": "text/html; charset=utf-8",
-      "textLength": 16975,
+      "textLength": 17006,
       "error": null,
       "checks": [
         {
@@ -537,7 +537,7 @@
       "finalUrl": "https://www.thejakartapost.com/indonesia/2023/12/24/indonesia-nickel-smelter-furnace-blast-kills-13-workers-wounds-38",
       "status": 200,
       "contentType": "text/html; charset=UTF-8",
-      "textLength": 9756,
+      "textLength": 9855,
       "error": null,
       "checks": [
         {
@@ -561,7 +561,7 @@
       "finalUrl": "https://www.thejakartapost.com/business/2023/12/27/as-death-toll-rises-morowali-blast-brings-work-safety-squarely-into-focus",
       "status": 200,
       "contentType": "text/html; charset=UTF-8",
-      "textLength": 9775,
+      "textLength": 9820,
       "error": null,
       "checks": [
         {
@@ -671,7 +671,7 @@
       "finalUrl": "https://www.kitco.com/news/off-the-wire/2025-10-06/congo-permanently-ban-cobalt-exporters-breach-quotas",
       "status": 200,
       "contentType": "text/html; charset=utf-8",
-      "textLength": 4514,
+      "textLength": 4440,
       "error": null,
       "checks": [
         {
@@ -767,14 +767,15 @@
       "source": "csis-ree-2025",
       "url": "https://www.csis.org/analysis/consequences-chinas-new-rare-earths-export-restrictions",
       "finalUrl": "https://www.csis.org/analysis/consequences-chinas-new-rare-earths-export-restrictions",
-      "status": 200,
+      "status": 403,
       "contentType": "text/html; charset=UTF-8",
-      "textLength": 16524,
+      "textLength": 0,
       "error": null,
       "checks": [
         {
           "claim": "c-china-ree-2025",
-          "found": [
+          "found": [],
+          "missing": [
             "samarium",
             "gadolinium",
             "terbium",
@@ -784,8 +785,7 @@
             "yttrium",
             "april",
             "2025"
-          ],
-          "missing": []
+          ]
         }
       ]
     },
@@ -817,7 +817,7 @@
       "finalUrl": "https://connections.nortonrosefulbright.com/post/102j3ah/the-critical-raw-materials-act-has-been-formally-adopted-what-do-you-need-to-kno",
       "status": 200,
       "contentType": "text/html; charset=utf-8",
-      "textLength": 9231,
+      "textLength": 9322,
       "error": null,
       "checks": [
         {
@@ -861,7 +861,7 @@
       "finalUrl": "https://www.miningweekly.com/article/eu-designates-47-strategic-raw-materials-projects-to-strengthen-supply-chain-2025-03-26",
       "status": 200,
       "contentType": "text/html; charset=UTF-8",
-      "textLength": 17227,
+      "textLength": 17052,
       "error": null,
       "checks": [
         {
@@ -883,7 +883,7 @@
       "finalUrl": "https://www.nsenergybusiness.com/news/eu-endorses-13-overseas-strategic-projects-for-raw-material-access/",
       "status": 200,
       "contentType": "text/html; charset=UTF-8",
-      "textLength": 9862,
+      "textLength": 9972,
       "error": null,
       "checks": [
         {
@@ -923,14 +923,15 @@
       "source": "eurlex-batteries",
       "url": "https://eur-lex.europa.eu/EN/legal-content/summary/sustainability-rules-for-batteries-and-waste-batteries.html",
       "finalUrl": "https://eur-lex.europa.eu/EN/legal-content/summary/sustainability-rules-for-batteries-and-waste-batteries.html",
-      "status": 200,
+      "status": 202,
       "contentType": "text/html; charset=UTF-8",
-      "textLength": 11144,
+      "textLength": 159,
       "error": null,
       "checks": [
         {
           "claim": "c-eu-batteries",
-          "found": [
+          "found": [],
+          "missing": [
             "50%",
             "80%",
             "90%",
@@ -941,8 +942,7 @@
             "2027",
             "2031",
             "passport"
-          ],
-          "missing": []
+          ]
         }
       ]
     },
@@ -1046,19 +1046,18 @@
     {
       "source": "chn-jetp-2022",
       "url": "https://climatechangenews.com/2022/11/15/rich-nations-banks-pledge-20bn-for-indonesias-coal-to-clean-switch/",
-      "finalUrl": "https://www.climatechangenews.com/2022/11/15/rich-nations-banks-pledge-20bn-for-indonesias-coal-to-clean-switch/",
-      "status": 200,
+      "finalUrl": "https://climatechangenews.com/2022/11/15/rich-nations-banks-pledge-20bn-for-indonesias-coal-to-clean-switch/",
+      "status": 403,
       "contentType": "text/html; charset=UTF-8",
-      "textLength": 9626,
+      "textLength": 0,
       "error": null,
       "checks": [
         {
           "claim": "c-jetp-indonesia",
-          "found": [
-            "20bn | 20 billion"
-          ],
+          "found": [],
           "missing": [
             "just energy transition partnership",
+            "20bn | 20 billion",
             "comprehensive investment and policy plan"
           ]
         }
@@ -1090,7 +1089,7 @@
       "finalUrl": "https://www.mining.com/world-bank-germany-rio-anglo-set-climate-smart-mining-fund/",
       "status": 200,
       "contentType": "text/html; charset=UTF-8",
-      "textLength": 6326,
+      "textLength": 6314,
       "error": null,
       "checks": [
         {

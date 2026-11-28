@@ -1,8 +1,8 @@
 # Research ledger: 2026-11-4-fourth-pass
 
-Sources fetched: 2026-11-21T19:05:36.409Z. Gate run: 2026-11-21T19:05:36.456Z.
+Sources fetched: 2026-11-28T06:35:19.126Z. Gate run: 2026-11-28T06:35:19.286Z.
 
-## Passage located (20)
+## Passage located (18)
 
 - **c-refining-top3-2024** (Passage located in a secondary source): Reporting on the International Energy Agency's critical minerals outlook says that across copper, lithium, nickel, cobalt, graphite and rare earth elements, the average market share of the three largest refining countries rose from 82% in 2020 to 86% in 2024.
   - Evidence: "86%" in miningcom-gcmo-2025; "82%" in miningcom-gcmo-2025; "2020" in miningcom-gcmo-2025; "2024" in miningcom-gcmo-2025
@@ -30,23 +30,23 @@ Sources fetched: 2026-11-21T19:05:36.409Z. Gate run: 2026-11-21T19:05:36.456Z.
   - Evidence: "cobalt" in kitco-drc-quotas-2025; "suspen* | ban" in kitco-drc-quotas-2025; "quota*" in kitco-drc-quotas-2025; "2025" in kitco-drc-quotas-2025
 - **c-china-graphite-2023** (Passage located in a secondary source): China introduced export permit requirements for certain graphite products, announced in October 2023 and effective from December 2023.
   - Evidence: "graphite" in orf-china-controls; "december 2023" in orf-china-controls
-- **c-china-ree-2025** (Passage located in a secondary source): In April 2025 China placed seven medium and heavy rare earth elements (samarium, gadolinium, terbium, dysprosium, lutetium, scandium and yttrium) and related products under export licensing.
-  - Evidence: "samarium" in csis-ree-2025; "gadolinium" in csis-ree-2025; "terbium" in csis-ree-2025; "dysprosium" in csis-ree-2025; "lutetium" in csis-ree-2025; "scandium" in csis-ree-2025; "yttrium" in csis-ree-2025; "april" in orf-china-controls, csis-ree-2025; "2025" in orf-china-controls, csis-ree-2025
 - **c-eu-crma** (Passage located in a secondary source): The EU Critical Raw Materials Act, adopted in 2024, sets non-binding 2030 benchmarks for EU extraction (10%), processing (40%) and recycling (25%) of annual consumption of strategic raw materials.
   - Evidence: "10%" in nrf-crma-2024; "40%" in nrf-crma-2024; "25%" in nrf-crma-2024; "2030" in nrf-crma-2024; "2024" in nrf-crma-2024
 - **c-eu-strategic-projects** (Passage located in a secondary source): In 2025 the European Commission designated 47 strategic projects in EU member states and 13 outside the EU under the Critical Raw Materials Act.
   - Evidence: "47 strategic projects | 47 projects" in mw-eu-47-projects, nsenergy-eu-13-2025; "13 strategic projects | 13 overseas | 13 projects | 13 new" in nsenergy-eu-13-2025; "strategic projects" in mw-eu-47-projects, nsenergy-eu-13-2025; "2025" in mw-eu-47-projects, nsenergy-eu-13-2025
-- **c-eu-batteries** (Passage located in an official source): The EU Batteries Regulation sets lithium recovery targets of 50% by the end of 2027 and 80% by the end of 2031, and 90% and 95% for cobalt, copper, lead and nickel. Minimum recycled content for new batteries starts in 2031 at 16% cobalt, 6% lithium, 6% nickel and 85% lead. Larger batteries require a digital battery passport.
-  - Evidence: "50%" in eurlex-batteries, erp-batteries-2023; "80%" in eurlex-batteries, erp-batteries-2023; "90%" in eurlex-batteries, erp-batteries-2023; "95%" in eurlex-batteries, erp-batteries-2023; "16%" in eurlex-batteries; "6%" in eurlex-batteries; "85%" in eurlex-batteries; "2027" in eurlex-batteries, erp-batteries-2023; "2031" in eurlex-batteries, erp-batteries-2023; "passport" in eurlex-batteries, erp-batteries-2023
 - **c-un-panel-2024** (Passage located in an official source): In 2024 the UN Secretary-General's Panel on Critical Energy Transition Minerals published seven voluntary guiding principles. Its first principle is that human rights must be at the core of all mineral value chains.
   - Evidence: "seven" in un-panel-cetm; "guiding principles" in un-panel-cetm; "human rights" in un-panel-cetm; "2024" in un-panel-cetm
 - **c-jetp-indonesia** (Passage located in an official source): Indonesia's Just Energy Transition Partnership was announced with an initial US$20 billion of public and private finance, and a Comprehensive Investment and Policy Plan followed.
-  - Evidence: "just energy transition partnership" in eeas-jetp-cipp; "20bn | 20 billion" in chn-jetp-2022, eeas-jetp-cipp; "comprehensive investment and policy plan" in eeas-jetp-cipp
+  - Evidence: "just energy transition partnership" in eeas-jetp-cipp; "20bn | 20 billion" in eeas-jetp-cipp; "comprehensive investment and policy plan" in eeas-jetp-cipp
 - **c-wb-csm-2019** (Passage located in a secondary source): The World Bank launched its Climate-Smart Mining Facility in 2019, with partners including the German government, Rio Tinto and Anglo American.
   - Evidence: "climate-smart mining" in miningcom-csm-2019, wb-csm; "rio tinto" in miningcom-csm-2019; "anglo american" in miningcom-csm-2019; "german government" in miningcom-csm-2019; "2019" in miningcom-csm-2019, wb-csm
 
-## Passage not located (0)
+## Passage not located (2)
 
+- **c-china-ree-2025**: terms not found: "samarium", "gadolinium", "terbium", "dysprosium", "lutetium", "scandium", "yttrium".
+  - Why: the fetched sources did not contain every locating term. Missing evidence is not a finding that the claim is false. Not published.
+- **c-eu-batteries**: terms not found: "16%", "6%", "85%".
+  - Why: the fetched sources did not contain every locating term. Missing evidence is not a finding that the claim is false. Not published.
 
 ## Sources that could not be read
 
@@ -70,11 +70,14 @@ Sources fetched: 2026-11-21T19:05:36.409Z. Gate run: 2026-11-21T19:05:36.456Z.
 - iea-policy-drc-cobalt: HTTP 403, 0 characters extracted. https://www.iea.org/policies/28969-temporary-suspension-of-cobalt-export-from-the-democratic-republic-of-congo
 - mw-drc-quotas-2025: HTTP 403, 0 characters extracted. https://www.miningweekly.com/article/congo-weighs-cobalt-export-quotas-to-revive-prices-amid-supply-glut-2025-02-26
 - spg-drc-quotas-2025: HTTP 403, 0 characters extracted. https://www.spglobal.com/market-intelligence/en/news-insights/research/2025/10/drc-cobalt-export-quotas-to-support-cobalt-prices-though-challenges-loom
+- csis-ree-2025: HTTP 403, 0 characters extracted. https://www.csis.org/analysis/consequences-chinas-new-rare-earths-export-restrictions
 - council-crma: HTTP 403, 0 characters extracted. https://www.consilium.europa.eu/en/policies/the-critical-raw-materials-act/
 - te-crma-2024: HTTP 403, 0 characters extracted. https://www.transportenvironment.org/uploads/files/2024_09_CRMA_implementation_briefing.pdf
 - spg-eu-13-projects: HTTP 403, 0 characters extracted. https://www.spglobal.com/commodity-insights/en/news-research/latest-news/metals/060425-eu-identifies-13-new-strategic-critical-mineral-projects-located-outside-bloc
+- eurlex-batteries: HTTP 202, 159 characters extracted. https://eur-lex.europa.eu/EN/legal-content/summary/sustainability-rules-for-batteries-and-waste-batteries.html
 - fieldfisher-batteries: HTTP 0 (fetch failed), 0 characters extracted. https://fieldfisher.com/en/insights/eu-regulation-on-sustainable-batteries-key-highlights-and-how-to-prepare-for-compliance
 - iisd-un-panel-2024: HTTP 403, 0 characters extracted. https://sdg.iisd.org/news/panel-guides-critical-energy-transition-minerals-towards-equity-justice/
+- chn-jetp-2022: HTTP 403, 0 characters extracted. https://climatechangenews.com/2022/11/15/rich-nations-banks-pledge-20bn-for-indonesias-coal-to-clean-switch/
 
 ## Editorial holds
 
