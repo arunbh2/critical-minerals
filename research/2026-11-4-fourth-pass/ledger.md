@@ -1,6 +1,6 @@
 # Research ledger: 2026-11-4-fourth-pass
 
-Sources fetched: 2026-11-28T06:35:19.126Z. Gate run: 2026-11-28T06:41:26.455Z.
+Sources fetched: 2026-11-28T06:44:00.622Z. Gate run: 2026-11-28T06:44:00.656Z.
 
 ## Passage located (20)
 
@@ -19,7 +19,7 @@ Sources fetched: 2026-11-28T06:35:19.126Z. Gate run: 2026-11-28T06:41:26.455Z.
 - **c-india-dmf-collections** (Passage located in a secondary source): District Mineral Foundations, funded by levies on mining leaseholders, have collected more than ₹1 lakh crore. Odisha, Chhattisgarh and Jharkhand account for a large share of the total.
   - Evidence: "district mineral foundation*" in iwp-dmf-2025; "1 lakh crore" in iwp-dmf-2025; "odisha" in iwp-dmf-2025; "chhattisgarh" in iwp-dmf-2025; "jharkhand" in iwp-dmf-2025
 - **c-india-bwmr-2022** (Passage located in a secondary source): India's Battery Waste Management Rules of 2022 introduced extended producer responsibility, making producers, including importers, responsible for collecting and recycling waste batteries.
-  - Evidence: "battery waste management rules" in mondaq-bwmr-2022; "extended producer responsibility" in mondaq-bwmr-2022; "2022" in mondaq-bwmr-2022
+  - Evidence: "battery waste management rules" in lawrbit-bwmr-2022, mondaq-bwmr-2022; "extended producer responsibility" in lawrbit-bwmr-2022, mondaq-bwmr-2022; "2022" in lawrbit-bwmr-2022, mondaq-bwmr-2022
 - **c-indonesia-ore-ban** (Passage located in a secondary source): Indonesia has prohibited exports of nickel ore since January 2020.
   - Evidence: "nickel ore" in aljazeera-nickel-2019; "january 2020 | 1 january 2020" in aljazeera-nickel-2019
 - **c-morowali-2023** (Passage located in a secondary source): In December 2023 a furnace accident at a nickel smelter in the Indonesia Morowali Industrial Park killed workers and injured dozens. Initial reports gave 13 deaths; police later revised the death toll up from 13 to 18, and the park operator's account of the cause was disputed.
@@ -63,7 +63,6 @@ Sources fetched: 2026-11-28T06:35:19.126Z. Gate run: 2026-11-28T06:41:26.455Z.
 - rs-dmf-2024: HTTP 0 (fetch failed), 0 characters extracted. No earlier reading to carry forward. https://rsdebate.nic.in/bitstream/123456789/752721/1/PQ_266_16122024_U2348_p513_p513.pdf
 - pib-bwmr-2022: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://pib.gov.in/PressReleasePage.aspx?PRID=1854433
 - iea-policy-india-bwmr: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.iea.org/policies/25166-battery-waste-management-rules-2022
-- lawrbit-bwmr-2022: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.lawrbit.com/article/batteries-waste-management-rules/
 - iea-policy-indonesia-nickel: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.iea.org/policies/16084-prohibition-of-the-export-of-nickel-ore
 - nrf-nickel-regulation: HTTP 404, 0 characters extracted. No earlier reading to carry forward. https://www.nortonrosefulbright.com/en/knowledge/publications/b571b094/indonesia-amends-regulation-on-nickel-export-to-boost-production-of-value-added-products
 - bhrrc-morowali-2023: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://business-humanrights.org/en/latest-news/indonesia-nickel-smelter-furnace-fire-kills-13-workers-injures-46

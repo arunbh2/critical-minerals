@@ -1,6 +1,6 @@
 {
   "batch": "2026-11-1-initial",
-  "checkedAt": "2026-11-28T06:33:53.600Z",
+  "checkedAt": "2026-11-28T06:42:38.804Z",
   "results": [
     {
       "source": "iea-gcmo-2025",
@@ -216,7 +216,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:33:53.600Z"
+      "lastReadAt": "2026-11-28T06:42:38.804Z"
     },
     {
       "source": "invezz-cm-2023",
@@ -295,7 +295,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:33:53.600Z"
+      "lastReadAt": "2026-11-28T06:42:38.804Z"
     },
     {
       "source": "prs-mmdr-2023",
@@ -316,7 +316,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:33:53.600Z"
+      "lastReadAt": "2026-11-28T06:42:38.804Z"
     },
     {
       "source": "iea-policy-mmdr-2023",
@@ -409,7 +409,7 @@
           ]
         }
       ],
-      "lastReadAt": "2026-11-28T06:33:53.600Z"
+      "lastReadAt": "2026-11-28T06:42:38.804Z"
     },
     {
       "source": "pib-bwmr-2022",
@@ -486,7 +486,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:33:53.600Z"
+      "lastReadAt": "2026-11-28T06:42:38.804Z"
     },
     {
       "source": "spg-indonesia-2024",
@@ -534,7 +534,7 @@
           ]
         }
       ],
-      "lastReadAt": "2026-11-28T06:33:53.600Z"
+      "lastReadAt": "2026-11-28T06:42:38.804Z"
     },
     {
       "source": "jakpost-morowali-2023-12-24",
@@ -555,7 +555,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:33:53.600Z"
+      "lastReadAt": "2026-11-28T06:42:38.804Z"
     },
     {
       "source": "jakpost-morowali-2023-12-27",
@@ -576,7 +576,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:33:53.600Z"
+      "lastReadAt": "2026-11-28T06:42:38.804Z"
     },
     {
       "source": "bhrrc-morowali-2023",
@@ -617,7 +617,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:33:53.600Z"
+      "lastReadAt": "2026-11-28T06:42:38.804Z"
     },
     {
       "source": "iea-policy-drc-cobalt",
@@ -690,7 +690,7 @@
           ]
         }
       ],
-      "lastReadAt": "2026-11-28T06:33:53.600Z"
+      "lastReadAt": "2026-11-28T06:42:38.804Z"
     },
     {
       "source": "csis-ree-2025",
@@ -823,7 +823,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:33:53.600Z"
+      "lastReadAt": "2026-11-28T06:42:38.804Z"
     },
     {
       "source": "iisd-un-panel-2024",
@@ -888,7 +888,7 @@
           ]
         }
       ],
-      "lastReadAt": "2026-11-28T06:33:53.600Z"
+      "lastReadAt": "2026-11-28T06:42:38.804Z"
     },
     {
       "source": "miningcom-csm-2019",
@@ -910,7 +910,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:33:53.600Z"
+      "lastReadAt": "2026-11-28T06:42:38.804Z"
     },
     {
       "source": "wb-csm",
@@ -933,7 +933,7 @@
           ]
         }
       ],
-      "lastReadAt": "2026-11-28T06:33:53.600Z"
+      "lastReadAt": "2026-11-28T06:42:38.804Z"
     }
   ]
 }

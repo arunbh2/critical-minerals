@@ -1,6 +1,6 @@
 {
   "batch": "2026-11-1-initial",
-  "appliedAt": "2026-11-28T06:41:26.086Z",
+  "appliedAt": "2026-11-28T06:42:38.866Z",
   "changes": [
     {
       "claim": "c-refining-top3-2024",
@@ -131,7 +131,7 @@
     },
     {
       "claim": "c-china-ree-2025",
-      "from": "not-verified",
+      "from": "secondary",
       "to": "secondary",
       "evidenceSources": [
         "csis-ree-2025"
@@ -151,7 +151,7 @@
     },
     {
       "claim": "c-eu-batteries",
-      "from": "not-verified",
+      "from": "original-checked",
       "to": "original-checked",
       "evidenceSources": [
         "eurlex-batteries"

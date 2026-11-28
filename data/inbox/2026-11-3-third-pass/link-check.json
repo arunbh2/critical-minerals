@@ -1,6 +1,6 @@
 {
   "batch": "2026-11-3-third-pass",
-  "checkedAt": "2026-11-28T06:34:57.604Z",
+  "checkedAt": "2026-11-28T06:43:40.884Z",
   "results": [
     {
       "source": "iwp-dmf-2025",
@@ -23,7 +23,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:34:57.604Z"
+      "lastReadAt": "2026-11-28T06:43:40.884Z"
     },
     {
       "source": "rs-dmf-2024",
@@ -86,7 +86,7 @@
           "missing": []
         }
       ],
-      "lastReadAt": "2026-11-28T06:34:57.604Z"
+      "lastReadAt": "2026-11-28T06:43:40.884Z"
     },
     {
       "source": "spg-eu-13-projects",
