@@ -252,6 +252,44 @@ await step('Careers: explorer returns reasons, keeps state in the URL and surviv
   assert.ok(await page.locator('text=Not vacancies').count());
 });
 
+await step('Dossier: from country page to dossier to a two-page briefing and Markdown download', async () => {
+  await page.goto(U('countries/india/'));
+  await page.locator('.next-step a').click();
+  assert.match(page.url(), /dossiers\/india-/);
+  assert.ok(await page.locator('#actors').count(), 'actor map present');
+  assert.ok(await page.locator('text=Hypothesis to test').first().count());
+  await page.locator('a', { hasText: 'Prepare a two-page briefing' }).click();
+  assert.ok(await page.locator('.briefing h1').count());
+  const md = await page.request.get(U('dossiers/india-battery-recovery-livelihoods/briefing.md'));
+  assert.equal(md.status(), 200);
+  assert.match(await md.text(), /## Questions to ask before designing an intervention/);
+});
+
+await step('Funding: "What are you trying to finance?" leads to precedents and the briefing builder', async () => {
+  await page.goto(U('funding/'));
+  await page.locator('a', { hasText: 'What are you trying to finance?' }).first().click();
+  await page.locator('a', { hasText: 'Worker protection and occupational health' }).click();
+  assert.ok(await page.locator('text=Hypothesis to test, not a confirmed funding package').count());
+  await page.locator('a', { hasText: 'Prepare a funding-conversation briefing' }).click();
+  await page.selectOption('#b-country', 'indonesia');
+  await page.locator('button', { hasText: 'Build the briefing' }).click();
+  assert.ok(await page.locator('[data-briefing] h3', { hasText: 'Questions to ask' }).count());
+  assert.match(page.url(), /country=indonesia/);
+  assert.ok(await page.locator('[data-briefing] section li').count() >= 5);
+});
+
+await step('Careers and briefing: counts by kind, and a dated briefing in the feed', async () => {
+  await page.goto(U('careers/'));
+  assert.ok(await page.locator('.op-counts dt', { hasText: 'Jobs' }).count());
+  assert.ok(await page.locator('.op-counts dt', { hasText: 'Tenders for firms' }).count());
+  await page.goto(U('briefing/'));
+  assert.ok(await page.locator('.brief-items > li').count() >= 3);
+  const feed = await (await page.request.get(U('feed.xml'))).text();
+  assert.match(feed, /briefing\/2026-11-28\//);
+  await page.goto(U('funding/programmes/dutch-diamonds-partnerships/'));
+  assert.ok(await page.locator('text=India: agriculture, horticulture, waste management, CRM').count());
+});
+
 // Mobile, 360px
 const mob = await browser.newContext({ viewport: { width: 360, height: 780 } });
 const mp = await mob.newPage();
@@ -268,7 +306,7 @@ await step('360px: compact logo, menu opens and Escape returns focus', async () 
   assert.ok(sw <= 360, `horizontal scroll ${sw}`);
 });
 await step('360px: no horizontal scroll on home, finance, worksheet, article', async () => {
-  for (const p of ['', 'finance/', 'tools/community-benefit/', 'learn/the-lifecycle/', 'sources/', 'policies/', 'funding/', 'funding/awards/', 'funding/funders/', 'careers/', 'careers/explorer/', 'careers/pathways/community-rights/', 'opportunities/dutch-diamonds-partnerships-2026-27/', 'organisations/rvo/']) {
+  for (const p of ['', 'finance/', 'tools/community-benefit/', 'learn/the-lifecycle/', 'sources/', 'policies/', 'funding/', 'funding/awards/', 'funding/funders/', 'careers/', 'careers/explorer/', 'careers/pathways/community-rights/', 'opportunities/dutch-diamonds-partnerships-2026-27/', 'organisations/rvo/', 'dossiers/', 'dossiers/india-mineral-revenues-community-benefit/', 'dossiers/indonesia-nickel-industrial-parks/briefing/', 'funding/finance-a-change/responsible-recycling/', 'tools/briefing-builder/?country=india&issue=circularity-recovery&purpose=funding', 'briefing/', 'perspectives/']) {
     await mp.goto(U(p));
     const sw = await mp.evaluate(() => document.documentElement.scrollWidth);
     assert.ok(sw <= 360, `${p || 'home'} scrollWidth ${sw}`);
@@ -300,7 +338,7 @@ const axeSource = await readFile(new URL('../../node_modules/axe-core/axe.min.js
 for (const [label, ctxp, w] of [['desktop', page, 1280], ['360px', mp, 360]]) {
   await step(`Accessibility scan (axe, WCAG 2.1 AA) at ${label}: home, article, dossier, tracker, worksheet, search`, async () => {
     const problems = [];
-    for (const p of ['', 'learn/what-makes-a-mineral-critical/', 'countries/india/', 'finance/', 'tools/community-benefit/', 'search/', 'policies/', 'landscape/', 'funding/', 'funding/funders/', 'funding/awards/', 'funding/opportunities/', 'opportunities/eiti-kazakhstan-independent-administrator-2026/', 'careers/', 'careers/explorer/', 'careers/pathways/circularity/', 'organisations/nrgi/', 'evidence/']) {
+    for (const p of ['', 'learn/what-makes-a-mineral-critical/', 'countries/india/', 'finance/', 'tools/community-benefit/', 'search/', 'policies/', 'landscape/', 'funding/', 'funding/funders/', 'funding/awards/', 'funding/opportunities/', 'opportunities/eiti-kazakhstan-independent-administrator-2026/', 'careers/', 'careers/explorer/', 'careers/pathways/circularity/', 'organisations/nrgi/', 'evidence/', 'dossiers/india-battery-recovery-livelihoods/', 'dossiers/indonesia-nickel-industrial-parks/briefing/', 'funding/finance-a-change/', 'funding/finance-a-change/community-participation/', 'tools/briefing-builder/?country=india&issue=value-sharing&purpose=funding', 'briefing/', 'perspectives/']) {
       await ctxp.goto(U(p));
       await ctxp.addScriptTag({ content: axeSource });
       const res = await ctxp.evaluate(async () => (await window.axe.run(document, { runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'] } })).violations.map((v) => ({ id: v.id, impact: v.impact, n: v.nodes.length, t: v.nodes[0]?.target?.join(' ') })));

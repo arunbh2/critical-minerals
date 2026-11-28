@@ -1,7 +1,7 @@
 {
   "batch": "2026-11-2-second-pass",
-  "gatedAt": "2026-11-21T19:05:14.485Z",
-  "checkedAt": "2026-11-21T19:05:14.442Z",
+  "gatedAt": "2026-11-28T06:43:38.794Z",
+  "checkedAt": "2026-11-28T06:43:38.762Z",
   "results": [
     {
       "claim": "c-refining-top3-2024",
@@ -64,7 +64,8 @@
         {
           "term": "cobalt",
           "foundIn": [
-            "miningcom-gcmo-2025"
+            "miningcom-gcmo-2025",
+            "northernminer-gcmo-2025"
           ]
         },
         {
@@ -272,12 +273,14 @@
         {
           "term": "battery waste management rules",
           "foundIn": [
+            "lawrbit-bwmr-2022",
             "mondaq-bwmr-2022"
           ]
         },
         {
           "term": "extended producer responsibility",
           "foundIn": [
+            "lawrbit-bwmr-2022",
             "mondaq-bwmr-2022"
           ]
         }

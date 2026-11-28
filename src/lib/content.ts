@@ -5,18 +5,18 @@ import { url } from './url';
 export type EntityType =
   | 'learn' | 'minerals' | 'countries' | 'issues' | 'cases' | 'updates'
   | 'organisations' | 'finance' | 'policies'
-  | 'programmes' | 'awards' | 'opportunities' | 'pathways';
+  | 'programmes' | 'awards' | 'opportunities' | 'pathways' | 'dossiers';
 
 export const TYPE_LABEL: Record<EntityType, string> = {
   learn: 'Explainer', minerals: 'Mineral', countries: 'Country', issues: 'Issue', cases: 'Case study',
   updates: 'Update', organisations: 'Organisation', finance: 'Finance record', policies: 'Policy record',
-  programmes: 'Funding programme', awards: 'Award', opportunities: 'Opportunity', pathways: 'Career pathway',
+  programmes: 'Funding programme', awards: 'Award', opportunities: 'Opportunity', pathways: 'Career pathway', dossiers: 'Dossier',
 };
 
 const ROUTE: Record<EntityType, string> = {
   learn: 'learn', minerals: 'minerals', countries: 'countries', issues: 'issues', cases: 'practice',
   updates: 'updates', organisations: 'organisations', finance: 'finance', policies: 'policies',
-  programmes: 'funding/programmes', awards: 'funding/awards', opportunities: 'opportunities', pathways: 'careers/pathways',
+  programmes: 'funding/programmes', awards: 'funding/awards', opportunities: 'opportunities', pathways: 'careers/pathways', dossiers: 'dossiers',
 };
 
 export function hrefFor(type: EntityType, id: string) {
@@ -63,6 +63,9 @@ export function graph(): Promise<Node[]> {
     }
     for (const t of ['programmes', 'opportunities'] as const) {
       for (const e of await getCollection(t)) nodes.push({ type: t, id: e.id, title: e.data.title, summary: e.data.summary, href: hrefFor(t, e.id), countries: e.data.countries, minerals: e.data.minerals, issues: e.data.issues });
+    }
+    for (const e of (await getCollection('dossiers')).filter(published)) {
+      nodes.push({ type: 'dossiers', id: e.id, title: e.data.title, summary: e.data.summary, href: hrefFor('dossiers', e.id), countries: [e.data.country], minerals: e.data.minerals, issues: e.data.issues });
     }
     for (const e of (await getCollection('pathways')).filter(published)) {
       nodes.push({ type: 'pathways', id: e.id, title: e.data.title, summary: e.data.summary, href: hrefFor('pathways', e.id), countries: [], minerals: [], issues: e.data.issues });

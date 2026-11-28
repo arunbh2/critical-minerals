@@ -1,6 +1,6 @@
 # Research ledger: 2026-11-2-second-pass
 
-Sources fetched: 2026-11-21T19:05:14.442Z. Gate run: 2026-11-21T19:05:14.485Z.
+Sources fetched: 2026-11-28T06:43:38.762Z. Gate run: 2026-11-28T06:43:38.794Z.
 
 ## Passage located (8)
 
@@ -17,7 +17,7 @@ Sources fetched: 2026-11-21T19:05:14.442Z. Gate run: 2026-11-21T19:05:14.485Z.
 - **c-eu-batteries** (Passage located in an official source): The EU Batteries Regulation sets lithium recovery targets of 50% by the end of 2027 and 80% by the end of 2031, and 90% and 95% for cobalt, copper, lead and nickel. Minimum recycled content for new batteries starts in August 2031 at 16% cobalt, 6% lithium, 6% nickel and 85% lead. Electric-vehicle, light-transport and larger industrial batteries require a digital battery passport from February 2027.
   - Evidence: "50%" in eurlex-batteries, erp-batteries-2023; "80%" in eurlex-batteries, erp-batteries-2023; "16%" in eurlex-batteries; "6%" in eurlex-batteries; "85%" in eurlex-batteries; "passport" in eurlex-batteries, erp-batteries-2023
 - **c-india-bwmr-2022** (Passage located in a secondary source): India's Battery Waste Management Rules, notified in August 2022, replaced earlier battery rules and introduced extended producer responsibility: producers, including importers, must register with the Central Pollution Control Board and meet collection and recycling obligations, with environmental compensation for non-fulfilment. The rules have since been amended.
-  - Evidence: "battery waste management rules" in mondaq-bwmr-2022; "extended producer responsibility" in mondaq-bwmr-2022
+  - Evidence: "battery waste management rules" in lawrbit-bwmr-2022, mondaq-bwmr-2022; "extended producer responsibility" in lawrbit-bwmr-2022, mondaq-bwmr-2022
 - **c-wb-csm-2019** (Passage located in a secondary source): The World Bank launched its Climate-Smart Mining Facility, a multi-donor trust fund, in May 2019 with initial support from the German government, Rio Tinto and Anglo American. At launch it targeted US$50 million over five years across mitigation, adaptation, reducing material impacts and market opportunities.
   - Evidence: "climate-smart mining" in miningcom-csm-2019, wb-csm; "rio tinto" in miningcom-csm-2019; "anglo american" in miningcom-csm-2019; "50m | 50 million" in miningcom-csm-2019
 
@@ -34,22 +34,22 @@ Sources fetched: 2026-11-21T19:05:14.442Z. Gate run: 2026-11-21T19:05:14.485Z.
 
 ## Sources that could not be read
 
-- iea-gcmo-2025-es: HTTP 403, 0 characters extracted. https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary
-- iea-news-2026: HTTP 403, 0 characters extracted. https://www.iea.org/news/supply-concentration-export-restrictions-and-declining-investment-put-critical-mineral-security-at-risk
-- iea-policy-indonesia-nickel: HTTP 403, 0 characters extracted. https://www.iea.org/policies/16084-prohibition-of-the-export-of-nickel-ore
-- nrf-nickel-regulation: HTTP 404, 0 characters extracted. https://www.nortonrosefulbright.com/en/knowledge/publications/b571b094/indonesia-amends-regulation-on-nickel-export-to-boost-production-of-value-added-products
-- nasdaq-nickel-producers: HTTP 0 (timeout), 0 characters extracted. https://www.nasdaq.com/articles/top-9-nickel-producing-countries
-- spg-indonesia-2024: HTTP 403, 0 characters extracted. https://www.spglobal.com/market-intelligence/en/news-insights/research/2025/11/indonesia-mining-by-the-numbers-2024
-- iea-policy-drc-cobalt: HTTP 403, 0 characters extracted. https://www.iea.org/policies/28969-temporary-suspension-of-cobalt-export-from-the-democratic-republic-of-congo
-- mw-drc-quotas-2025: HTTP 403, 0 characters extracted. https://www.miningweekly.com/article/congo-weighs-cobalt-export-quotas-to-revive-prices-amid-supply-glut-2025-02-26
-- spg-drc-quotas-2025: HTTP 403, 0 characters extracted. https://www.spglobal.com/market-intelligence/en/news-insights/research/2025/10/drc-cobalt-export-quotas-to-support-cobalt-prices-though-challenges-loom
-- council-crma: HTTP 403, 0 characters extracted. https://www.consilium.europa.eu/en/policies/the-critical-raw-materials-act/
-- te-crma-2024: HTTP 403, 0 characters extracted. https://www.transportenvironment.org/uploads/files/2024_09_CRMA_implementation_briefing.pdf
-- spg-eu-13-projects: HTTP 403, 0 characters extracted. https://www.spglobal.com/commodity-insights/en/news-research/latest-news/metals/060425-eu-identifies-13-new-strategic-critical-mineral-projects-located-outside-bloc
-- fieldfisher-batteries: HTTP 403, 0 characters extracted. https://fieldfisher.com/en/insights/eu-regulation-on-sustainable-batteries-key-highlights-and-how-to-prepare-for-compliance
-- pib-bwmr-2022: HTTP 403, 0 characters extracted. https://pib.gov.in/PressReleasePage.aspx?PRID=1854433
-- iea-policy-india-bwmr: HTTP 403, 0 characters extracted. https://www.iea.org/policies/25166-battery-waste-management-rules-2022
-- lawrbit-bwmr-2022: HTTP 403, 0 characters extracted. https://www.lawrbit.com/article/batteries-waste-management-rules/
+- iea-gcmo-2025-es: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary
+- iea-news-2026: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.iea.org/news/supply-concentration-export-restrictions-and-declining-investment-put-critical-mineral-security-at-risk
+- iea-policy-indonesia-nickel: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.iea.org/policies/16084-prohibition-of-the-export-of-nickel-ore
+- nrf-nickel-regulation: HTTP 404, 0 characters extracted. No earlier reading to carry forward. https://www.nortonrosefulbright.com/en/knowledge/publications/b571b094/indonesia-amends-regulation-on-nickel-export-to-boost-production-of-value-added-products
+- nasdaq-nickel-producers: HTTP 0 (timeout), 0 characters extracted. No earlier reading to carry forward. https://www.nasdaq.com/articles/top-9-nickel-producing-countries
+- spg-indonesia-2024: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.spglobal.com/market-intelligence/en/news-insights/research/2025/11/indonesia-mining-by-the-numbers-2024
+- iea-policy-drc-cobalt: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.iea.org/policies/28969-temporary-suspension-of-cobalt-export-from-the-democratic-republic-of-congo
+- mw-drc-quotas-2025: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.miningweekly.com/article/congo-weighs-cobalt-export-quotas-to-revive-prices-amid-supply-glut-2025-02-26
+- spg-drc-quotas-2025: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.spglobal.com/market-intelligence/en/news-insights/research/2025/10/drc-cobalt-export-quotas-to-support-cobalt-prices-though-challenges-loom
+- council-crma: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.consilium.europa.eu/en/policies/the-critical-raw-materials-act/
+- te-crma-2024: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.transportenvironment.org/uploads/files/2024_09_CRMA_implementation_briefing.pdf
+- spg-eu-13-projects: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.spglobal.com/commodity-insights/en/news-research/latest-news/metals/060425-eu-identifies-13-new-strategic-critical-mineral-projects-located-outside-bloc
+- eurlex-batteries: HTTP 202, 159 characters extracted. Last successful reading (2026-11-21) carried forward; an access failure is not evidence that the passage has gone. https://eur-lex.europa.eu/EN/legal-content/summary/sustainability-rules-for-batteries-and-waste-batteries.html
+- fieldfisher-batteries: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://fieldfisher.com/en/insights/eu-regulation-on-sustainable-batteries-key-highlights-and-how-to-prepare-for-compliance
+- pib-bwmr-2022: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://pib.gov.in/PressReleasePage.aspx?PRID=1854433
+- iea-policy-india-bwmr: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.iea.org/policies/25166-battery-waste-management-rules-2022
 
 ## Editorial holds
 

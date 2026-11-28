@@ -1,5 +1,18 @@
 [
   {
+    "id": "2026-11-28-dossiers-briefings",
+    "date": "2026-11-28",
+    "title": "Flagship dossiers, problem-based funding, a briefing builder and a fortnightly briefing",
+    "summary": "Three flagship dossiers work through a development question each, with actor maps, financing tables, evidence gaps and printable two-page briefings. Funding now starts from the change you want to finance. A briefing builder assembles an editable briefing from the records. A fortnightly briefing begins. The award ledger now draws on a funder's own grants database as well as a recipient's disclosure; the Dutch Diamonds Partnerships record is corrected to show critical raw materials eligibility for India and South Africa; careers show jobs, consultancies and tenders separately; and all maintenance statements come from one policy.",
+    "paths": [
+      "dossiers/",
+      "funding/finance-a-change/",
+      "tools/briefing-builder/",
+      "briefing/",
+      "funding/awards/"
+    ]
+  },
+  {
     "id": "2026-11-21-funding-careers",
     "date": "2026-11-21",
     "title": "Funding and careers sections, and a truthful evidence workflow",

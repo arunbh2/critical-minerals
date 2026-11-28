@@ -1,0 +1,31 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { hrefFor } from '../../lib/content';
+import { url } from '../../lib/url';
+import { formatDate } from '../../lib/status.js';
+const list = (await getCollection('dossiers')).filter((d) => !d.data.draft).sort((a, b) => a.data.order - b.data.order);
+---
+<Base title="Flagship dossiers" shortTitle="Flagship dossiers" searchType="Dossier" description="Three dossiers that work through a development question from problem to possible contributions: actors, financing, evidence gaps and a printable briefing.">
+  <div class="wrap">
+    <Breadcrumbs items={[{ label: 'Explore', href: url('explore/') }, { label: 'Dossiers' }]} />
+    <header class="reading">
+      <p class="kicker red-rule">Flagship dossiers</p>
+      <h1>Three questions, worked through</h1>
+      <p class="standfirst">Each dossier takes one development question and follows it from the problem to the people affected, the decision-makers, what exists already, who pays, what we do not know and where help could make a difference. Each has a two-page briefing you can print or take into a meeting.</p>
+    </header>
+    <ol class="record-list reading">
+      {list.map((d) => (
+        <li>
+          <p class="kicker">{d.data.country === 'india' ? 'India' : 'Indonesia'} · reviewed {formatDate(d.data.reviewed)}</p>
+          <h2 class="h3"><a href={hrefFor('dossiers', d.id)}>{d.data.title}</a></h2>
+          <p class="q">{d.data.question}</p>
+          <p>{d.data.summary}</p>
+          <p class="sans"><a href={url(`dossiers/${d.id}/briefing/`)}>Two-page briefing</a> · <a href={url(`dossiers/${d.id}/briefing.md`)} download>Markdown</a></p>
+        </li>
+      ))}
+    </ol>
+  </div>
+</Base>
+<style>.h3 { font-size: 1.35rem; margin: 0 0 4px; } .q { font-family: var(--font-serif); color: var(--chicago-30); font-size: 1.1rem; }</style>

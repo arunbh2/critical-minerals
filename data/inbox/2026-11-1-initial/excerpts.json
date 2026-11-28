@@ -1,7 +1,7 @@
 {
   "batch": "2026-11-1-initial",
-  "checkedAt": "2026-11-21T19:04:13.882Z",
-  "note": "Short excerpts (about 180 characters) around each found term, kept as evidence. Not for republication.",
+  "checkedAt": "2026-11-28T06:42:38.804Z",
+  "note": "Short excerpts (about 180 characters) around each found term, kept as evidence. Not for republication. Excerpts for sources that could not be read this run are carried forward from their last successful reading.",
   "excerpts": [
     {
       "source": "iep-cm-2023",
@@ -200,6 +200,76 @@
       "excerpt": "r and purchaser licensing requirements for exports of graphite, which went into effect in december 2023. on august 15, 2024, the prc announced export restrictions on dual-use exports of antimon"
     },
     {
+      "source": "un-panel-cetm",
+      "claim": "c-un-panel-2024",
+      "term": "seven",
+      "matched": "seven",
+      "excerpt": "mber 2024, the panel published its report “resourcing the energy transition.” it outlined seven guiding principles and five actionable recommendations to embed equity and justice in the"
+    },
+    {
+      "source": "un-panel-cetm",
+      "claim": "c-un-panel-2024",
+      "term": "guiding principles",
+      "matched": "guiding principles",
+      "excerpt": "024, the panel published its report “resourcing the energy transition.” it outlined seven guiding principles and five actionable recommendations to embed equity and justice in the race to net-zero e"
+    },
+    {
+      "source": "un-panel-cetm",
+      "claim": "c-un-panel-2024",
+      "term": "human rights",
+      "matched": "human rights",
+      "excerpt": "hallenges , including impacts on livelihoods, the environment, health, human security and human rights, and can undermine efforts towards the energy transition. as minerals extraction accelera"
+    },
+    {
+      "source": "eeas-jetp-cipp",
+      "claim": "c-jetp-indonesia",
+      "term": "just energy transition partnership",
+      "matched": "just energy transition partnership",
+      "excerpt": "kingdom of great britain and northern ireland, jointly welcome the launch of indonesia's just energy transition partnership (jetp) comprehensive investment and policy plan (cipp). launched in jakarta today, the ci"
+    },
+    {
+      "source": "eeas-jetp-cipp",
+      "claim": "c-jetp-indonesia",
+      "term": "comprehensive investment and policy plan",
+      "matched": "comprehensive investment and policy plan",
+      "excerpt": "indonesia just energy transition comprehensive investment and policy plan launched | eeas sorry, you need to enable javascript to visit this website. skip to main"
+    },
+    {
+      "source": "miningcom-csm-2019",
+      "claim": "c-wb-csm-2019",
+      "term": "climate-smart mining",
+      "matched": "climate-smart mining",
+      "excerpt": "ithium nickel top companies wind turbines. image from pixabay the world bank launched the climate-smart mining facility on friday, the first-ever fund dedicated to making mining for minerals climate-s"
+    },
+    {
+      "source": "miningcom-csm-2019",
+      "claim": "c-wb-csm-2019",
+      "term": "rio tinto",
+      "matched": "rio tinto",
+      "excerpt": "mineral value chain. partners include the german government and private sector companies, rio tinto and anglo american. the facility will also assist governments to build a robust policy, r"
+    },
+    {
+      "source": "miningcom-csm-2019",
+      "claim": "c-wb-csm-2019",
+      "term": "anglo american",
+      "matched": "anglo american",
+      "excerpt": "chain. partners include the german government and private sector companies, rio tinto and anglo american. the facility will also assist governments to build a robust policy, regulatory and legal"
+    },
+    {
+      "source": "miningcom-csm-2019",
+      "claim": "c-wb-csm-2019",
+      "term": "50",
+      "matched": "50",
+      "excerpt": "suppliers & equipment top companies jobs data markets live charts gold copper silver top 50 rankings drill holes video products the northern miner tnm maps canadian mining journal b"
+    },
+    {
+      "source": "wb-csm",
+      "claim": "c-wb-csm-2019",
+      "term": "climate-smart mining",
+      "matched": "climate-smart mining",
+      "excerpt": "climate-smart mining: minerals for climate action understanding poverty topics metals and minerals brief clima"
+    },
+    {
       "source": "csis-ree-2025",
       "claim": "c-china-ree-2025",
       "term": "samarium",
@@ -291,81 +361,11 @@
       "excerpt": "e required in the form of a qr code and, for lmt, industrial and ev batteries, a 'battery passport'. labelling requirements will apply from 2026 and the qr code from 2027. the regulation a"
     },
     {
-      "source": "un-panel-cetm",
-      "claim": "c-un-panel-2024",
-      "term": "seven",
-      "matched": "seven",
-      "excerpt": "mber 2024, the panel published its report “resourcing the energy transition.” it outlined seven guiding principles and five actionable recommendations to embed equity and justice in the"
-    },
-    {
-      "source": "un-panel-cetm",
-      "claim": "c-un-panel-2024",
-      "term": "guiding principles",
-      "matched": "guiding principles",
-      "excerpt": "024, the panel published its report “resourcing the energy transition.” it outlined seven guiding principles and five actionable recommendations to embed equity and justice in the race to net-zero e"
-    },
-    {
-      "source": "un-panel-cetm",
-      "claim": "c-un-panel-2024",
-      "term": "human rights",
-      "matched": "human rights",
-      "excerpt": "hallenges , including impacts on livelihoods, the environment, health, human security and human rights, and can undermine efforts towards the energy transition. as minerals extraction accelera"
-    },
-    {
       "source": "chn-jetp-2022",
       "claim": "c-jetp-indonesia",
       "term": "20bn",
       "matched": "20bn",
       "excerpt": "rich nations pledge $20bn for indonesia's coal-to-clean switch rich nations pledge $20bn for indonesia's coal-to-cl"
-    },
-    {
-      "source": "eeas-jetp-cipp",
-      "claim": "c-jetp-indonesia",
-      "term": "just energy transition partnership",
-      "matched": "just energy transition partnership",
-      "excerpt": "kingdom of great britain and northern ireland, jointly welcome the launch of indonesia's just energy transition partnership (jetp) comprehensive investment and policy plan (cipp). launched in jakarta today, the ci"
-    },
-    {
-      "source": "eeas-jetp-cipp",
-      "claim": "c-jetp-indonesia",
-      "term": "comprehensive investment and policy plan",
-      "matched": "comprehensive investment and policy plan",
-      "excerpt": "indonesia just energy transition comprehensive investment and policy plan launched | eeas sorry, you need to enable javascript to visit this website. skip to main"
-    },
-    {
-      "source": "miningcom-csm-2019",
-      "claim": "c-wb-csm-2019",
-      "term": "climate-smart mining",
-      "matched": "climate-smart mining",
-      "excerpt": "attery metals top companies wind turbines. image from pixabay the world bank launched the climate-smart mining facility on friday, the first-ever fund dedicated to making mining for minerals climate-s"
-    },
-    {
-      "source": "miningcom-csm-2019",
-      "claim": "c-wb-csm-2019",
-      "term": "rio tinto",
-      "matched": "rio tinto",
-      "excerpt": "mineral value chain. partners include the german government and private sector companies, rio tinto and anglo american. the facility will also assist governments to build a robust policy, r"
-    },
-    {
-      "source": "miningcom-csm-2019",
-      "claim": "c-wb-csm-2019",
-      "term": "anglo american",
-      "matched": "anglo american",
-      "excerpt": "chain. partners include the german government and private sector companies, rio tinto and anglo american. the facility will also assist governments to build a robust policy, regulatory and legal"
-    },
-    {
-      "source": "miningcom-csm-2019",
-      "claim": "c-wb-csm-2019",
-      "term": "50",
-      "matched": "50",
-      "excerpt": "suppliers & equipment top companies jobs data markets live charts gold copper silver top 50 rankings drill holes video products the northern miner tnm maps canadian mining journal b"
-    },
-    {
-      "source": "wb-csm",
-      "claim": "c-wb-csm-2019",
-      "term": "climate-smart mining",
-      "matched": "climate-smart mining",
-      "excerpt": "climate-smart mining: minerals for climate action understanding poverty topics metals and minerals brief clima"
     }
   ]
 }

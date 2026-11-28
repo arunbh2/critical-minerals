@@ -145,7 +145,7 @@
     "id": "dutch-diamonds-partnerships",
     "title": "Dutch Diamonds Partnerships (DDP)",
     "shortTitle": "Dutch Diamonds Partnerships",
-    "summary": "Dutch subsidy programme for public-private partnerships on water security, food security and sustainable market development in low- and middle-income countries. Minerals are not a named theme.",
+    "summary": "Dutch subsidy programme for public-private partnerships in low- and middle-income countries. Its sustainable market development theme lists critical raw materials (CRM) as an eligible sector for India and South Africa, but not for Indonesia.",
     "funders": [
       "nl-mfa"
     ],
@@ -155,19 +155,25 @@
     "instruments": [
       "grant"
     ],
-    "relevance": "adjacent",
-    "lifecycle": [],
+    "relevance": "direct",
+    "lifecycle": [
+      "exploration-extraction",
+      "processing-refining",
+      "collection-recycling"
+    ],
     "themes": [
       "community-development"
     ],
     "geography": "Low- and middle-income partner countries",
-    "countries": [],
+    "countries": [
+      "india"
+    ],
     "minerals": [],
     "issues": [
       "water-climate-risk"
     ],
     "objectives": "Sustainable, climate-friendly change in water and food sectors and market development in other sectors and value chains.",
-    "mineralScope": "Not a named theme. The sustainable market development theme covers specific sectors and value chains linked to partner countries; whether any mineral chain qualifies is not established.",
+    "mineralScope": "The partner-country table for the sustainable market development theme (€21 million) lists CRM for India (alongside agriculture, horticulture and waste management) and for South Africa (alongside horticulture and green hydrogen). Indonesia's entries are horticulture and palm oil. The Global Gateway route also covers the Lobito Corridor (Angola, the Democratic Republic of the Congo, Zambia).",
     "envelope": {
       "value": 51000000,
       "currency": "EUR",
@@ -184,10 +190,11 @@
     "exclusions": null,
     "accessRoute": "Application window expected from 7 December 2026 to 15 February 2027, according to the source. The source says it is temporarily closed until then.",
     "programmeStatus": "active",
-    "whyItMatters": "Included to show a common trap: a large, well-run programme with an upcoming window, but no stated mineral purpose.",
-    "notEstablished": "That a mineral-related project would be eligible.",
+    "whyItMatters": "The programme overview never mentions minerals; the eligibility detail does. A partnership on critical raw materials in India or South Africa has a route here that the headline description hides.",
+    "notEstablished": "That any particular project qualifies, how RVO interprets \"CRM\" for this programme, or that applications are open. The country page carries an \"open for applications\" label while the main programme page says it is temporarily closed; we follow the main page.",
     "sources": [
-      "rvo-ddp"
+      "rvo-ddp",
+      "rvo-ddp-countries"
     ],
     "passages": [
       {
@@ -197,10 +204,25 @@
       {
         "source": "rvo-ddp",
         "quote": "Temporarily closed for application"
+      },
+      {
+        "source": "rvo-ddp-countries",
+        "quote": "Landbouw, tuinbouw, afvalmanagement, CRM",
+        "translation": "India: agriculture, horticulture, waste management, CRM"
+      },
+      {
+        "source": "rvo-ddp-countries",
+        "quote": "Tuinbouw, groene waterstof, CRM",
+        "translation": "South Africa: horticulture, green hydrogen, CRM"
+      },
+      {
+        "source": "rvo-ddp-countries",
+        "quote": "Tuinbouw (open en bedekte teelt en zaadsector ontwikkeling), palmolie",
+        "translation": "Indonesia: horticulture (open and covered cultivation and seed-sector development), palm oil"
       }
     ],
-    "lastChecked": "2026-11-21",
-    "reviewDue": "2026-12-05",
+    "lastChecked": "2026-11-28",
+    "reviewDue": "2026-12-08",
     "published": "2026-11-21"
   },
   {
@@ -320,7 +342,7 @@
     "id": "india-recycling-incentive",
     "title": "Incentive Scheme to promote Critical Mineral Recycling (India)",
     "shortTitle": "India recycling incentive",
-    "summary": "A ₹1,500 crore Government of India scheme of capital and operating subsidies for companies that recover critical minerals from e-waste, lithium-ion battery scrap and other scrap, over six years.",
+    "summary": "A ₹1,500 crore Government of India scheme of capital and operating subsidies for companies that extract critical minerals from e-waste, lithium-ion battery scrap and other scrap, over six years. Its application window ran from 2 October 2025 to 1 April 2026.",
     "funders": [
       "ministry-of-mines-india"
     ],
@@ -363,14 +385,16 @@
       "display": "₹50 crore for large entities; ₹25 crore for small entities"
     },
     "period": "FY 2025-26 to FY 2030-31.",
-    "applicants": "Recycling companies that extract critical minerals, as defined in the scheme guidelines.",
-    "exclusions": null,
-    "accessRoute": "Through the Ministry of Mines scheme guidelines. Whether applications are currently accepted was not established from our sources.",
+    "applicants": "Recyclers that extract critical minerals, both large established firms and small or new ones (including start-ups), for whom one-third of the outlay is earmarked. Activity that only produces black mass is not eligible.",
+    "exclusions": "The recycling value chain involved only in black mass production.",
+    "accessRoute": "Applications were accepted from 2 October 2025 for six months, until 1 April 2026, through the Ministry of Mines website. Whether a further window will open is not stated in our sources.",
     "programmeStatus": "active",
-    "whyItMatters": "Puts public money into domestic recovery, which affects informal collectors and dismantlers upstream of the subsidised recyclers.",
-    "notEstablished": "How the scheme treats informal workers in collection and dismantling, and how much has been disbursed.",
+    "whyItMatters": "Public money for domestic recovery, explicitly intended to draw upstream dismantlers, crushers and shredders into the formal system. Who those upstream entities are today, and what happens to informal workers among them, is the livelihoods question.",
+    "notEstablished": "How many applications were approved, how much has been disbursed, how much reached small recyclers, and how the scheme affects informal collectors and dismantlers.",
     "sources": [
-      "pib-recycling-2025"
+      "pib-recycling-2025",
+      "pib-recycling-guidelines-2025",
+      "pib-recycling-push-2025"
     ],
     "passages": [
       {
@@ -380,10 +404,85 @@
       {
         "source": "pib-recycling-2025",
         "quote": "a tenure of six years from FY 2025-26 to FY 2030-31"
+      },
+      {
+        "source": "pib-recycling-2025",
+        "quote": "small, new recyclers (including start-ups), for whom one-third of the scheme outlay has been earmarked"
+      },
+      {
+        "source": "pib-recycling-2025",
+        "quote": "not the value chain involved in only black mass production"
+      },
+      {
+        "source": "pib-recycling-guidelines-2025",
+        "quote": "open for applications effective 02.10.2025 for a period of six (6) months i.e. up to 01.04.2026"
+      },
+      {
+        "source": "pib-recycling-push-2025",
+        "quote": "especially upstream entities like dismantlers, crushers and shredders, into the formal system"
       }
     ],
-    "lastChecked": "2026-11-21",
+    "lastChecked": "2026-11-28",
     "reviewDue": "2027-02-21",
     "published": "2026-11-21"
+  },
+  {
+    "id": "semesta",
+    "title": "Supporting Environmentally-friendly Mineral Extraction and Sustainable Trade in Agriculture (SEMESTA)",
+    "shortTitle": "SEMESTA, Indonesia",
+    "published": "2026-11-28",
+    "summary": "An FCDO programme in Indonesia that supports sustainable commodity standards and aims to establish a national system for other strategic commodities, including nickel. Implemented by IISD, UNDP and an Indonesian company.",
+    "funders": [
+      "fcdo"
+    ],
+    "administrators": [],
+    "instruments": [
+      "technical-assistance"
+    ],
+    "relevance": "direct",
+    "lifecycle": [
+      "exploration-extraction"
+    ],
+    "themes": [
+      "governance"
+    ],
+    "geography": "Indonesia",
+    "countries": [
+      "indonesia"
+    ],
+    "minerals": [
+      "nickel"
+    ],
+    "issues": [
+      "water-climate-risk",
+      "accountability-remedy"
+    ],
+    "objectives": "Decouple commodity production from deforestation by strengthening Indonesia's commodity standards and licensing.",
+    "mineralScope": "Supporting the establishment of a national system for other strategic commodities, including nickel.",
+    "envelope": null,
+    "perAward": null,
+    "period": null,
+    "applicants": null,
+    "exclusions": null,
+    "accessRoute": "None. Delivered through implementing organisations named in the programme record.",
+    "programmeStatus": "active",
+    "whyItMatters": "One of few donor programmes found that names nickel in Indonesia directly. It works through standards and licensing, which shape what companies must disclose and prove.",
+    "notEstablished": "The budget, the share for nickel versus timber and palm oil, the start and end dates, and any community or worker component. The programme record's budget figures were not read.",
+    "implementers": [
+      "iisd",
+      "undp"
+    ],
+    "implementerNote": "The record also lists an Indonesian company and a cost line as implementing entries; they are not profiled here.",
+    "sources": [
+      "devtracker-semesta"
+    ],
+    "passages": [
+      {
+        "source": "devtracker-semesta",
+        "quote": "establish national system for other strategic commodities, including nickel"
+      }
+    ],
+    "lastChecked": "2026-11-28",
+    "reviewDue": "2027-02-28"
   }
 ]

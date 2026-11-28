@@ -1,6 +1,6 @@
 # Research ledger: 2026-11-1-initial
 
-Sources fetched: 2026-11-21T19:04:13.882Z. Gate run: 2026-11-21T19:04:13.927Z.
+Sources fetched: 2026-11-28T06:42:38.804Z. Gate run: 2026-11-28T06:42:38.839Z.
 
 ## Passage located (13)
 
@@ -60,29 +60,32 @@ Sources fetched: 2026-11-21T19:04:13.882Z. Gate run: 2026-11-21T19:04:13.927Z.
 
 ## Sources that could not be read
 
-- iea-gcmo-2025: HTTP 403, 0 characters extracted. https://www.iea.org/reports/global-critical-minerals-outlook-2025
-- iea-gcmo-2025-es: HTTP 403, 0 characters extracted. https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary
-- iea-gcmo-2025-overview: HTTP 403, 0 characters extracted. https://www.iea.org/reports/global-critical-minerals-outlook-2025/overview-of-outlook-for-key-minerals
-- iea-gcmo-2026: HTTP 403, 0 characters extracted. https://www.iea.org/reports/global-critical-minerals-outlook-2026
-- iea-gcmo-2026-es: HTTP 403, 0 characters extracted. https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary
-- iea-news-2026: HTTP 403, 0 characters extracted. https://www.iea.org/news/supply-concentration-export-restrictions-and-declining-investment-put-critical-mineral-security-at-risk
-- mines-india-cm-2023: HTTP 200, 54 characters extracted. https://mines.gov.in/
-- invezz-cm-2023: HTTP 403, 0 characters extracted. https://invezz.com/news/2023/07/04/government-of-india-releases-first-list-of-30-critical-minerals/
-- pmindia-ncmm-2025: HTTP 403, 0 characters extracted. https://www.pmindia.gov.in/en/news_updates/cabinet-approves-national-critical-mineral-mission-to-build-a-resilient-value-chain-for-critical-mineral-resources-vital-to-green-technologies-with-an-outlay-of-rs-34300-crore-over-seven-years
-- iea-policy-mmdr-2023: HTTP 403, 0 characters extracted. https://www.iea.org/policies/17968-mines-and-minerals-development-regulation-amendment-act-2023
-- pib-auction-tranche-2023: HTTP 403, 0 characters extracted. https://pib.gov.in/PressReleasePage.aspx?PRID=1985837
-- rs-dmf-2024: HTTP 0 (fetch failed), 0 characters extracted. https://rsdebate.nic.in/bitstream/123456789/752721/1/PQ_266_16122024_U2348_p513_p513.pdf
-- pib-bwmr-2022: HTTP 403, 0 characters extracted. https://pib.gov.in/PressReleasePage.aspx?PRID=1854433
-- iea-policy-india-bwmr: HTTP 403, 0 characters extracted. https://www.iea.org/policies/25166-battery-waste-management-rules-2022
-- iea-policy-indonesia-nickel: HTTP 403, 0 characters extracted. https://www.iea.org/policies/16084-prohibition-of-the-export-of-nickel-ore
-- spg-indonesia-2024: HTTP 403, 0 characters extracted. https://www.spglobal.com/market-intelligence/en/news-insights/research/2025/11/indonesia-mining-by-the-numbers-2024
-- bhrrc-morowali-2023: HTTP 403, 0 characters extracted. https://business-humanrights.org/en/latest-news/indonesia-nickel-smelter-furnace-fire-kills-13-workers-injures-46
-- iea-policy-drc-cobalt: HTTP 403, 0 characters extracted. https://www.iea.org/policies/28969-temporary-suspension-of-cobalt-export-from-the-democratic-republic-of-congo
-- spg-drc-quotas-2025: HTTP 403, 0 characters extracted. https://www.spglobal.com/market-intelligence/en/news-insights/research/2025/10/drc-cobalt-export-quotas-to-support-cobalt-prices-though-challenges-loom
-- council-crma: HTTP 403, 0 characters extracted. https://www.consilium.europa.eu/en/policies/the-critical-raw-materials-act/
-- mw-eu-47-projects: HTTP 403, 0 characters extracted. https://www.miningweekly.com/article/eu-designates-47-strategic-raw-materials-projects-to-strengthen-supply-chain-2025-03-26
-- spg-eu-13-projects: HTTP 403, 0 characters extracted. https://www.spglobal.com/commodity-insights/en/news-research/latest-news/metals/060425-eu-identifies-13-new-strategic-critical-mineral-projects-located-outside-bloc
-- iisd-un-panel-2024: HTTP 403, 0 characters extracted. https://sdg.iisd.org/news/panel-guides-critical-energy-transition-minerals-towards-equity-justice/
+- iea-gcmo-2025: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.iea.org/reports/global-critical-minerals-outlook-2025
+- iea-gcmo-2025-es: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary
+- iea-gcmo-2025-overview: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.iea.org/reports/global-critical-minerals-outlook-2025/overview-of-outlook-for-key-minerals
+- iea-gcmo-2026: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.iea.org/reports/global-critical-minerals-outlook-2026
+- iea-gcmo-2026-es: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary
+- iea-news-2026: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.iea.org/news/supply-concentration-export-restrictions-and-declining-investment-put-critical-mineral-security-at-risk
+- mines-india-cm-2023: HTTP 200, 54 characters extracted. No earlier reading to carry forward. https://mines.gov.in/
+- invezz-cm-2023: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://invezz.com/news/2023/07/04/government-of-india-releases-first-list-of-30-critical-minerals/
+- pmindia-ncmm-2025: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.pmindia.gov.in/en/news_updates/cabinet-approves-national-critical-mineral-mission-to-build-a-resilient-value-chain-for-critical-mineral-resources-vital-to-green-technologies-with-an-outlay-of-rs-34300-crore-over-seven-years
+- iea-policy-mmdr-2023: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.iea.org/policies/17968-mines-and-minerals-development-regulation-amendment-act-2023
+- pib-auction-tranche-2023: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://pib.gov.in/PressReleasePage.aspx?PRID=1985837
+- rs-dmf-2024: HTTP 0 (fetch failed), 0 characters extracted. No earlier reading to carry forward. https://rsdebate.nic.in/bitstream/123456789/752721/1/PQ_266_16122024_U2348_p513_p513.pdf
+- pib-bwmr-2022: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://pib.gov.in/PressReleasePage.aspx?PRID=1854433
+- iea-policy-india-bwmr: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.iea.org/policies/25166-battery-waste-management-rules-2022
+- iea-policy-indonesia-nickel: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.iea.org/policies/16084-prohibition-of-the-export-of-nickel-ore
+- spg-indonesia-2024: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.spglobal.com/market-intelligence/en/news-insights/research/2025/11/indonesia-mining-by-the-numbers-2024
+- bhrrc-morowali-2023: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://business-humanrights.org/en/latest-news/indonesia-nickel-smelter-furnace-fire-kills-13-workers-injures-46
+- iea-policy-drc-cobalt: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.iea.org/policies/28969-temporary-suspension-of-cobalt-export-from-the-democratic-republic-of-congo
+- spg-drc-quotas-2025: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.spglobal.com/market-intelligence/en/news-insights/research/2025/10/drc-cobalt-export-quotas-to-support-cobalt-prices-though-challenges-loom
+- csis-ree-2025: HTTP 403, 0 characters extracted. Last successful reading (2026-11-21) carried forward; an access failure is not evidence that the passage has gone. https://www.csis.org/analysis/consequences-chinas-new-rare-earths-export-restrictions
+- council-crma: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.consilium.europa.eu/en/policies/the-critical-raw-materials-act/
+- mw-eu-47-projects: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.miningweekly.com/article/eu-designates-47-strategic-raw-materials-projects-to-strengthen-supply-chain-2025-03-26
+- spg-eu-13-projects: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.spglobal.com/commodity-insights/en/news-research/latest-news/metals/060425-eu-identifies-13-new-strategic-critical-mineral-projects-located-outside-bloc
+- eurlex-batteries: HTTP 202, 159 characters extracted. Last successful reading (2026-11-21) carried forward; an access failure is not evidence that the passage has gone. https://eur-lex.europa.eu/EN/legal-content/summary/sustainability-rules-for-batteries-and-waste-batteries.html
+- iisd-un-panel-2024: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://sdg.iisd.org/news/panel-guides-critical-energy-transition-minerals-towards-equity-justice/
+- chn-jetp-2022: HTTP 403, 0 characters extracted. Last successful reading (2026-11-21) carried forward; an access failure is not evidence that the passage has gone. https://climatechangenews.com/2022/11/15/rich-nations-banks-pledge-20bn-for-indonesias-coal-to-clean-switch/
 
 ## Editorial holds
 

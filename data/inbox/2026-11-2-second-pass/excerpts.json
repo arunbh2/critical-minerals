@@ -1,7 +1,7 @@
 {
   "batch": "2026-11-2-second-pass",
-  "checkedAt": "2026-11-21T19:05:14.442Z",
-  "note": "Short excerpts (about 180 characters) around each found term, kept as evidence. Not for republication.",
+  "checkedAt": "2026-11-28T06:43:38.762Z",
+  "note": "Short excerpts (about 180 characters) around each found term, kept as evidence. Not for republication. Excerpts for sources that could not be read this run are carried forward from their last successful reading.",
   "excerpts": [
     {
       "source": "miningcom-gcmo-2025",
@@ -36,14 +36,14 @@
       "claim": "c-growth-single-supplier",
       "term": "cobalt",
       "matched": "cobalt",
-      "excerpt": "'s guide membership profile sign in join commodities gold copper silver --- aluminum coal cobalt diamond iron ore nickel palladium platinum potash rare earth uranium zinc country/region"
+      "excerpt": "tnm maps membership profile sign in join commodities gold copper silver --- aluminum coal cobalt diamond iron ore nickel palladium platinum potash rare earth uranium zinc country/region"
     },
     {
       "source": "miningcom-gcmo-2025",
       "claim": "c-growth-single-supplier",
       "term": "graphite",
       "matched": "graphite",
-      "excerpt": "ys iea. staff writer &verbar; may 21, 2025 - 9:21 am categories: critical minerals energy graphite powder used in industry. stock image. a new report by the international energy agency pai"
+      "excerpt": "egories: africa asia australia canada china cobalt copper critical minerals energy europe graphite latin america lithium manganese molybdenum nickel rare earth specialty minerals tungsten"
     },
     {
       "source": "northernminer-gcmo-2025",
@@ -51,6 +51,13 @@
       "term": "nickel",
       "matched": "nickel",
       "excerpt": "ommodities battery metals coal copper diamonds gold industrial/specialty minerals lithium nickel platinum group metals silver uranium zinc-lead regions africa asia australia, nz & south"
+    },
+    {
+      "source": "northernminer-gcmo-2025",
+      "claim": "c-growth-single-supplier",
+      "term": "cobalt",
+      "matched": "cobalt",
+      "excerpt": "igura november 26, 2026 | chile clears marimaca to start copper works november 26, 2026 | cobalt price jumps 33% ahead of congo export ban november 26, 2026 | harmony turns to copper as"
     },
     {
       "source": "gmr-gcmo-2026",
@@ -172,6 +179,90 @@
       "excerpt": "eu endorses 13 overseas strategic projects for raw material access eb our combined knowledge, your competitive advantage subscribe -"
     },
     {
+      "source": "erp-batteries-2023",
+      "claim": "c-eu-batteries",
+      "term": "50%",
+      "matched": "50%",
+      "excerpt": "er 2025 31 december 2030 lead-acid 75% 80% lithium-based 65% 70% nickel-cadmium 80% other 50% recovery of materials material 31 december 2027 31 december 2031 cobalt 90% 95% copper 90"
+    },
+    {
+      "source": "erp-batteries-2023",
+      "claim": "c-eu-batteries",
+      "term": "80%",
+      "matched": "80%",
+      "excerpt": "or: recycling efficiency battery material 31 december 2025 31 december 2030 lead-acid 75% 80% lithium-based 65% 70% nickel-cadmium 80% other 50% recovery of materials material 31 dece"
+    },
+    {
+      "source": "erp-batteries-2023",
+      "claim": "c-eu-batteries",
+      "term": "passport",
+      "matched": "passport",
+      "excerpt": "re life cycle of batteries, from design to end-of-life. key features include the “battery passport” and the carbon footprint declaration which will lead to greater levels of transparency."
+    },
+    {
+      "source": "lawrbit-bwmr-2022",
+      "claim": "c-india-bwmr-2022",
+      "term": "battery waste management rules",
+      "matched": "battery waste management rules",
+      "excerpt": "he government of india, ministry of environment, forest and climate change introduced the battery waste management rules, 2022 (hereinafter referred to as rules of 2022) replacing the batteries (management and"
+    },
+    {
+      "source": "lawrbit-bwmr-2022",
+      "claim": "c-india-bwmr-2022",
+      "term": "extended producer responsibility",
+      "matched": "extended producer responsibility",
+      "excerpt": "has widened the jurisdiction of these rules by introducing the following fresh provisions extended producer responsibility (epr) : the battery manufacturers (producers), including importers, are responsible for c"
+    },
+    {
+      "source": "mondaq-bwmr-2022",
+      "claim": "c-india-bwmr-2022",
+      "term": "battery waste management rules",
+      "matched": "battery waste management rules",
+      "excerpt": "ulatory landscape: the ministry of environment, forest, and climate change introduced the battery waste management rules, 2022 (\" bwmr \"), replacing the batteries (management and handling) rules, 2001 (\"rules 2"
+    },
+    {
+      "source": "mondaq-bwmr-2022",
+      "claim": "c-india-bwmr-2022",
+      "term": "extended producer responsibility",
+      "matched": "extended producer responsibility",
+      "excerpt": "sible for ensuring the disposal and recycling of waste batteries in compliance with their extended producer responsibility (\" epr\" ) requirements. additionally, importers of batteries or equipment containing batt"
+    },
+    {
+      "source": "miningcom-csm-2019",
+      "claim": "c-wb-csm-2019",
+      "term": "climate-smart mining",
+      "matched": "climate-smart mining",
+      "excerpt": "ithium nickel top companies wind turbines. image from pixabay the world bank launched the climate-smart mining facility on friday, the first-ever fund dedicated to making mining for minerals climate-s"
+    },
+    {
+      "source": "miningcom-csm-2019",
+      "claim": "c-wb-csm-2019",
+      "term": "rio tinto",
+      "matched": "rio tinto",
+      "excerpt": "mineral value chain. partners include the german government and private sector companies, rio tinto and anglo american. the facility will also assist governments to build a robust policy, r"
+    },
+    {
+      "source": "miningcom-csm-2019",
+      "claim": "c-wb-csm-2019",
+      "term": "anglo american",
+      "matched": "anglo american",
+      "excerpt": "chain. partners include the german government and private sector companies, rio tinto and anglo american. the facility will also assist governments to build a robust policy, regulatory and legal"
+    },
+    {
+      "source": "miningcom-csm-2019",
+      "claim": "c-wb-csm-2019",
+      "term": "50m | 50 million",
+      "matched": "50 million",
+      "excerpt": "glo set up “climate smart” mining fund the world bank is targeting a total investment of $50 million, to be deployed over a 5-year timeframe. mining.com staff writer &verbar; may 1, 2019 - 1"
+    },
+    {
+      "source": "wb-csm",
+      "claim": "c-wb-csm-2019",
+      "term": "climate-smart mining",
+      "matched": "climate-smart mining",
+      "excerpt": "climate-smart mining: minerals for climate action understanding poverty topics metals and minerals brief clima"
+    },
+    {
       "source": "eurlex-batteries",
       "claim": "c-eu-batteries",
       "term": "50%",
@@ -212,76 +303,6 @@
       "term": "passport",
       "matched": "passport",
       "excerpt": "e required in the form of a qr code and, for lmt, industrial and ev batteries, a 'battery passport'. labelling requirements will apply from 2026 and the qr code from 2027. the regulation a"
-    },
-    {
-      "source": "erp-batteries-2023",
-      "claim": "c-eu-batteries",
-      "term": "50%",
-      "matched": "50%",
-      "excerpt": "er 2025 31 december 2030 lead-acid 75% 80% lithium-based 65% 70% nickel-cadmium 80% other 50% recovery of materials material 31 december 2027 31 december 2031 cobalt 90% 95% copper 90"
-    },
-    {
-      "source": "erp-batteries-2023",
-      "claim": "c-eu-batteries",
-      "term": "80%",
-      "matched": "80%",
-      "excerpt": "or: recycling efficiency battery material 31 december 2025 31 december 2030 lead-acid 75% 80% lithium-based 65% 70% nickel-cadmium 80% other 50% recovery of materials material 31 dece"
-    },
-    {
-      "source": "erp-batteries-2023",
-      "claim": "c-eu-batteries",
-      "term": "passport",
-      "matched": "passport",
-      "excerpt": "re life cycle of batteries, from design to end-of-life. key features include the “battery passport” and the carbon footprint declaration which will lead to greater levels of transparency."
-    },
-    {
-      "source": "mondaq-bwmr-2022",
-      "claim": "c-india-bwmr-2022",
-      "term": "battery waste management rules",
-      "matched": "battery waste management rules",
-      "excerpt": "ulatory landscape: the ministry of environment, forest, and climate change introduced the battery waste management rules, 2022 (\" bwmr \"), replacing the batteries (management and handling) rules, 2001 (\"rules 2"
-    },
-    {
-      "source": "mondaq-bwmr-2022",
-      "claim": "c-india-bwmr-2022",
-      "term": "extended producer responsibility",
-      "matched": "extended producer responsibility",
-      "excerpt": "sible for ensuring the disposal and recycling of waste batteries in compliance with their extended producer responsibility (\" epr\" ) requirements. additionally, importers of batteries or equipment containing batt"
-    },
-    {
-      "source": "miningcom-csm-2019",
-      "claim": "c-wb-csm-2019",
-      "term": "climate-smart mining",
-      "matched": "climate-smart mining",
-      "excerpt": "attery metals top companies wind turbines. image from pixabay the world bank launched the climate-smart mining facility on friday, the first-ever fund dedicated to making mining for minerals climate-s"
-    },
-    {
-      "source": "miningcom-csm-2019",
-      "claim": "c-wb-csm-2019",
-      "term": "rio tinto",
-      "matched": "rio tinto",
-      "excerpt": "mineral value chain. partners include the german government and private sector companies, rio tinto and anglo american. the facility will also assist governments to build a robust policy, r"
-    },
-    {
-      "source": "miningcom-csm-2019",
-      "claim": "c-wb-csm-2019",
-      "term": "anglo american",
-      "matched": "anglo american",
-      "excerpt": "chain. partners include the german government and private sector companies, rio tinto and anglo american. the facility will also assist governments to build a robust policy, regulatory and legal"
-    },
-    {
-      "source": "miningcom-csm-2019",
-      "claim": "c-wb-csm-2019",
-      "term": "50m | 50 million",
-      "matched": "50 million",
-      "excerpt": "glo set up “climate smart” mining fund the world bank is targeting a total investment of $50 million, to be deployed over a 5-year timeframe. mining.com staff writer &verbar; may 1, 2019 - 1"
-    },
-    {
-      "source": "wb-csm",
-      "claim": "c-wb-csm-2019",
-      "term": "climate-smart mining",
-      "matched": "climate-smart mining",
-      "excerpt": "climate-smart mining: minerals for climate action understanding poverty topics metals and minerals brief clima"
     }
   ]
 }

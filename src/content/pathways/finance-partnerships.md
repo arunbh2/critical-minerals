@@ -74,6 +74,21 @@ regulated: null
 published: 2026-11-21
 reviewed: 2026-11-21
 reviewDue: 2027-05-21
+capability:
+  from: fundraising
+  steps:
+  - step: Compare three mineral-related financing mechanisms
+    how: Pick a programme, an award and a statutory fund from this site. For each, note who pays, who administers, who can apply and what it can pay for.
+    path: funding/finance-a-change/
+  - step: Produce a partnership and funding map
+    how: For one dossier, list the organisations that would need to be involved and the payers that could plausibly fund each part. Mark which links are documented and which are hypotheses.
+    path: dossiers/
+  - step: Draft a concept note with explicit assumptions
+    how: 'Two pages: the change, who is affected, the partners, the money and every assumption you are making. Use the briefing builder to start.'
+    path: tools/briefing-builder/?purpose=funding
+  - step: Identify who employs people to do this work
+    how: Check which organisations in the employer directory have programme, grants or partnerships functions, and read their own job pages.
+    path: careers/employers/?family=finance-partnerships
 ---
 
 ## How to judge a role in this field

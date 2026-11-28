@@ -78,9 +78,21 @@ Rules the code enforces:
 - **JobPosting** structured data is emitted only for a currently active, individual `employment` record with a stated publication date, deadline and location.
 - **Interpretation** on organisation and programme records (`whyItMatters`) must sit beside `notEstablished`.
 
+## Dossiers, financing goals, briefings and the builder
+
+| Route | Source |
+|---|---|
+| `/dossiers/`, `/dossiers/<id>/`, `/dossiers/<id>/briefing/`, `/dossiers/<id>/briefing.md` | `src/content/dossiers/*.md`. Facts carry a source and verbatim quote; actors, responses and financing rows carry a `basis`. The printable briefing is designed to fit two A4 pages; check with a PDF print after editing. |
+| `/funding/finance-a-change/`, `/funding/finance-a-change/<id>/` | `src/content/goals/*.md`: instruments, precedents (links to programmes, awards, finance records or opportunities), constraints, partnerships, a hypothesis and questions |
+| `/briefing/`, `/briefing/<date>/` | `src/content/briefings/<YYYY-MM-DD>.md`, one per edition, also in `/feed.xml` |
+| `/tools/briefing-builder/` | Assembled in the browser from records by `src/lib/briefing-builder.ts`; purposes and their questions live there |
+| `/perspectives/` | The protocol for gathering worker and community perspectives (none published yet) |
+
+**Adding a briefing edition:** copy the latest file in `src/content/briefings/`, change the date, edition and items (each with `eventDate` or `null` plus `eventNote`, a `source` and a verbatim `quote`), run `npm run validate`, build, and add a line to `src/data/changelog.json` if the edition records a material change on the site.
+
 ## Maintenance
 
-Review cadence is configurable in `tools/review-policy.js`: opportunities weekly (every few days near a deadline), rolling calls monthly, programmes and funders quarterly, explainers and pathways every six months. The **Content health** workflow (`.github/workflows/content-health.yml`) runs weekly: it re-locates recorded passages, builds the review queue (`npm run health`), and opens or updates one `content-health` issue when there is something to do. It never edits records or publishes anything. A build date is not a review date: only the editor changes `reviewed`, `lastChecked` and `reviewDue`.
+Review cadence is configurable in `tools/review-policy.js`, the single source for every cadence statement on the site (methodology shows it beside checks actually completed): opportunities weekly (every few days near a deadline), rolling calls monthly, programmes and funders quarterly, explainers and pathways every six months. The **Content health** workflow (`.github/workflows/content-health.yml`) runs weekly: it re-locates recorded passages, builds the review queue (`npm run health`), and opens or updates one `content-health` issue when there is something to do. It never edits records or publishes anything. When a source blocks an automated visit, the claim pipeline keeps its last successful reading for up to 90 days and the review queue lists it, so a temporary block cannot unpublish reviewed evidence. A build date is not a review date: only the editor changes `reviewed`, `lastChecked` and `reviewDue`.
 
 ## AI and agent access
 

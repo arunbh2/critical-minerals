@@ -8,7 +8,7 @@
   },
   {
     "source": "nrgi-consultancies",
-    "checked": "2026-11-21",
+    "checked": "2026-11-28",
     "included": 0,
     "excluded": 2,
     "note": "Both listed consultancies concern oil and gas-fired power, not minerals."
@@ -22,10 +22,10 @@
   },
   {
     "source": "eiti-consultancies",
-    "checked": "2026-11-21",
-    "included": 1,
+    "checked": "2026-11-28",
+    "included": 2,
     "excluded": 0,
-    "note": "One current call for proposals; ten past calls listed as closed."
+    "note": "Two current calls: a tender for an auditing company (Kazakhstan) and a pool of individual consultants (Validation). Ten past calls listed as closed."
   },
   {
     "source": "eiti-jobs",
@@ -40,5 +40,19 @@
     "included": 0,
     "excluded": 0,
     "note": "The page says there are no open positions."
+  },
+  {
+    "source": "hewlett-grants-minerals",
+    "checked": "2026-11-28",
+    "included": 8,
+    "excluded": 5,
+    "note": "We read the first page of results for \"minerals\" and \"mining\" in the funder's own database. Included: eight grants whose purpose names minerals, mining or mineral supply chains with a community, governance, standards or research purpose. Left out: five grants mainly about United States energy security or investment networks, a conference sponsorship, and a 2012 grant on oil and mining payment disclosure. Further pages of results were not read."
+  },
+  {
+    "source": "devtracker-semesta",
+    "checked": "2026-11-28",
+    "included": 1,
+    "excluded": 0,
+    "note": "An FCDO programme in Indonesia that names nickel. Budget not read."
   }
 ]

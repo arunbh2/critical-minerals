@@ -90,7 +90,7 @@ const updates = defineCollection({
 });
 
 /** A short verbatim passage from a cited source, for traceability. */
-const passage = z.object({ source: z.string(), quote: z.string().max(400) });
+const passage = z.object({ source: z.string(), quote: z.string().max(400), /** English rendering when the quote is in another language. */ translation: z.string().optional() });
 /** Native amount: never converted, never summed across bases. */
 const money = z.object({
   value: z.number().nullable().optional(),
@@ -233,6 +233,8 @@ const programmes = defineCollection({
     applicants: z.string().nullable(), exclusions: z.string().nullable(), accessRoute: z.string(),
     programmeStatus: z.enum(['active', 'paused', 'closed', 'unknown']),
     whyItMatters: z.string(), notEstablished: z.string(),
+    /** Organisations that implement the programme (recipients of programme money, amounts not stated). */
+    implementers: z.array(z.string()).default([]), implementerNote: z.string().optional(),
     sources: z.array(z.string()).min(1), passages: z.array(passage).min(1),
     lastChecked: date, reviewDue: date,
   }),
@@ -244,6 +246,10 @@ const awards = defineCollection({
     title: z.string(), shortTitle: z.string().optional(), published: date, funder: z.string(), administrator: z.string().nullable(), recipient: z.string(), programme: z.string().nullable(),
     instrument: ids('instruments'),
     period: z.object({ start: z.string().regex(/^\d{4}-\d{2}$/), end: z.string().regex(/^\d{4}-\d{2}$/).nullable() }),
+    /** Date the funder reports the award was made, and its term, when stated. */
+    awarded: date.optional(), termMonths: z.number().optional(), funderStatus: z.string().optional(),
+    /** Set when the recipient passes money on (regranting); onward grants are separate records. */
+    onwardGranting: z.string().optional(),
     amount: money, activity: z.string(), geography: z.string(), relevance: ids('relevance'),
     intendedOutcomes: z.string(), resultsEvidence: z.string().nullable(),
     countries: z.array(z.string()).default([]), minerals: z.array(z.string()).default([]), issues: z.array(z.string()).default([]),
@@ -274,6 +280,64 @@ const opportunities = defineCollection({
   }),
 });
 
+// Flagship dossiers: one development question, worked through from problem to possible
+// contributions. Facts carry passages; interpretation and hypotheses are labelled.
+const basis = z.enum(['reported', 'interpretation', 'hypothesis']);
+const dossiers = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/dossiers' }),
+  schema: z.object({
+    title: z.string(), shortTitle: z.string().optional(), summary: z.string().max(320), question: z.string(),
+    country: z.string(), order: z.number().int(),
+    published: date, reviewed: date, reviewDue: date, draft: z.boolean().default(false),
+    problem: z.string(),
+    facts: z.array(z.object({ text: z.string(), source: z.string(), quote: z.string().max(400), locator: z.string().optional() })).min(3),
+    claims: z.array(z.string()).default([]),
+    affected: z.array(z.object({ who: z.string(), how: z.string(), basis, source: z.string().optional() })).min(2),
+    actors: z.array(z.object({ name: z.string(), role: z.enum(['decides', 'pays', 'delivers', 'oversees', 'affected', 'advises']), what: z.string(), org: z.string().optional(), source: z.string().optional(), basis })).min(4),
+    responses: z.array(z.object({ what: z.string(), who: z.string(), status: z.string(), source: z.string().optional(), basis })).min(1),
+    financing: z.array(z.object({ payer: z.string(), instrument: z.string(), paysFor: z.string(), record: z.object({ type: z.enum(['programmes', 'finance', 'awards', 'opportunities']), id: z.string() }).optional(), status: z.string(), basis })).min(1),
+    financingHypothesis: z.string(),
+    cases: z.array(z.string()).default([]),
+    gaps: z.array(z.string()).min(2),
+    missing: z.array(z.string()).min(1),
+    contributions: z.array(z.object({ who: z.string(), what: z.string(), pathway: z.string().optional() })).min(2),
+    questions: z.array(z.string()).min(3),
+    minerals: z.array(z.string()).default([]), issues: z.array(z.string()).default([]), lifecycle: z.array(ids('lifecycle')).default([]),
+    sources: z.array(z.string()).min(1),
+  }),
+});
+
+// Financing goals: "What are you trying to finance?" Problem-based funding guidance that
+// links to existing records. Hypotheses are labelled; precedents are not opportunities.
+const goals = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/goals' }),
+  schema: z.object({
+    title: z.string(), shortTitle: z.string().optional(), summary: z.string().max(320), question: z.string(), change: z.string(), order: z.number().int(),
+    instruments: z.array(z.object({ instrument: z.string(), why: z.string(), payer: z.string() })).min(2),
+    precedents: z.array(z.object({ type: z.enum(['programmes', 'finance', 'awards', 'opportunities']), id: z.string(), note: z.string() })).min(1),
+    constraints: z.array(z.string()).min(1), partnerships: z.array(z.string()).min(1), hypothesis: z.string(), questions: z.array(z.string()).min(3),
+    dossiers: z.array(z.string()).default([]), pathways: z.array(z.string()).default([]), issues: z.array(z.string()).default([]),
+    published: date, reviewed: date, reviewDue: date, draft: z.boolean().default(false),
+  }),
+});
+
+// Fortnightly briefing: a few consequential items, each dated by its event, with why it
+// matters, who should pay attention, what remains uncertain and where to go deeper.
+const briefings = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/briefings' }),
+  schema: z.object({
+    title: z.string(), shortTitle: z.string().optional(), edition: z.number().int(), date, summary: z.string().max(400), note: z.string().optional(),
+    items: z.array(z.object({
+      title: z.string(), kind: z.enum(['policy', 'award', 'programme', 'evaluation', 'worker-community', 'opportunity']),
+      eventDate: date.nullable(), eventNote: z.string().optional(),
+      changed: z.string(), why: z.string(), who: z.array(z.string()).min(1), uncertain: z.string(),
+      deeper: z.array(z.object({ label: z.string(), path: z.string() })).min(1),
+      source: z.string(), quote: z.string().max(400),
+    })).min(1).max(7),
+    published: date, reviewed: date, reviewDue: date, draft: z.boolean().default(false),
+  }),
+});
+
 // Career pathways: evergreen guidance, labelled as our interpretation. Illustrative job
 // titles are examples, not vacancies.
 const pathways = defineCollection({
@@ -291,6 +355,8 @@ const pathways = defineCollection({
     explorer: z.object({ experience: z.array(z.string()).min(1), interests: z.array(z.string()).min(1) }),
     /** Warning shown where regulated credentials apply; null when none. */
     regulated: z.string().nullable(),
+    /** A worked capability route for someone arriving from a common background. */
+    capability: z.object({ from: z.string(), steps: z.array(z.object({ step: z.string(), how: z.string(), path: z.string().optional() })).min(3) }).optional(),
     published: date, reviewed: date, reviewDue: date, draft: z.boolean().default(false),
   }),
 });
@@ -337,12 +403,12 @@ const claims = defineCollection({
 });
 
 export const schemas = Object.fromEntries(
-  Object.entries({ learn, minerals, countries, issues, cases, updates, organisations, finance, policies, sources, claims, programmes, awards, opportunities, pathways })
+  Object.entries({ learn, minerals, countries, issues, cases, updates, organisations, finance, policies, sources, claims, programmes, awards, opportunities, pathways, dossiers, goals, briefings })
     .map(([k, c]) => [k, (c as any).schema]),
 ) as Record<string, z.ZodType>;
 
 export const collections = {
   learn, minerals, countries, issues, cases, updates,
   organisations, finance, policies, sources, claims,
-  programmes, awards, opportunities, pathways,
+  programmes, awards, opportunities, pathways, dossiers, goals, briefings,
 };

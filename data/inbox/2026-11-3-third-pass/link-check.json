@@ -1,6 +1,6 @@
 {
   "batch": "2026-11-3-third-pass",
-  "checkedAt": "2026-11-21T19:05:16.539Z",
+  "checkedAt": "2026-11-28T06:43:40.884Z",
   "results": [
     {
       "source": "iwp-dmf-2025",
@@ -22,7 +22,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:43:40.884Z"
     },
     {
       "source": "rs-dmf-2024",
@@ -72,7 +73,7 @@
       "finalUrl": "https://www.nsenergybusiness.com/news/eu-endorses-13-overseas-strategic-projects-for-raw-material-access/",
       "status": 200,
       "contentType": "text/html; charset=UTF-8",
-      "textLength": 9862,
+      "textLength": 9972,
       "error": null,
       "checks": [
         {
@@ -84,7 +85,8 @@
           ],
           "missing": []
         }
-      ]
+      ],
+      "lastReadAt": "2026-11-28T06:43:40.884Z"
     },
     {
       "source": "spg-eu-13-projects",

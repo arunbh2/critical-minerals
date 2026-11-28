@@ -4,6 +4,8 @@ import { formatDate } from '../lib/status.js';
 import { url } from '../lib/url';
 import vocab from '../data/vocab.json';
 import { isPublishable } from '../../tools/evidence-gate.js';
+import { sourceLabels } from '../lib/source-labels';
+const labels = await sourceLabels();
 interface Props { claims?: string[]; meaning?: string[]; unclear?: string[]; level?: 2 | 3 }
 const { claims = [], meaning = [], unclear = [], level = 2 } = Astro.props;
 // The evidence gate: claims that did not pass never render.
@@ -18,11 +20,12 @@ const L = (k: 'verification' | 'claimKinds' | 'reviewOutcomes' | 'reviewers', id
       {items.map((c) => (
         <li id={`claim-${c.id}`}>
           {c.data.text}
-          <span class="claim-cite"> <strong>{L('claimKinds', c.data.kind)}</strong>, as of {c.data.asOf}. Sources:{' '}
-            {c.data.sources.map((s, i) => (<><a href={url(`sources/#${s}`)}>{s}</a>{i < c.data.sources.length - 1 ? ', ' : ''}</>))}.
-            {' '}{L('verification', c.data.verification)}{c.data.checkedAt && <> (automated, <time datetime={c.data.checkedAt}>{formatDate(c.data.checkedAt)}</time>)</>}.
-            {' '}<strong>{L('reviewOutcomes', c.data.review.outcome)}</strong>{c.data.review.qualification ? <>: {c.data.review.qualification}</> : '.'}
-            {c.data.review.reviewer && <> {L('reviewers', c.data.review.reviewer)}{c.data.review.reviewedAt && <>, <time datetime={c.data.review.reviewedAt}>{formatDate(c.data.review.reviewedAt)}</time></>}.</>}
+          <span class="claim-cite"> <strong>{L('claimKinds', c.data.kind)}</strong>, as of {c.data.asOf}. {c.data.sources.slice(0, 3).map((s, i) => (<>{i > 0 && '; '}<a href={url(`sources/#${s}`)}>{labels.get(s)?.label ?? s}</a></>))}{c.data.sources.length > 3 && <> and {c.data.sources.length - 3} more</>}.{c.data.review.outcome === 'supported-with-qualification' && c.data.review.qualification && <> <em>Qualification:</em> {c.data.review.qualification}</>}
+            <details class="inspect" data-pagefind-ignore><summary>Inspect evidence</summary>
+              <p>{L('verification', c.data.verification)}{c.data.checkedAt && <> (automated, <time datetime={c.data.checkedAt}>{formatDate(c.data.checkedAt)}</time>)</>}. {L('reviewOutcomes', c.data.review.outcome)}.{c.data.review.reviewer && <> {L('reviewers', c.data.review.reviewer)}{c.data.review.reviewedAt && <>, <time datetime={c.data.review.reviewedAt}>{formatDate(c.data.review.reviewedAt)}</time></>}.</>}{c.data.review.history && <> {c.data.review.history}</>}</p>
+              {c.data.review.passages.slice(0, 2).map((p) => <blockquote>{p.passage} <span class="meta">({labels.get(p.source)?.label ?? p.source}; extracted text, lower-cased)</span></blockquote>)}
+              <p><a href={url('methodology/#evidence')}>How claims are checked</a></p>
+            </details>
           </span>
         </li>
       ))}
@@ -42,3 +45,9 @@ const L = (k: 'verification' | 'claimKinds' | 'reviewOutcomes' | 'reviewers', id
     <ul class="claim-list">{unclear.map((m) => <li>{m}</li>)}</ul>
   </section>
 )}
+
+<style>
+  .inspect { display: block; margin-top: 2px; }
+  .inspect summary { display: inline-block; min-height: 24px; line-height: 24px; cursor: pointer; text-decoration: underline; }
+  .inspect blockquote { font-size: 0.9rem; margin: 6px 0; }
+</style>

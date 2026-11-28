@@ -1,6 +1,6 @@
 # Research ledger: 2026-11-5-passage-review
 
-Sources fetched: 2026-11-21T19:05:40.546Z. Gate run: 2026-11-21T19:05:40.589Z.
+Sources fetched: 2026-11-28T06:44:04.674Z. Gate run: 2026-11-28T06:44:04.701Z.
 
 ## Passage located (8)
 
@@ -56,14 +56,14 @@ Each claim was read against the passage its locating terms found (recorded excer
 
 ## Sources that could not be read
 
-- pmindia-ncmm-2025: HTTP 403, 0 characters extracted. https://www.pmindia.gov.in/en/news_updates/cabinet-approves-national-critical-mineral-mission-to-build-a-resilient-value-chain-for-critical-mineral-resources-vital-to-green-technologies-with-an-outlay-of-rs-34300-crore-over-seven-years
-- iea-policy-mmdr-2023: HTTP 403, 0 characters extracted. https://www.iea.org/policies/17968-mines-and-minerals-development-regulation-amendment-act-2023
-- iea-policy-indonesia-nickel: HTTP 403, 0 characters extracted. https://www.iea.org/policies/16084-prohibition-of-the-export-of-nickel-ore
-- nrf-nickel-regulation: HTTP 404, 0 characters extracted. https://www.nortonrosefulbright.com/en/knowledge/publications/b571b094/indonesia-amends-regulation-on-nickel-export-to-boost-production-of-value-added-products
-- bhrrc-morowali-2023: HTTP 403, 0 characters extracted. https://business-humanrights.org/en/latest-news/indonesia-nickel-smelter-furnace-fire-kills-13-workers-injures-46
-- iea-policy-drc-cobalt: HTTP 403, 0 characters extracted. https://www.iea.org/policies/28969-temporary-suspension-of-cobalt-export-from-the-democratic-republic-of-congo
-- mw-drc-quotas-2025: HTTP 403, 0 characters extracted. https://www.miningweekly.com/article/congo-weighs-cobalt-export-quotas-to-revive-prices-amid-supply-glut-2025-02-26
-- spg-drc-quotas-2025: HTTP 403, 0 characters extracted. https://www.spglobal.com/market-intelligence/en/news-insights/research/2025/10/drc-cobalt-export-quotas-to-support-cobalt-prices-though-challenges-loom
-- council-crma: HTTP 403, 0 characters extracted. https://www.consilium.europa.eu/en/policies/the-critical-raw-materials-act/
-- te-crma-2024: HTTP 403, 0 characters extracted. https://www.transportenvironment.org/uploads/files/2024_09_CRMA_implementation_briefing.pdf
-- iisd-un-panel-2024: HTTP 403, 0 characters extracted. https://sdg.iisd.org/news/panel-guides-critical-energy-transition-minerals-towards-equity-justice/
+- pmindia-ncmm-2025: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.pmindia.gov.in/en/news_updates/cabinet-approves-national-critical-mineral-mission-to-build-a-resilient-value-chain-for-critical-mineral-resources-vital-to-green-technologies-with-an-outlay-of-rs-34300-crore-over-seven-years
+- iea-policy-mmdr-2023: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.iea.org/policies/17968-mines-and-minerals-development-regulation-amendment-act-2023
+- iea-policy-indonesia-nickel: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.iea.org/policies/16084-prohibition-of-the-export-of-nickel-ore
+- nrf-nickel-regulation: HTTP 404, 0 characters extracted. No earlier reading to carry forward. https://www.nortonrosefulbright.com/en/knowledge/publications/b571b094/indonesia-amends-regulation-on-nickel-export-to-boost-production-of-value-added-products
+- bhrrc-morowali-2023: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://business-humanrights.org/en/latest-news/indonesia-nickel-smelter-furnace-fire-kills-13-workers-injures-46
+- iea-policy-drc-cobalt: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.iea.org/policies/28969-temporary-suspension-of-cobalt-export-from-the-democratic-republic-of-congo
+- mw-drc-quotas-2025: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.miningweekly.com/article/congo-weighs-cobalt-export-quotas-to-revive-prices-amid-supply-glut-2025-02-26
+- spg-drc-quotas-2025: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.spglobal.com/market-intelligence/en/news-insights/research/2025/10/drc-cobalt-export-quotas-to-support-cobalt-prices-though-challenges-loom
+- council-crma: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.consilium.europa.eu/en/policies/the-critical-raw-materials-act/
+- te-crma-2024: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://www.transportenvironment.org/uploads/files/2024_09_CRMA_implementation_briefing.pdf
+- iisd-un-panel-2024: HTTP 403, 0 characters extracted. No earlier reading to carry forward. https://sdg.iisd.org/news/panel-guides-critical-energy-transition-minerals-towards-equity-justice/

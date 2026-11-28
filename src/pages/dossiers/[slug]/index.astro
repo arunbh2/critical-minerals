@@ -1,0 +1,108 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import RecordMeta from '../../../components/RecordMeta.astro';
+import Tags from '../../../components/Tags.astro';
+import Related from '../../../components/Related.astro';
+import SourceList from '../../../components/SourceList.astro';
+import { dossierBundle, ROLE_LABEL, BASIS_LABEL } from '../../../lib/dossiers';
+import { hrefFor } from '../../../lib/content';
+import { url } from '../../../lib/url';
+export async function getStaticPaths() {
+  return (await getCollection('dossiers')).filter((d) => !d.data.draft).map((e) => ({ params: { slug: e.id } }));
+}
+const { slug } = Astro.params;
+const { d, claims, cases, country, financing, sources, srcLabel } = await dossierBundle(slug as string);
+const x = d.data;
+const roles = ['decides', 'pays', 'delivers', 'oversees', 'advises', 'affected'].filter((r) => x.actors.some((a) => a.role === r));
+const allSources = [...new Set([...x.sources, ...x.facts.map((f) => f.source), ...claims.flatMap((c) => c.data.sources)])];
+---
+<Base title={x.title} shortTitle={x.shortTitle} description={x.summary} type="article" searchType="Dossier"
+  jsonld={[{ '@context': 'https://schema.org', '@type': 'Article', headline: x.title, description: x.summary, datePublished: x.published, dateModified: x.reviewed, isAccessibleForFree: true }]}>
+  <div class="wrap">
+    <Breadcrumbs items={[{ label: 'Explore', href: url('explore/') }, { label: 'Dossiers', href: url('dossiers/') }, { label: x.shortTitle ?? x.title }]} />
+    <article class="reading dossier">
+      <p class="kicker red-rule">Flagship dossier · <a href={hrefFor('countries', x.country)}>{country?.data.title}</a></p>
+      <h1>{x.title}</h1>
+      <p class="standfirst">{x.question}</p>
+      <RecordMeta published={x.published} reviewed={x.reviewed} reviewDue={x.reviewDue} />
+      <Tags minerals={x.minerals} issues={x.issues} />
+      <p class="next-action"><a class="btn btn-primary" href={url(`dossiers/${slug}/briefing/`)}>Prepare a two-page briefing</a> <a class="btn btn-quiet" href={url(`dossiers/${slug}/briefing.md`)} download>Download as Markdown</a></p>
+      <nav class="toc" aria-label="In this dossier">
+        <ol>
+          <li><a href="#problem">The problem</a></li><li><a href="#known">What is known</a></li><li><a href="#people">Who is affected</a></li>
+          <li><a href="#actors">Who decides, pays and delivers</a></li><li><a href="#responses">What exists already</a></li><li><a href="#money">Who pays</a></li>
+          <li><a href="#gaps">Evidence we still need</a></li><li><a href="#help">Where help could make a difference</a></li><li><a href="#ask">Questions to ask</a></li>
+        </ol>
+      </nav>
+      <h2 id="problem">The problem</h2>
+      <p>{x.problem}</p>
+      <h2 id="known">What is known</h2>
+      <ul class="claim-list">
+        {x.facts.map((f) => <li>{f.text} <span class="claim-cite">Reported fact. {srcLabel(f.source)}{f.locator && `, ${f.locator}`}. <details class="inspect" data-pagefind-ignore><summary>Inspect evidence</summary><blockquote>{f.quote}</blockquote><p><a href={sources.get(f.source)?.url} rel="noopener">{sources.get(f.source)?.title}</a></p></details></span></li>)}
+        {claims.map((c) => <li>{c.data.text} <span class="claim-cite">Reported fact. {c.data.sources.slice(0, 2).map(srcLabel).join('; ')}. <a href={url(`sources/#${c.data.sources[0]}`)}>Sources and review</a>.</span></li>)}
+      </ul>
+      <h2 id="people">Who is affected</h2>
+      <ul>{x.affected.map((a) => <li><strong>{a.who}.</strong> {a.how} <span class="basis">{BASIS_LABEL[a.basis]}{a.source && `: ${srcLabel(a.source)}`}</span></li>)}</ul>
+      <section class="evidence evidence-unclear" aria-labelledby="missing-h">
+        <h3 id="missing-h">Whose perspective is missing</h3>
+        <ul>{x.missing.map((m) => <li>{m}</li>)}</ul>
+        <p class="meta">We do not publish first-hand perspectives until they have been contributed with consent. See <a href={url('perspectives/')}>how perspectives are gathered</a>.</p>
+      </section>
+      <h2 id="actors">Who decides, pays and delivers</h2>
+      <p class="meta">An actor map from our sources. &ldquo;Reported&rdquo; roles come from a cited source; others are our interpretation.</p>
+      <div class="actor-map">
+        {roles.map((r) => (
+          <section>
+            <h3>{ROLE_LABEL[r]}</h3>
+            <ul>{x.actors.filter((a) => a.role === r).map((a) => <li><strong>{a.org ? <a href={hrefFor('organisations', a.org)}>{a.name}</a> : a.name}</strong>: {a.what} <span class="basis">{BASIS_LABEL[a.basis]}{a.source && `: ${srcLabel(a.source)}`}</span></li>)}</ul>
+          </section>
+        ))}
+      </div>
+      <h2 id="responses">What exists already</h2>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Existing responses">
+        <table><caption>Existing responses</caption><thead><tr><th scope="col">Response</th><th scope="col">Who</th><th scope="col">Status</th></tr></thead>
+          <tbody>{x.responses.map((r) => <tr><td>{r.what}<br /><span class="basis">{BASIS_LABEL[r.basis]}{r.source && `: ${srcLabel(r.source)}`}</span></td><td>{r.who}</td><td>{r.status}</td></tr>)}</tbody></table>
+      </div>
+      {cases.length > 0 && <p class="sans">Practice case: {cases.map((c, i) => <>{i > 0 && ', '}<a href={hrefFor('cases', c.id)}>{c.data.title}</a></>)}</p>}
+      <h2 id="money">Who pays</h2>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Financing table">
+        <table><caption>Financing: documented routes and hypotheses</caption><thead><tr><th scope="col">Payer</th><th scope="col">Instrument</th><th scope="col">Pays for</th><th scope="col">Status</th></tr></thead>
+          <tbody>{financing.map((f) => <tr><td>{f.link ? <a href={f.link.href}>{f.payer}</a> : f.payer}<br /><span class="basis">{BASIS_LABEL[f.basis]}</span></td><td>{f.instrument}</td><td>{f.paysFor}</td><td>{f.status}</td></tr>)}</tbody></table>
+      </div>
+      <section class="evidence evidence-meaning" aria-labelledby="hyp-h">
+        <h3 id="hyp-h">A financing hypothesis</h3>
+        <p class="meta">Hypothesis to test, not a confirmed funding package.</p>
+        <p>{x.financingHypothesis}</p>
+      </section>
+      <section class="evidence evidence-unclear" aria-labelledby="gaps">
+        <h2 id="gaps">Evidence we still need</h2>
+        <ul>{x.gaps.map((g) => <li>{g}</li>)}</ul>
+        <p class="meta">The absence of an evaluation is not evidence of failure. Announced safeguards are not proof of benefit. Mandates are not proof of delivery.</p>
+      </section>
+      <h2 id="help">Where help could make a difference</h2>
+      <p class="meta">Our interpretation.</p>
+      <ul>{x.contributions.map((c) => <li><strong>{c.who}:</strong> {c.what} {c.pathway && <a href={url(`careers/pathways/${c.pathway}/`)}>Career pathway</a>}</li>)}</ul>
+      <h2 id="ask">Questions to ask before designing an intervention</h2>
+      <ol>{x.questions.map((q) => <li>{q}</li>)}</ol>
+      <p class="next-action"><a class="btn btn-secondary" href={url(`dossiers/${slug}/briefing/`)}>Take this into a meeting: two-page briefing</a></p>
+      <SourceList ids={allSources} />
+    </article>
+    <Related type="dossiers" id={slug as string} refs={{ countries: [x.country], minerals: x.minerals, issues: x.issues }} />
+  </div>
+</Base>
+<style>
+  .toc ol { columns: 2 14rem; font-family: var(--font-sans); font-size: 0.95rem; padding-left: 1.2em; }
+  .toc li { margin-bottom: 4px; }
+  .basis { font-family: var(--font-sans); font-size: 0.8rem; color: var(--color-text-muted); white-space: normal; }
+  .actor-map { display: grid; gap: var(--gap); grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+  .actor-map section { border-top: 3px solid var(--chicago-30); padding-top: 4px; }
+  .actor-map h3 { font-size: 1.05rem; margin: 0.2rem 0 0.4rem; font-family: var(--font-sans); }
+  .actor-map ul { padding-left: 1.1em; margin: 0; }
+  .inspect { display: inline; }
+  .inspect summary { display: inline-block; min-height: 24px; line-height: 24px; cursor: pointer; text-decoration: underline; }
+  .inspect blockquote { margin: 6px 0; font-size: 0.95rem; }
+  .next-action { display: flex; flex-wrap: wrap; gap: 8px; margin: 1rem 0; }
+  .next-action .btn { white-space: normal; }
+</style>

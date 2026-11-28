@@ -903,5 +903,137 @@
     "retrieved": "2026-11-21",
     "reuse": "Link and short attributed quotation only.",
     "note": "Course page. Editions, dates and fees change; check the page for the current offer."
+  },
+  {
+    "id": "rvo-ddp-countries",
+    "title": "Partnerlanden Dutch Diamonds Partnerships (DDP)",
+    "publisher": "Rijksdienst voor Ondernemend Nederland (RVO)",
+    "url": "https://www.rvo.nl/subsidies-financiering/partnerlanden-ddp",
+    "type": "official",
+    "published": "2026-09-10",
+    "retrieved": "2026-11-28",
+    "reuse": "Link and short attributed quotation only.",
+    "note": "Dutch-language list of partner countries and the sectors or value chains eligible under each theme. Page states \"De inhoud van deze pagina is gecontroleerd op 10 september 2026\"."
+  },
+  {
+    "id": "eiti-validation-pool-2026",
+    "title": "Consultancy opportunity: Consultants to support the International Secretariat's Validation work",
+    "publisher": "Extractive Industries Transparency Initiative",
+    "url": "https://eiti.org/call-for-proposals/consultancy-opportunity-consultants-support-international-secretariats-validation",
+    "type": "issuer",
+    "published": null,
+    "retrieved": "2026-11-28",
+    "reuse": "Link and short attributed quotation only.",
+    "note": "Official call. Contact details are not reproduced here."
+  },
+  {
+    "id": "hewlett-grants-minerals",
+    "title": "Grants database: search \"minerals\"",
+    "publisher": "William and Flora Hewlett Foundation",
+    "url": "https://hewlett.org/grants/?_grant_search=minerals",
+    "type": "issuer",
+    "published": null,
+    "retrieved": "2026-11-28",
+    "reuse": "Link and short attributed quotation only.",
+    "note": "Funder-reported grants database. Lists grants once reported to and approved by the board."
+  },
+  {
+    "id": "hewlett-grants-mining",
+    "title": "Grants database: search \"mining\"",
+    "publisher": "William and Flora Hewlett Foundation",
+    "url": "https://hewlett.org/grants/?_grant_search=mining",
+    "type": "issuer",
+    "published": null,
+    "retrieved": "2026-11-28",
+    "reuse": "Link and short attributed quotation only.",
+    "note": "Funder-reported grants database."
+  },
+  {
+    "id": "devtracker-emerge",
+    "title": "Ensuring Minerals Enable Responsible Growth and Economic Development (EMERGE), GB-GOV-1-400214",
+    "publisher": "UK Foreign, Commonwealth and Development Office (DevTracker)",
+    "url": "https://devtracker.fcdo.gov.uk/programme/GB-GOV-1-400214/summary",
+    "type": "official",
+    "published": null,
+    "retrieved": "2026-11-28",
+    "reuse": "Link and short attributed quotation only.",
+    "note": "Official aid-transparency record of the programme."
+  },
+  {
+    "id": "devtracker-semesta",
+    "title": "Supporting Environmentally-friendly Mineral Extraction and Sustainable Trade in Agriculture (SEMESTA), GB-GOV-1-400230",
+    "publisher": "UK Foreign, Commonwealth and Development Office (DevTracker)",
+    "url": "https://devtracker.fcdo.gov.uk/programme/GB-GOV-1-400230/summary",
+    "type": "official",
+    "published": null,
+    "retrieved": "2026-11-28",
+    "reuse": "Link and short attributed quotation only.",
+    "note": "Official aid-transparency record of the programme. Budget figures load separately and were not read."
+  },
+  {
+    "id": "pib-dmf-2025",
+    "title": "District Mineral Foundation (DMF): written reply on collections, spending and the 2024 PMKKKY guidelines",
+    "publisher": "Press Information Bureau, Government of India",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2099731",
+    "type": "official",
+    "published": "2025-02-04",
+    "retrieved": "2026-11-28",
+    "reuse": "Link and short attributed quotation only.",
+    "note": "Release ID 2099731. Figures are cumulative to November 2024."
+  },
+  {
+    "id": "pib-recycling-guidelines-2025",
+    "title": "Ministry of Mines Issues Guidelines for ₹1,500 Crore Critical Mineral Recycling Incentive Scheme",
+    "publisher": "Press Information Bureau, Government of India",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2174715",
+    "type": "official",
+    "published": "2025-10",
+    "retrieved": "2026-11-28",
+    "reuse": "Link and short attributed quotation only.",
+    "note": "Release ID 2174715."
+  },
+  {
+    "id": "pib-recycling-push-2025",
+    "title": "A strong push for critical mineral extraction from recycling",
+    "publisher": "Press Information Bureau, Government of India",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2182108",
+    "type": "official",
+    "published": "2025-10-24",
+    "retrieved": "2026-11-28",
+    "reuse": "Link and short attributed quotation only.",
+    "note": "Release ID 2182108."
+  },
+  {
+    "id": "ceew-liion-recycling",
+    "title": "Lithium-ion battery waste recycling",
+    "publisher": "Council on Energy, Environment and Water (CEEW)",
+    "url": "https://www.ceew.in/sites/default/files/lithium-ion-battery-waste-recycling.pdf",
+    "type": "research",
+    "published": null,
+    "retrieved": "2026-11-28",
+    "reuse": "Link and short attributed quotation only.",
+    "note": "A study focused on Odisha. Page numbers refer to the PDF."
+  },
+  {
+    "id": "cse-ev-battery-epr-2026",
+    "title": "Electric vehicle battery recycling and extended producer responsibility (EPR): reform the terms of action",
+    "publisher": "Centre for Science and Environment",
+    "url": "https://www.cseindia.org/content/downloadreports/12987",
+    "type": "research",
+    "published": "2026",
+    "retrieved": "2026-11-28",
+    "reuse": "Link and short attributed quotation only.",
+    "note": "Policy brief. Page numbers refer to the PDF. Its framing of the informal sector is partly about malpractice and competition with formal recyclers."
+  },
+  {
+    "id": "cse-jobs",
+    "title": "Jobs",
+    "publisher": "Centre for Science and Environment",
+    "url": "https://www.cseindia.org/jobs",
+    "type": "issuer",
+    "published": null,
+    "retrieved": "2026-11-28",
+    "reuse": "Link and short attributed quotation only.",
+    "note": "Official recruitment page."
   }
 ]

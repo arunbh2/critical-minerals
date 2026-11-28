@@ -1,0 +1,28 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import { url } from '../../../lib/url';
+const goals = (await getCollection('goals')).filter((g) => !g.data.draft).sort((a, b) => a.data.order - b.data.order);
+---
+<Base title="What are you trying to finance?" shortTitle="Finance a change" searchType="Funding" description="Start from the change you want to fund: plausible instruments, documented precedents, eligibility constraints, partnership needs and questions to ask, for six common goals.">
+  <div class="wrap">
+    <Breadcrumbs items={[{ label: 'Funding', href: url('funding/') }, { label: 'What are you trying to finance?' }]} />
+    <header class="reading">
+      <p class="kicker red-rule">Funding</p>
+      <h1>What are you trying to finance?</h1>
+      <p class="standfirst">Start from the change, not the funder. For each goal: what kinds of money could support it, through which route, what has been funded before, and what would need to be in place.</p>
+    </header>
+    <ol class="record-list reading goals">
+      {goals.map((g) => (
+        <li>
+          <h2 class="h3"><a href={url(`funding/finance-a-change/${g.id}/`)}>{g.data.title}</a></h2>
+          <p>{g.data.summary}</p>
+          <p class="meta">{g.data.precedents.length} documented precedent{g.data.precedents.length === 1 ? '' : 's'} · {g.data.instruments.map((i) => i.instrument).join(', ')}</p>
+        </li>
+      ))}
+    </ol>
+    <p class="reading meta">Precedents show what has been funded before; they are not open calls. Financing ideas on these pages are labelled as hypotheses to test.</p>
+  </div>
+</Base>
+<style>.h3 { font-size: 1.25rem; margin: 0 0 4px; } .h3 a { text-decoration: none; }</style>

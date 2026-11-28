@@ -1,0 +1,63 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../../../layouts/Base.astro';
+import Breadcrumbs from '../../../../components/Breadcrumbs.astro';
+import { briefingFor } from '../../../../lib/dossiers';
+import { absoluteUrl, url } from '../../../../lib/url';
+import { formatDate } from '../../../../lib/status.js';
+export async function getStaticPaths() {
+  return (await getCollection('dossiers')).filter((d) => !d.data.draft).map((e) => ({ params: { slug: e.id }, props: { short: e.data.shortTitle ?? e.data.title } }));
+}
+const { slug } = Astro.params;
+const { short } = Astro.props;
+const br = await briefingFor(slug as string, absoluteUrl('', Astro.site));
+---
+<Base title={`Briefing: ${br.title}`} shortTitle={`${short.replace(/ dossier$/, '')} briefing`} description={`A two-page, printable briefing: ${br.question}`} searchable={false}>
+  <div class="wrap">
+    <div class="no-print">
+      <Breadcrumbs items={[{ label: 'Dossiers', href: url('dossiers/') }, { label: short, href: url(`dossiers/${slug}/`) }, { label: 'Briefing' }]} />
+      <p class="notice">A two-page briefing for a meeting or funding conversation. Print it or save it as PDF from your browser&rsquo;s print menu, or <a href={url(`dossiers/${slug}/briefing.md`)} download>download it as Markdown</a> to edit. Keep the labels and sources with anything you reuse.</p>
+    </div>
+    <article class="briefing">
+      <header>
+        <p class="kicker">Critical Minerals briefing · reviewed {formatDate(br.reviewed)}</p>
+        <h1>{br.title}</h1>
+        <p class="q">{br.question}</p>
+      </header>
+      <div class="cols">
+        <section><h2>What is known</h2><ul>{br.known.map((k) => <li>{k.text} <span class="src">({k.src})</span></li>)}</ul></section>
+        <section><h2>Who has authority</h2><ul>{br.authority.map((a) => <li><strong>{a.role}:</strong> {a.who}. {a.what} <span class="src">[{a.basis}]</span></li>)}</ul></section>
+        <section><h2>Who is affected</h2><ul>{br.affected.map((a) => <li>{a}</li>)}</ul><p class="sub"><strong>Missing perspectives:</strong> {br.missing.join(' ')}</p></section>
+        <section><h2>Financing</h2><ul>{br.financing.map((f) => <li>{f.payer} ({f.instrument}): {f.status} <span class="src">[{f.basis}]</span></li>)}</ul><p class="sub"><strong>Hypothesis to test:</strong> {br.hypothesis}</p></section>
+        <section><h2>Questions to ask</h2><ol>{br.questions.map((q) => <li>{q}</li>)}</ol></section>
+        <section><h2>Evidence limits</h2><ul>{br.gaps.map((g) => <li>{g}</li>)}</ul></section>
+      </div>
+      <footer>
+        <h2>Sources</h2>
+        <ol class="srcs">{br.sources.map((s) => <li>{s}</li>)}</ol>
+        <p class="src">Full dossier: {br.url}. &ldquo;Reported&rdquo; items come from cited sources; &ldquo;Our interpretation&rdquo; and &ldquo;Hypothesis to test&rdquo; are editorial.</p>
+      </footer>
+    </article>
+  </div>
+</Base>
+<style>
+  .briefing { background: var(--color-surface); border: 1px solid var(--color-rule); padding: 1.25rem; margin: 1rem 0 2rem; font-family: var(--font-sans); font-size: 0.95rem; line-height: 1.45; }
+  .briefing h1 { font-size: 1.6rem; margin: 0.2rem 0; }
+  .briefing h2 { font-family: var(--font-sans); font-size: 1rem; text-transform: uppercase; letter-spacing: 0.04em; margin: 0.8rem 0 0.3rem; border-top: 2px solid var(--london-20); padding-top: 4px; }
+  .q { font-family: var(--font-serif); font-size: 1.15rem; color: var(--chicago-30); margin: 0.2rem 0 0.5rem; }
+  .cols { display: grid; gap: 0 1.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); }
+  .briefing ul, .briefing ol { padding-left: 1.1em; margin: 0; }
+  .briefing li { margin-bottom: 3px; }
+  .src, .sub { color: var(--color-text-muted); font-size: 0.85rem; }
+  .srcs { font-size: 0.8rem; overflow-wrap: anywhere; }
+  @media print {
+    @page { size: A4; margin: 14mm; }
+    .site-header, .site-footer, .no-print, .skip-link { display: none !important; }
+    .briefing { border: 0; padding: 0; margin: 0; font-size: 8.6pt; line-height: 1.28; }
+    .briefing h1 { font-size: 15pt; }
+    .q { font-size: 11pt; }
+    .cols { grid-template-columns: 1fr 1fr; }
+    .srcs { font-size: 7pt; }
+    .briefing h2 { margin: 0.5rem 0 0.2rem; }
+  }
+</style>

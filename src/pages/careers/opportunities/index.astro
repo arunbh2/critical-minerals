@@ -2,6 +2,7 @@
 import Base from '../../../layouts/Base.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import OpportunityList from '../../../components/funding/OpportunityList.astro';
+import OpportunityCounts from '../../../components/funding/OpportunityCounts.astro';
 import { fundingData, audienceOf } from '../../../lib/funding';
 import { url } from '../../../lib/url';
 import screening from '../../../data/screening.json';
@@ -21,6 +22,8 @@ const sources = (await import('../../../data/sources.json')).default;
     </header>
     <div class="reading">
       <p class="notice">Jobs often close early. A listing here shows its last check date, its status is recomputed in your browser from the stated deadline, and listings not re-checked within 14 days stop counting as verified. Pay, visa sponsorship, remote access and deadlines are shown only when the source states them.</p>
+      <h2>At a glance</h2>
+      <OpportunityCounts ops={ops} />
       <OpportunityList ops={ops} noun="vacancies or assignments" name={name}
         emptyNext="The employer directory links to each organisation's own recruitment page." />
       <section aria-labelledby="screen-h">

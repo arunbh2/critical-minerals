@@ -60,6 +60,11 @@ if (existsSync(join(root, check))) {
   }
 } else rows.sources.push('No automated passage check has run yet (data/inbox/records/passages-check.json is missing).');
 
+for (const b of readdirSync(join(root, 'research')).sort()) {
+  const p = `data/inbox/${b}/link-check.json`;
+  if (!existsSync(join(root, p))) continue;
+  for (const r of json(p).results.filter((x) => x.carriedForwardFrom || x.carryForwardExpired)) rows.sources.push(`${r.source} (${b}): could not be read on the latest run (HTTP ${r.status}); ${r.carriedForwardFrom ? `last successful reading from ${r.carriedForwardFrom.slice(0, 10)} carried forward. Read it by hand if this persists.` : `not read since ${r.carryForwardExpired.slice(0, 10)}, past the carry-forward limit; its claims are held back until it is read again.`}`);
+}
 for (const c of json('src/data/claims.json')) if (!isPublishable(c)) rows.claims.push(`claims/${c.id}: held back. ${heldBackReason(c)}`);
 
 const section = (t, list, empty) => [`## ${t} (${list.length})`, '', ...(list.length ? list.map((x) => `- ${x}`) : [`- ${empty}`]), ''];

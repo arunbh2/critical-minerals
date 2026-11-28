@@ -4,7 +4,7 @@ import { getCollection } from 'astro:content';
 import { passageCheck } from '../../lib/record-checks';
 import { formatDate } from '../../lib/status.js';
 import { url } from '../../lib/url';
-interface Props { passages: { source: string; quote: string }[]; heading?: string }
+interface Props { passages: { source: string; quote: string; translation?: string }[]; heading?: string }
 const { passages, heading = 'Source passages' } = Astro.props;
 const sources = new Map((await getCollection('sources')).map((s) => [s.id, s.data]));
 ---
@@ -18,7 +18,8 @@ const sources = new Map((await getCollection('sources')).map((s) => [s.id, s.dat
         const c = passageCheck(p.source, p.quote);
         return (
           <li>
-            <blockquote lang="en">{p.quote}</blockquote>
+            <blockquote lang={p.translation ? 'nl' : 'en'}>{p.quote}</blockquote>
+            {p.translation && <p class="meta">In English: {p.translation}</p>}
             <p class="meta">
               <a href={s?.url} rel="noopener">{s?.title ?? p.source}</a>, {s?.publisher}. <a href={url(`sources/#${p.source}`)}>Source record</a>.{' '}
               {c.state === 'located' && <span>Found again automatically on <time datetime={(c.checkedAt ?? '')}>{formatDate((c.checkedAt ?? ''))}</time>{c.changed ? '; the source page has changed since the previous check' : ''}.</span>}

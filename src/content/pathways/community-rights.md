@@ -79,6 +79,20 @@ regulated: null
 published: 2026-11-21
 reviewed: 2026-11-21
 reviewDue: 2027-05-21
+capability:
+  from: community participation work
+  steps:
+  - step: Learn how decisions are made in one place
+    how: Read a dossier and map where communities have a formal say and where they do not.
+    path: dossiers/india-mineral-revenues-community-benefit/
+  - step: Understand consultation and consent
+    how: Read the UN Guiding Principles section on grievance mechanisms and write down what free, prior and informed consent would require in that place.
+  - step: See what has been funded
+    how: Look at the precedents for financing community participation, and note who received the money and for what.
+    path: funding/finance-a-change/community-participation/
+  - step: Find organisations that do this work
+    how: Use the employer directory, filtered to community engagement and rights.
+    path: careers/employers/?family=community-rights
 ---
 
 ## How to judge a role in this field

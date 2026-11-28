@@ -6,6 +6,7 @@ import Lifecycle from '../components/Lifecycle.astro';
 import { url } from '../lib/url';
 import { hrefFor } from '../lib/content';
 const countries = await getCollection('countries');
+const dossiers = (await getCollection('dossiers')).filter((d) => !d.data.draft).sort((a, b) => a.data.order - b.data.order);
 const minerals = (await getCollection('minerals')).sort((a, b) => a.data.title.localeCompare(b.data.title));
 ---
 <Base title="Explore" shortTitle="Explore the landscape" description="Browse countries, minerals and lifecycle stages, and follow the connections between them.">
@@ -16,6 +17,11 @@ const minerals = (await getCollection('minerals')).sort((a, b) => a.data.title.l
       <h1>Explore the landscape</h1>
       <p class="standfirst">Move from a place to a mineral, from a mineral to an issue, and from an issue to the evidence and the people working on it.</p>
     </header>
+    <section aria-labelledby="d-h">
+      <h2 id="d-h">Flagship dossiers</h2>
+      <ul class="record-list grid grid-3">{dossiers.map((d) => <li><h3><a href={hrefFor('dossiers', d.id)}>{d.data.title}</a></h3><p>{d.data.question}</p></li>)}</ul>
+      <p class="sans"><a class="link-arrow" href={url('briefing/')}>The fortnightly briefing</a> &nbsp; <a class="link-arrow" href={url('policies/')}>Policy records</a></p>
+    </section>
     <section aria-labelledby="c-h">
       <h2 id="c-h">Countries</h2>
       <p class="meta">This release covers India and Indonesia in depth. Limited coverage of other countries does not mean nothing relevant is happening there.</p>

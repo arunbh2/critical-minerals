@@ -1,0 +1,23 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import BriefingEdition from '../../../components/BriefingEdition.astro';
+import { briefingEditions } from '../../../lib/briefings';
+import { formatDate } from '../../../lib/status.js';
+import { url } from '../../../lib/url';
+export async function getStaticPaths() { return (await briefingEditions()).map((e) => ({ params: { edition: e.id }, props: { e } })); }
+const { e } = Astro.props;
+---
+<Base title={e.data.title} shortTitle={e.data.shortTitle} description={e.data.summary} type="article" searchType="Briefing"
+  jsonld={[{ '@context': 'https://schema.org', '@type': 'Article', headline: e.data.title, description: e.data.summary, datePublished: e.data.published, dateModified: e.data.reviewed }]}>
+  <div class="wrap">
+    <Breadcrumbs items={[{ label: 'Briefing', href: url('briefing/') }, { label: e.data.shortTitle ?? e.data.title }]} />
+    <article class="reading">
+      <p class="kicker red-rule">Edition {e.data.edition} · <time datetime={e.data.date}>{formatDate(e.data.date)}</time></p>
+      <h1>{e.data.title}</h1>
+      <p class="standfirst">{e.data.summary}</p>
+      {e.data.note && <p class="notice">{e.data.note}</p>}
+      <BriefingEdition b={e} />
+    </article>
+  </div>
+</Base>
