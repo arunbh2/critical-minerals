@@ -35,7 +35,7 @@ function loadJson(p) {
   return arr.map((r) => ({ id: r.id, data: r }));
 }
 
-const md = Object.fromEntries(['learn', 'minerals', 'countries', 'issues', 'cases', 'updates', 'pathways', 'dossiers', 'goals'].map((c) => [c, loadMd(`src/content/${c}`)]));
+const md = Object.fromEntries(['learn', 'minerals', 'countries', 'issues', 'cases', 'updates', 'pathways', 'dossiers', 'goals', 'briefings'].map((c) => [c, loadMd(`src/content/${c}`)]));
 const js = {
   organisations: loadJson('src/data/organisations.json'),
   finance: loadJson('src/data/finance.json'),
@@ -163,6 +163,7 @@ for (const d of md.dossiers) {
   for (const c of x.contributions ?? []) if (c.pathway && !vset('roleFamilies').has(c.pathway)) err(`${w}: unknown pathway "${c.pathway}"`);
   for (const a of [...(x.affected ?? []), ...(x.actors ?? []), ...(x.responses ?? [])]) if (a.basis === 'reported' && !a.source) err(`${w}: an item marked "reported" needs a source ("${(a.who ?? a.name ?? a.what).slice(0, 40)}")`);
 }
+for (const b of md.briefings) for (const it of b.data.items ?? []) if (!known.sources.has(it.source)) err(`briefings/${b.id}: unknown source "${it.source}"`);
 for (const g of md.goals) {
   const w = `goals/${g.id}`;
   for (const p of g.data.precedents ?? []) if (!(js[p.type] ?? []).some((e) => e.id === p.id)) err(`${w}: precedent links to unknown ${p.type} "${p.id}"`);
@@ -180,7 +181,7 @@ for (const o of [...js.opportunities, ...js.organisations]) for (const f of [...
 const usedClaims = new Set(Object.values(md).flat().flatMap((e) => e.data.claims ?? []));
 for (const c of js.claims) if (isPublishable(c.data) && !usedClaims.has(c.id)) err(`claims/${c.id}: published claim not used on any page. Fix: cite it in a page's claims list, or remove it.`);
 const usedSources = new Set([
-  ...Object.values(md).flat().flatMap((e) => [...(e.data.sources ?? []), ...(e.data.learning ?? []).map((l) => l.source), ...(e.data.facts ?? []).map((f) => f.source)]),
+  ...Object.values(md).flat().flatMap((e) => [...(e.data.sources ?? []), ...(e.data.learning ?? []).map((l) => l.source), ...(e.data.facts ?? []).map((f) => f.source), ...(e.data.items ?? []).map((f) => f.source)]),
   ...js.claims.flatMap((c) => c.data.sources),
   ...[...js.organisations, ...js.finance, ...js.policies, ...js.programmes, ...js.awards, ...js.opportunities].flatMap((e) => [...(e.data.sources ?? []), e.data.primaryDocument].filter(Boolean)),
 ]);

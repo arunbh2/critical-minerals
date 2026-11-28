@@ -321,6 +321,23 @@ const goals = defineCollection({
   }),
 });
 
+// Fortnightly briefing: a few consequential items, each dated by its event, with why it
+// matters, who should pay attention, what remains uncertain and where to go deeper.
+const briefings = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/briefings' }),
+  schema: z.object({
+    title: z.string(), shortTitle: z.string().optional(), edition: z.number().int(), date, summary: z.string().max(400), note: z.string().optional(),
+    items: z.array(z.object({
+      title: z.string(), kind: z.enum(['policy', 'award', 'programme', 'evaluation', 'worker-community', 'opportunity']),
+      eventDate: date.nullable(), eventNote: z.string().optional(),
+      changed: z.string(), why: z.string(), who: z.array(z.string()).min(1), uncertain: z.string(),
+      deeper: z.array(z.object({ label: z.string(), path: z.string() })).min(1),
+      source: z.string(), quote: z.string().max(400),
+    })).min(1).max(7),
+    published: date, reviewed: date, reviewDue: date, draft: z.boolean().default(false),
+  }),
+});
+
 // Career pathways: evergreen guidance, labelled as our interpretation. Illustrative job
 // titles are examples, not vacancies.
 const pathways = defineCollection({
@@ -338,6 +355,8 @@ const pathways = defineCollection({
     explorer: z.object({ experience: z.array(z.string()).min(1), interests: z.array(z.string()).min(1) }),
     /** Warning shown where regulated credentials apply; null when none. */
     regulated: z.string().nullable(),
+    /** A worked capability route for someone arriving from a common background. */
+    capability: z.object({ from: z.string(), steps: z.array(z.object({ step: z.string(), how: z.string(), path: z.string().optional() })).min(3) }).optional(),
     published: date, reviewed: date, reviewDue: date, draft: z.boolean().default(false),
   }),
 });
@@ -384,12 +403,12 @@ const claims = defineCollection({
 });
 
 export const schemas = Object.fromEntries(
-  Object.entries({ learn, minerals, countries, issues, cases, updates, organisations, finance, policies, sources, claims, programmes, awards, opportunities, pathways, dossiers, goals })
+  Object.entries({ learn, minerals, countries, issues, cases, updates, organisations, finance, policies, sources, claims, programmes, awards, opportunities, pathways, dossiers, goals, briefings })
     .map(([k, c]) => [k, (c as any).schema]),
 ) as Record<string, z.ZodType>;
 
 export const collections = {
   learn, minerals, countries, issues, cases, updates,
   organisations, finance, policies, sources, claims,
-  programmes, awards, opportunities, pathways, dossiers, goals,
+  programmes, awards, opportunities, pathways, dossiers, goals, briefings,
 };

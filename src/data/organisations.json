@@ -363,7 +363,7 @@
     "sources": [
       "gba-home"
     ],
-    "reviewed": "2026-11-17",
+    "reviewed": "2026-11-28",
     "reviewDue": "2027-02-17",
     "roles": [
       "employer"
@@ -373,7 +373,7 @@
       "circularity",
       "research-data"
     ],
-    "employerNote": "Its website links to a careers and opportunities page; we have not yet checked listings there."
+    "employerNote": "Its website links to a careers and opportunities page, which refused our automated reading; we have not checked listings there."
   },
   {
     "id": "cse",
@@ -393,10 +393,29 @@
       "value-sharing",
       "community-consent"
     ],
-    "sources": [],
-    "reviewed": "2026-11-17",
-    "reviewDue": "2027-02-17",
-    "shortTitle": "Centre for Science (CSE)"
+    "sources": [
+      "cse-jobs",
+      "cse-ev-battery-epr-2026"
+    ],
+    "reviewed": "2026-11-28",
+    "reviewDue": "2027-02-28",
+    "shortTitle": "Centre for Science (CSE)",
+    "roles": [
+      "employer"
+    ],
+    "careersUrl": "https://www.cseindia.org/jobs",
+    "functions": [
+      "research-data",
+      "climate-water-environment",
+      "circularity"
+    ],
+    "employerNote": "No vacancies at our last check; the organisation says it posts openings on this page.",
+    "passages": [
+      {
+        "source": "cse-jobs",
+        "quote": "Currently we do not have any vacancies."
+      }
+    ]
   },
   {
     "id": "ceew",

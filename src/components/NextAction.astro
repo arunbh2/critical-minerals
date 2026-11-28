@@ -1,0 +1,43 @@
+---
+// One clear next step per page, chosen from the relationships between records.
+import { getCollection } from 'astro:content';
+import { hrefFor, type EntityType } from '../lib/content';
+import { url } from '../lib/url';
+interface Props { type: EntityType; id: string; data: any }
+const { type, id, data } = Astro.props;
+let action: { label: string; href: string; why: string } | null = null;
+const dossiers = (await getCollection('dossiers')).filter((d) => !d.data.draft);
+const goals = (await getCollection('goals')).filter((g) => !g.data.draft).sort((a, b) => a.data.order - b.data.order);
+if (type === 'countries') {
+  const d = dossiers.find((x) => x.data.country === id);
+  if (d) action = { label: `Examine the dossier: ${d.data.title.replace(/^[^:]+: /, '')}`, href: hrefFor('dossiers', d.id), why: 'A development question for this country, worked through to who pays and where help could make a difference.' };
+} else if (type === 'issues') {
+  const g = goals.find((x) => x.data.issues.includes(id));
+  if (g) action = { label: `What would it take to finance this? ${g.data.title}`, href: url(`funding/finance-a-change/${g.id}/`), why: 'Instruments, precedents, constraints and questions for funding a change on this issue.' };
+} else if (type === 'cases') {
+  const d = dossiers.find((x) => x.data.cases.includes(id));
+  if (d) action = { label: `See this case in its dossier: ${d.data.title}`, href: hrefFor('dossiers', d.id), why: 'Where this case sits among the actors, money and open questions.' };
+} else if (type === 'learn') {
+  const all = (await getCollection('learn')).filter((x) => !x.data.draft).sort((a, b) => a.data.order - b.data.order);
+  const i = all.findIndex((x) => x.id === id);
+  const n = all[i + 1];
+  action = n ? { label: `Next: ${n.data.title}`, href: hrefFor('learn', n.id), why: n.data.question ?? n.data.summary } : { label: 'Examine a flagship dossier', href: url('dossiers/'), why: 'Apply what you have learned to a specific development question.' };
+} else if (type === 'updates') {
+  action = { label: 'Read the latest fortnightly briefing', href: url('briefing/'), why: 'Recent developments, with why they matter and what remains uncertain.' };
+}
+if (!action && (data.issues?.length || data.countries?.length)) {
+  const q = new URLSearchParams({ ...(data.countries?.[0] ? { country: data.countries[0] } : {}), ...(data.issues?.[0] ? { issue: data.issues[0] } : {}), purpose: 'programme' });
+  action = { label: 'Prepare a briefing on this topic', href: url(`tools/briefing-builder/?${q}`), why: 'An editable, printable briefing assembled from the sourced records.' };
+}
+---
+{action && (
+  <aside class="next-step" aria-labelledby={`next-${id}`}>
+    <p class="kicker" id={`next-${id}`}>Next step</p>
+    <p><a class="btn btn-primary" href={action.href}>{action.label}</a></p>
+    <p class="meta">{action.why}</p>
+  </aside>
+)}
+<style>
+  .next-step { border-top: 3px solid var(--chicago-30); padding-top: 0.5rem; margin: 2rem 0 1rem; }
+  .next-step .btn { white-space: normal; text-align: left; }
+</style>

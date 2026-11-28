@@ -18,13 +18,13 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { parse as parseYaml } from 'yaml';
 const FILES = ['organisations', 'programmes', 'awards', 'opportunities'];
 // Dossier facts carry passages too.
-const dossierFacts = readdirSync(join(ROOT, 'src/content/dossiers')).filter((f) => f.endsWith('.md')).map((f) => {
-  const fm = parseYaml(/^---\n([\s\S]*?)\n---/.exec(readFileSync(join(ROOT, 'src/content/dossiers', f), 'utf8'))[1]);
-  return { id: f.replace(/\.md$/, ''), passages: (fm.facts ?? []).map((x) => ({ source: x.source, quote: x.quote })) };
-});
+const dossierFacts = ['dossiers', 'briefings'].flatMap((dir) => readdirSync(join(ROOT, 'src/content', dir)).filter((f) => f.endsWith('.md')).map((f) => {
+  const fm = parseYaml(/^---\n([\s\S]*?)\n---/.exec(readFileSync(join(ROOT, 'src/content', dir, f), 'utf8'))[1]);
+  return { id: `${dir}/${f.replace(/\.md$/, '')}`, passages: [...(fm.facts ?? []), ...(fm.items ?? [])].map((x) => ({ source: x.source, quote: x.quote })) };
+}));
 const register = new Map(readJson('src/data/sources.json').map((s) => [s.id, s]));
 const wanted = new Map(); // source -> [{ file, record, quote }]
-for (const r of dossierFacts) for (const p of r.passages) { if (!wanted.has(p.source)) wanted.set(p.source, []); wanted.get(p.source).push({ file: 'dossiers', record: r.id, quote: p.quote }); }
+for (const r of dossierFacts) for (const p of r.passages) { if (!wanted.has(p.source)) wanted.set(p.source, []); wanted.get(p.source).push({ file: r.id.split('/')[0], record: r.id.split('/')[1], quote: p.quote }); }
 for (const f of FILES) {
   for (const r of readJson(`src/data/${f}.json`)) {
     for (const p of r.passages ?? []) {

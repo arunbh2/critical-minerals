@@ -6,6 +6,7 @@ import Evidence from '../components/Evidence.astro';
 import SourceList from '../components/SourceList.astro';
 import Related from '../components/Related.astro';
 import Tags from '../components/Tags.astro';
+import NextAction from '../components/NextAction.astro';
 import { claimsById, TYPE_LABEL, type EntityType } from '../lib/content';
 import { isPublishable } from '../../tools/evidence-gate.js';
 import { absoluteUrl } from '../lib/url';
@@ -62,6 +63,7 @@ const jsonld = [{
             <p>{data.limitations}</p>
           </section>
         )}
+        <NextAction type={type} id={id} data={data} />
         <SourceList ids={allSources} />
       </div>
       <Related type={type} id={id} refs={{ countries: data.countries, minerals: data.minerals, issues: data.issues }} />

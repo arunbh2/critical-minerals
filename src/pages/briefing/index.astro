@@ -1,0 +1,36 @@
+---
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import BriefingEdition from '../../components/BriefingEdition.astro';
+import { briefingEditions } from '../../lib/briefings';
+import { formatDate } from '../../lib/status.js';
+import { url } from '../../lib/url';
+import { REVIEW_DAYS } from '../../../tools/review-policy.js';
+const eds = await briefingEditions();
+const latest = eds[0];
+---
+<Base title="Fortnightly briefing" shortTitle="Fortnightly briefing" searchType="Briefing" description="A short fortnightly briefing on consequential critical-minerals developments for workers, communities and development: what changed, why it matters, who should pay attention and what is uncertain.">
+  <div class="wrap">
+    <Breadcrumbs items={[{ label: 'Explore', href: url('explore/') }, { label: 'Briefing' }]} />
+    <header class="reading">
+      <p class="kicker red-rule">Briefing</p>
+      <h1>The fortnightly briefing</h1>
+      <p class="standfirst">A handful of developments every {REVIEW_DAYS.briefing} days, chosen for what they mean for workers, communities and development, not for headlines. Each is dated by when it happened, and says what remains uncertain.</p>
+      <p class="sans">Follow it through the <a href={url('feed.xml')}>Atom feed</a>. There is no email list: we will add one only when there is a real service to run it.</p>
+    </header>
+    {latest && (
+      <section class="reading" aria-labelledby="latest-h">
+        <p class="kicker">Edition {latest.data.edition} · <time datetime={latest.data.date}>{formatDate(latest.data.date)}</time></p>
+        <h2 id="latest-h">{latest.data.title}</h2>
+        <p>{latest.data.summary}</p>
+        {latest.data.note && <p class="notice">{latest.data.note}</p>}
+        <BriefingEdition b={latest} level={3} />
+      </section>
+    )}
+    {eds.length > 1 && (
+      <section class="reading" aria-labelledby="arch-h"><h2 id="arch-h">Earlier editions</h2>
+        <ul>{eds.slice(1).map((e) => <li><a href={url(`briefing/${e.id}/`)}>{e.data.title}</a></li>)}</ul></section>
+    )}
+    <p class="reading sans"><a href={url('updates/')}>Earlier selected developments</a> · <a href={url('growing/')}>What changed on this site</a></p>
+  </div>
+</Base>

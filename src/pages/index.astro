@@ -12,6 +12,11 @@ import { SITE } from '../site.config';
 import { OWNERSHIP } from '../../tools/site-text.js';
 import { absoluteUrl } from '../lib/url';
 import counts from '../data/site/counts.json';
+import { sourceLabels } from '../lib/source-labels';
+import { briefingEditions } from '../lib/briefings';
+const labels = await sourceLabels();
+const brief = (await briefingEditions())[0];
+const dossiers = (await getCollection('dossiers')).filter((d) => !d.data.draft).sort((a, b) => a.data.order - b.data.order);
 import { CADENCE_SHORT } from '../../tools/review-policy.js';
 import { maintenanceStatus } from '../lib/maintenance';
 const m = await maintenanceStatus();
@@ -49,20 +54,35 @@ const asOf = new Date().toISOString().slice(0, 10);
 
     {lead && (
       <section class="lead" aria-labelledby="lead-h">
-        <p class="kicker red-rule">Editorial lead · reported December 2023 · reviewed {formatDate(lead.data.review.reviewedAt ?? lead.data.checkedAt ?? '')}</p>
+        <p class="kicker red-rule">Case in focus · events of December 2023 · reviewed {formatDate(lead.data.review.reviewedAt ?? lead.data.checkedAt ?? '')}</p>
         <h2 id="lead-h">When a smelter is one tenant among many, who is responsible for keeping workers safe?</h2>
         <div class="grid grid-2">
           <div>
             <p><strong>What was reported.</strong> {lead.data.text}</p>
-            <p class="meta">Reported fact. Sources: {lead.data.sources.map((s, i) => <>{i > 0 && ', '}<a href={url(`sources/#${s}`)}>{s}</a></>)}.</p>
+            <p class="meta">Reported fact. Sources: {lead.data.sources.map((s, i) => <>{i > 0 && '; '}<a href={url(`sources/#${s}`)}>{labels.get(s)?.label ?? s}</a></>)}.</p>
           </div>
           <div>
             <p><strong>Our interpretation.</strong> Industrial parks spread responsibility across the park operator, tenant companies, contractors and regulators, and each can point to another. For anyone designing support, the useful questions are who inspects, where workers can report hazards without retaliation, and who pays when things go wrong.</p>
-            <p class="sans"><a class="link-arrow" href={url('issues/decent-work-safety/')}>Decent work and safety</a> <a class="link-arrow" href={url('careers/pathways/worker-protection/')}>Worker protection careers</a> <a class="link-arrow" href={url('funding/programmes/eprm/')}>A funding precedent for mine workers</a></p>
+            <p class="next-action"><a class="btn btn-primary" href={url('dossiers/indonesia-nickel-industrial-parks/')}>Examine the dossier: people around nickel industrial parks</a></p>
           </div>
         </div>
       </section>
     )}
+
+    {brief && (
+      <section class="recent" aria-labelledby="recent-h">
+        <h2 id="recent-h">Recent developments</h2>
+        <p class="meta">From the fortnightly briefing, <a href={url(`briefing/${brief.id}/`)}>{formatDate(brief.data.date)}</a>. Each item is dated by when it happened.</p>
+        <ul class="record-list">{brief.data.items.slice(0, 3).map((it) => <li><p class="kicker">{it.eventDate ? formatDate(it.eventDate) : 'Date not stated'}</p><h3><a href={url(it.deeper[0].path)}>{it.title}</a></h3><p>{it.why}</p></li>)}</ul>
+        <p><a class="link-arrow" href={url('briefing/')}>Read the full briefing</a></p>
+      </section>
+    )}
+
+    <section aria-labelledby="dos-h">
+      <h2 id="dos-h">Flagship dossiers</h2>
+      <p class="meta">Three development questions, worked through from the problem to who pays and where help could make a difference. Each comes with a two-page briefing.</p>
+      <ul class="record-list grid grid-3 dossier-list">{dossiers.map((d) => <li><h3><a href={hrefFor('dossiers', d.id)}>{d.data.title}</a></h3><p>{d.data.question}</p></li>)}</ul>
+    </section>
 
     <section aria-labelledby="sys-h">
       <h2 id="sys-h">How the pieces connect</h2>
@@ -211,6 +231,8 @@ const asOf = new Date().toISOString().slice(0, 10);
   .trio article { border-top: 3px solid var(--chicago-30); padding-top: 0.5rem; }
   .trio h3 { font-size: 1.2rem; margin: 0.2rem 0 0.4rem; }
   .contrib h3 { font-size: 1.15rem; margin-bottom: 0.3rem; }
+  .next-action { margin: 0.75rem 0; } .next-action .btn { white-space: normal; }
+  .dossier-list { border-top: 0; } .dossier-list > li { border-top: 3px solid var(--chicago-30); }
   .practice { background: var(--color-surface); border: 1px solid var(--color-rule); padding: 1rem 1.25rem; }
   .practice h2 { margin-top: 0.2rem; }
   .practice h3 { font-size: 1.1rem; }

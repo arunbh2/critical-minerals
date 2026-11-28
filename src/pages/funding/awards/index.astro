@@ -9,6 +9,7 @@ import { url } from '../../../lib/url';
 import vocab from '../../../data/vocab.json';
 const { awards, name, org } = await fundingData();
 const srcs = new Map((await (await import('astro:content')).getCollection('sources')).map((s) => [s.id, s.data]));
+const issueTitle = new Map((await (await import('astro:content')).getCollection('issues')).map((i) => [i.id, i.data.title]));
 const recipients = new Set(awards.map((a) => a.data.recipient));
 const byWindow = new Map<string, number>();
 for (const a of awards) { const s = srcs.get(a.data.sources[0]); const k = s ? `${s.publisher}: ${s.title.startsWith('Grants database') ? 'its own grants database' : s.title === 'Funders' ? 'its list of funders' : s.title}` : a.data.sources[0]; byWindow.set(k, (byWindow.get(k) ?? 0) + 1); }
@@ -20,7 +21,7 @@ const filters = [
   { name: 'relevance', label: 'Mineral relevance', options: vocab.relevance.map((r) => ({ value: r.id, label: r.label })) },
   { name: 'funder', label: 'Funder', options: funders.map((f) => ({ value: f, label: name(f) })) },
   { name: 'rtype', label: 'Kind of recipient', options: vocab.orgTypes.filter((t) => list.some((a) => org.get(a.data.recipient)?.data.type === t.id)).map((t) => ({ value: t.id, label: t.label })) },
-  { name: 'issue', label: 'Issue', options: [...new Set(list.flatMap((a) => a.data.issues))].map((i) => ({ value: i, label: i.replace(/-/g, ' ') })) },
+  { name: 'issue', label: 'Issue', options: [...new Set(list.flatMap((a) => a.data.issues))].map((i) => ({ value: i, label: issueTitle.get(i) ?? i })) },
 ];
 ---
 <Base title="Award ledger" shortTitle="Award ledger" searchType="Funding" description="Disclosed awards relevant to critical minerals, traced from funder to administrator to recipient, with activity, geography, period and amount in original currency.">
