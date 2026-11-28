@@ -1,6 +1,6 @@
 {
   "batch": "2026-11-1-initial",
-  "checkedAt": "2026-11-21T19:04:13.882Z",
+  "checkedAt": "2026-11-28T06:33:53.600Z",
   "results": [
     {
       "source": "iea-gcmo-2025",
@@ -301,7 +301,7 @@
       "finalUrl": "https://prsindia.org/billtrack/the-mines-and-minerals-development-and-regulation-amendment-bill-2023",
       "status": 200,
       "contentType": "text/html; charset=UTF-8",
-      "textLength": 7503,
+      "textLength": 7467,
       "error": null,
       "checks": [
         {
@@ -536,7 +536,7 @@
       "finalUrl": "https://www.thejakartapost.com/indonesia/2023/12/24/indonesia-nickel-smelter-furnace-blast-kills-13-workers-wounds-38",
       "status": 200,
       "contentType": "text/html; charset=UTF-8",
-      "textLength": 9756,
+      "textLength": 9855,
       "error": null,
       "checks": [
         {
@@ -556,7 +556,7 @@
       "finalUrl": "https://www.thejakartapost.com/business/2023/12/27/as-death-toll-rises-morowali-blast-brings-work-safety-squarely-into-focus",
       "status": 200,
       "contentType": "text/html; charset=UTF-8",
-      "textLength": 9775,
+      "textLength": 9820,
       "error": null,
       "checks": [
         {
@@ -686,14 +686,15 @@
       "source": "csis-ree-2025",
       "url": "https://www.csis.org/analysis/consequences-chinas-new-rare-earths-export-restrictions",
       "finalUrl": "https://www.csis.org/analysis/consequences-chinas-new-rare-earths-export-restrictions",
-      "status": 200,
+      "status": 403,
       "contentType": "text/html; charset=UTF-8",
-      "textLength": 16524,
+      "textLength": 0,
       "error": null,
       "checks": [
         {
           "claim": "c-china-ree-2025",
-          "found": [
+          "found": [],
+          "missing": [
             "samarium",
             "gadolinium",
             "terbium",
@@ -701,8 +702,7 @@
             "lutetium",
             "scandium",
             "yttrium"
-          ],
-          "missing": []
+          ]
         }
       ]
     },
@@ -771,22 +771,22 @@
       "source": "eurlex-batteries",
       "url": "https://eur-lex.europa.eu/EN/legal-content/summary/sustainability-rules-for-batteries-and-waste-batteries.html",
       "finalUrl": "https://eur-lex.europa.eu/EN/legal-content/summary/sustainability-rules-for-batteries-and-waste-batteries.html",
-      "status": 200,
+      "status": 202,
       "contentType": "text/html; charset=UTF-8",
-      "textLength": 11144,
+      "textLength": 159,
       "error": null,
       "checks": [
         {
           "claim": "c-eu-batteries",
-          "found": [
+          "found": [],
+          "missing": [
             "50%",
             "80%",
             "16%",
             "6%",
             "85%",
             "passport"
-          ],
-          "missing": []
+          ]
         }
       ]
     },
@@ -833,19 +833,18 @@
     {
       "source": "chn-jetp-2022",
       "url": "https://climatechangenews.com/2022/11/15/rich-nations-banks-pledge-20bn-for-indonesias-coal-to-clean-switch/",
-      "finalUrl": "https://www.climatechangenews.com/2022/11/15/rich-nations-banks-pledge-20bn-for-indonesias-coal-to-clean-switch/",
-      "status": 200,
+      "finalUrl": "https://climatechangenews.com/2022/11/15/rich-nations-banks-pledge-20bn-for-indonesias-coal-to-clean-switch/",
+      "status": 403,
       "contentType": "text/html; charset=UTF-8",
-      "textLength": 9626,
+      "textLength": 0,
       "error": null,
       "checks": [
         {
           "claim": "c-jetp-indonesia",
-          "found": [
-            "20bn"
-          ],
+          "found": [],
           "missing": [
             "just energy transition partnership",
+            "20bn",
             "comprehensive investment and policy plan"
           ]
         }
@@ -878,7 +877,7 @@
       "finalUrl": "https://www.mining.com/world-bank-germany-rio-anglo-set-climate-smart-mining-fund/",
       "status": 200,
       "contentType": "text/html; charset=UTF-8",
-      "textLength": 6326,
+      "textLength": 6314,
       "error": null,
       "checks": [
         {

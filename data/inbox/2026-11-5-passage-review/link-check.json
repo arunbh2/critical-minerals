@@ -1,6 +1,6 @@
 {
   "batch": "2026-11-5-passage-review",
-  "checkedAt": "2026-11-21T19:05:40.546Z",
+  "checkedAt": "2026-11-28T06:35:22.935Z",
   "results": [
     {
       "source": "pmindia-ncmm-2025",
@@ -52,7 +52,7 @@
       "finalUrl": "https://prsindia.org/billtrack/the-mines-and-minerals-development-and-regulation-amendment-bill-2023",
       "status": 200,
       "contentType": "text/html; charset=UTF-8",
-      "textLength": 7503,
+      "textLength": 7467,
       "error": null,
       "checks": [
         {
@@ -156,7 +156,7 @@
       "finalUrl": "https://www.thejakartapost.com/indonesia/2023/12/24/indonesia-nickel-smelter-furnace-blast-kills-13-workers-wounds-38",
       "status": 200,
       "contentType": "text/html; charset=UTF-8",
-      "textLength": 9756,
+      "textLength": 9855,
       "error": null,
       "checks": [
         {
@@ -180,7 +180,7 @@
       "finalUrl": "https://www.thejakartapost.com/business/2023/12/27/as-death-toll-rises-morowali-blast-brings-work-safety-squarely-into-focus",
       "status": 200,
       "contentType": "text/html; charset=UTF-8",
-      "textLength": 9775,
+      "textLength": 9820,
       "error": null,
       "checks": [
         {
@@ -246,7 +246,7 @@
       "finalUrl": "https://www.kitco.com/news/off-the-wire/2025-10-06/congo-permanently-ban-cobalt-exporters-breach-quotas",
       "status": 200,
       "contentType": "text/html; charset=utf-8",
-      "textLength": 4514,
+      "textLength": 4440,
       "error": null,
       "checks": [
         {
@@ -347,7 +347,7 @@
       "finalUrl": "https://connections.nortonrosefulbright.com/post/102j3ah/the-critical-raw-materials-act-has-been-formally-adopted-what-do-you-need-to-kno",
       "status": 200,
       "contentType": "text/html; charset=utf-8",
-      "textLength": 9231,
+      "textLength": 9322,
       "error": null,
       "checks": [
         {

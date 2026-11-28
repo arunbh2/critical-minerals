@@ -1,6 +1,6 @@
 {
   "batch": "2026-11-2-second-pass",
-  "appliedAt": "2026-11-21T19:05:14.518Z",
+  "appliedAt": "2026-11-28T06:34:55.100Z",
   "changes": [
     {
       "claim": "c-refining-top3-2024",
@@ -76,10 +76,9 @@
     },
     {
       "claim": "c-eu-batteries",
-      "from": "original-checked",
-      "to": "original-checked",
+      "from": "not-verified",
+      "to": "not-verified",
       "evidenceSources": [
-        "eurlex-batteries",
         "erp-batteries-2023"
       ]
     },

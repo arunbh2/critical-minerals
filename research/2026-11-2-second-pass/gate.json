@@ -1,7 +1,7 @@
 {
   "batch": "2026-11-2-second-pass",
-  "gatedAt": "2026-11-21T19:05:14.485Z",
-  "checkedAt": "2026-11-21T19:05:14.442Z",
+  "gatedAt": "2026-11-28T06:34:55.072Z",
+  "checkedAt": "2026-11-28T06:34:55.034Z",
   "results": [
     {
       "claim": "c-refining-top3-2024",
@@ -64,7 +64,8 @@
         {
           "term": "cobalt",
           "foundIn": [
-            "miningcom-gcmo-2025"
+            "miningcom-gcmo-2025",
+            "northernminer-gcmo-2025"
           ]
         },
         {
@@ -221,49 +222,44 @@
     },
     {
       "claim": "c-eu-batteries",
-      "status": "original-checked",
+      "status": "not-verified",
       "terms": [
         {
           "term": "50%",
           "foundIn": [
-            "eurlex-batteries",
             "erp-batteries-2023"
           ]
         },
         {
           "term": "80%",
           "foundIn": [
-            "eurlex-batteries",
             "erp-batteries-2023"
           ]
         },
         {
           "term": "16%",
-          "foundIn": [
-            "eurlex-batteries"
-          ]
+          "foundIn": []
         },
         {
           "term": "6%",
-          "foundIn": [
-            "eurlex-batteries"
-          ]
+          "foundIn": []
         },
         {
           "term": "85%",
-          "foundIn": [
-            "eurlex-batteries"
-          ]
+          "foundIn": []
         },
         {
           "term": "passport",
           "foundIn": [
-            "eurlex-batteries",
             "erp-batteries-2023"
           ]
         }
       ],
-      "missing": []
+      "missing": [
+        "16%",
+        "6%",
+        "85%"
+      ]
     },
     {
       "claim": "c-india-bwmr-2022",

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-28T06:31:54.221Z",
+  "checkedAt": "2026-11-28T06:35:32.155Z",
   "note": "Technical check of recorded passages. Not an editorial review; never changes record status.",
   "sources": [
     {
@@ -201,8 +201,8 @@
       "error": null,
       "textLength": 9820,
       "readable": true,
-      "textHash": "fc453cdca2cd7c9d",
-      "changedSinceLastCheck": false,
+      "textHash": "f7d625c85bb3fec9",
+      "changedSinceLastCheck": true,
       "passages": [
         {
           "file": "dossiers",
@@ -245,24 +245,24 @@
     {
       "source": "eiti-consultancies",
       "url": "https://eiti.org/consultancy-opportunities",
-      "status": 200,
+      "status": 403,
       "error": null,
-      "textLength": 7017,
-      "readable": true,
-      "textHash": "8674c3bc3c334462",
+      "textLength": 0,
+      "readable": false,
+      "textHash": null,
       "changedSinceLastCheck": false,
       "passages": [
         {
           "file": "organisations",
           "record": "eiti",
           "quote": "The EITI International Secretariat administers entrusted funds on behalf of its donors",
-          "located": true
+          "located": null
         },
         {
           "file": "opportunities",
           "record": "eiti-kazakhstan-independent-administrator-2026",
           "quote": "The following opportunities are currently open for applications or bids.",
-          "located": true
+          "located": null
         }
       ]
     },
@@ -832,7 +832,7 @@
       "textLength": 5640,
       "readable": true,
       "textHash": "747d14ba8d8a0fbb",
-      "changedSinceLastCheck": true,
+      "changedSinceLastCheck": false,
       "passages": [
         {
           "file": "opportunities",

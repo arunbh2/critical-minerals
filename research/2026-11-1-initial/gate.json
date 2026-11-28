@@ -1,7 +1,7 @@
 {
   "batch": "2026-11-1-initial",
-  "gatedAt": "2026-11-21T19:04:13.927Z",
-  "checkedAt": "2026-11-21T19:04:13.882Z",
+  "gatedAt": "2026-11-28T06:33:53.726Z",
+  "checkedAt": "2026-11-28T06:33:53.600Z",
   "results": [
     {
       "claim": "c-refining-top3-2024",
@@ -409,52 +409,46 @@
     },
     {
       "claim": "c-china-ree-2025",
-      "status": "secondary",
+      "status": "not-verified",
       "terms": [
         {
           "term": "samarium",
-          "foundIn": [
-            "csis-ree-2025"
-          ]
+          "foundIn": []
         },
         {
           "term": "gadolinium",
-          "foundIn": [
-            "csis-ree-2025"
-          ]
+          "foundIn": []
         },
         {
           "term": "terbium",
-          "foundIn": [
-            "csis-ree-2025"
-          ]
+          "foundIn": []
         },
         {
           "term": "dysprosium",
-          "foundIn": [
-            "csis-ree-2025"
-          ]
+          "foundIn": []
         },
         {
           "term": "lutetium",
-          "foundIn": [
-            "csis-ree-2025"
-          ]
+          "foundIn": []
         },
         {
           "term": "scandium",
-          "foundIn": [
-            "csis-ree-2025"
-          ]
+          "foundIn": []
         },
         {
           "term": "yttrium",
-          "foundIn": [
-            "csis-ree-2025"
-          ]
+          "foundIn": []
         }
       ],
-      "missing": []
+      "missing": [
+        "samarium",
+        "gadolinium",
+        "terbium",
+        "dysprosium",
+        "lutetium",
+        "scandium",
+        "yttrium"
+      ]
     },
     {
       "claim": "c-eu-crma",
@@ -509,46 +503,41 @@
     },
     {
       "claim": "c-eu-batteries",
-      "status": "original-checked",
+      "status": "not-verified",
       "terms": [
         {
           "term": "50%",
-          "foundIn": [
-            "eurlex-batteries"
-          ]
+          "foundIn": []
         },
         {
           "term": "80%",
-          "foundIn": [
-            "eurlex-batteries"
-          ]
+          "foundIn": []
         },
         {
           "term": "16%",
-          "foundIn": [
-            "eurlex-batteries"
-          ]
+          "foundIn": []
         },
         {
           "term": "6%",
-          "foundIn": [
-            "eurlex-batteries"
-          ]
+          "foundIn": []
         },
         {
           "term": "85%",
-          "foundIn": [
-            "eurlex-batteries"
-          ]
+          "foundIn": []
         },
         {
           "term": "passport",
-          "foundIn": [
-            "eurlex-batteries"
-          ]
+          "foundIn": []
         }
       ],
-      "missing": []
+      "missing": [
+        "50%",
+        "80%",
+        "16%",
+        "6%",
+        "85%",
+        "passport"
+      ]
     },
     {
       "claim": "c-un-panel-2024",
@@ -577,7 +566,7 @@
     },
     {
       "claim": "c-jetp-indonesia",
-      "status": "secondary",
+      "status": "not-verified",
       "terms": [
         {
           "term": "just energy transition partnership",
@@ -587,9 +576,7 @@
         },
         {
           "term": "20bn",
-          "foundIn": [
-            "chn-jetp-2022"
-          ]
+          "foundIn": []
         },
         {
           "term": "comprehensive investment and policy plan",
@@ -598,7 +585,9 @@
           ]
         }
       ],
-      "missing": []
+      "missing": [
+        "20bn"
+      ]
     },
     {
       "claim": "c-wb-csm-2019",
