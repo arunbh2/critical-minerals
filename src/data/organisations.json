@@ -210,13 +210,15 @@
       "water-climate-risk"
     ],
     "sources": [
-      "irma-jobs"
+      "irma-jobs",
+      "hewlett-grants-mining"
     ],
     "reviewed": "2026-11-17",
     "reviewDue": "2027-02-17",
     "shortTitle": "Responsible Mining Assurance",
     "roles": [
-      "employer"
+      "employer",
+      "recipient"
     ],
     "careersUrl": "https://responsiblemining.net/about/jobs/",
     "functions": [
@@ -521,7 +523,9 @@
     "shortTitle": "Indonesia energy ministry"
   },
   {
-    "countries": [],
+    "countries": [
+      "indonesia"
+    ],
     "minerals": [],
     "issues": [
       "value-sharing"
@@ -539,20 +543,22 @@
     "evidenceNote": "Award details come from the recipient's own funder disclosure, not from an FCDO publication.",
     "url": "https://www.gov.uk/government/organisations/foreign-commonwealth-development-office",
     "sources": [
-      "nrgi-funders"
+      "nrgi-funders",
+      "devtracker-emerge",
+      "devtracker-semesta"
     ],
     "roles": [
       "funder"
     ],
     "headquarters": "United Kingdom",
     "mineralRelevance": "direct",
-    "fundsWhere": "Documented here: Africa, with a stated aim of supply-chain resilience.",
+    "fundsWhere": "Documented here: Africa (EMERGE) and Indonesia (SEMESTA, which includes a national system for strategic commodities such as nickel).",
     "instruments": [
       "grant"
     ],
     "accessRoute": null,
     "whyItMatters": "A UK development budget line framed explicitly around minerals and supply-chain resilience, delivered through an established governance organisation rather than an open call.",
-    "notEstablished": "One disclosed award does not show an open FCDO grant route for mineral work, or support for work in Asia on this theme.",
+    "notEstablished": "Two programmes do not show an open FCDO grant route for mineral work; both are delivered through named implementing organisations.",
     "passages": [
       {
         "source": "nrgi-funders",
@@ -912,11 +918,13 @@
     "url": "https://www.climateworks.org/",
     "sources": [
       "cw-minerals",
-      "cw-careers"
+      "cw-careers",
+      "hewlett-grants-minerals"
     ],
     "roles": [
       "funder",
-      "employer"
+      "employer",
+      "recipient"
     ],
     "headquarters": null,
     "mineralRelevance": "direct",
@@ -938,6 +946,306 @@
         "source": "cw-minerals",
         "quote": "With our grantees, we work to ensure a reliable, responsible, and equitable supply of minerals for clean technologies"
       }
+    ]
+  },
+  {
+    "countries": [],
+    "minerals": [],
+    "issues": [
+      "value-sharing",
+      "community-consent"
+    ],
+    "reviewed": "2026-11-28",
+    "reviewDue": "2027-02-28",
+    "instruments": [
+      "grant"
+    ],
+    "functions": [],
+    "passages": [
+      {
+        "source": "hewlett-grants-minerals",
+        "quote": "for a program on the responsible and equitable sourcing of minerals for energy transition"
+      }
+    ],
+    "id": "hewlett",
+    "name": "William and Flora Hewlett Foundation",
+    "shortTitle": "Hewlett Foundation",
+    "type": "foundation",
+    "role": "Philanthropic funder. Its own grants database lists several grants on responsible and equitable mineral sourcing, minerals supply chains and community benefit since 2024.",
+    "geography": "Not established from our sources",
+    "initiative": "Grants on minerals for the energy transition, through its Environment and Gender Equity and Governance programmes",
+    "deliveryModel": "Grants, including general operating support and regranting",
+    "evidenceNote": "Grants come from the funder's own database, which lists grants once reported to its board.",
+    "url": "https://hewlett.org/",
+    "sources": [
+      "hewlett-grants-minerals",
+      "hewlett-grants-mining"
+    ],
+    "roles": [
+      "funder"
+    ],
+    "headquarters": null,
+    "mineralRelevance": "direct",
+    "fundsWhere": "Recorded grants concern Africa, the United States and cross-regional work. None recorded here is specific to India or Indonesia.",
+    "accessRoute": null,
+    "whyItMatters": "A funder-side disclosure, so it shows a portfolio across recipients rather than one recipient's history. It also shows money moving through regranters, which is how much philanthropy reaches local organisations.",
+    "notEstablished": "Whether it accepts unsolicited proposals, and whether any of these grants reach Asian organisations."
+  },
+  {
+    "countries": [],
+    "minerals": [],
+    "issues": [
+      "value-sharing"
+    ],
+    "reviewed": "2026-11-28",
+    "reviewDue": "2027-02-28",
+    "instruments": [
+      "grant"
+    ],
+    "functions": [],
+    "passages": [
+      {
+        "source": "hewlett-grants-minerals",
+        "quote": "The African Climate Foundation is a regranter working on climate change and development."
+      }
+    ],
+    "id": "african-climate-foundation",
+    "name": "African Climate Foundation",
+    "type": "foundation",
+    "role": "Regranting foundation working on climate change and development in Africa, with a critical minerals strategy. Recorded both as a recipient and, by its own description in the funder's database, as a regranter.",
+    "geography": "Africa",
+    "initiative": "Critical minerals strategy",
+    "deliveryModel": "Regranting",
+    "evidenceNote": "Described in the Hewlett Foundation grants database.",
+    "url": null,
+    "sources": [
+      "hewlett-grants-minerals"
+    ],
+    "roles": [
+      "recipient",
+      "funder"
+    ],
+    "headquarters": null,
+    "mineralRelevance": "direct",
+    "fundsWhere": "Africa.",
+    "accessRoute": null,
+    "whyItMatters": "A regranter turns a large international grant into smaller grants to national organisations. For the money trail, this is the layer that decides who on the ground is funded.",
+    "notEstablished": "Its own grant-making rules and recipients; we have not read its website."
+  },
+  {
+    "countries": [],
+    "minerals": [],
+    "issues": [
+      "value-sharing",
+      "community-consent"
+    ],
+    "reviewed": "2026-11-28",
+    "reviewDue": "2027-02-28",
+    "instruments": [],
+    "functions": [],
+    "passages": [
+      {
+        "source": "hewlett-grants-minerals",
+        "quote": "This support will strengthen community participation in benefit-sharing and accountability processes"
+      }
+    ],
+    "id": "tjna",
+    "name": "Tax Justice Network Africa",
+    "type": "civil-society",
+    "role": "Pan-African civil society network on fiscal and tax policy. Recorded as the recipient of a grant to strengthen community participation in mineral benefit-sharing and accountability.",
+    "geography": "Africa",
+    "initiative": "Programme on responsible and equitable sourcing of minerals for energy transition",
+    "deliveryModel": "Network, research and advocacy",
+    "evidenceNote": "Described in the Hewlett Foundation grants database.",
+    "url": null,
+    "sources": [
+      "hewlett-grants-minerals"
+    ],
+    "roles": [
+      "recipient"
+    ]
+  },
+  {
+    "countries": [],
+    "minerals": [],
+    "issues": [
+      "water-climate-risk"
+    ],
+    "reviewed": "2026-11-28",
+    "reviewDue": "2027-02-28",
+    "instruments": [],
+    "functions": [],
+    "passages": [
+      {
+        "source": "hewlett-grants-minerals",
+        "quote": "for critical minerals mapping and convening project"
+      }
+    ],
+    "id": "conservation-science-partners",
+    "name": "Conservation Science Partners",
+    "type": "research",
+    "role": "Conservation research and mapping organisation. Recorded as the recipient of a grant on critical minerals mapping and best practice that protects biodiversity and cultural resources.",
+    "geography": "Not established from our sources",
+    "initiative": "Critical minerals mapping and convening project",
+    "deliveryModel": "Research and mapping",
+    "evidenceNote": "Described in the Hewlett Foundation grants database.",
+    "url": null,
+    "sources": [
+      "hewlett-grants-minerals"
+    ],
+    "roles": [
+      "recipient"
+    ]
+  },
+  {
+    "countries": [],
+    "minerals": [],
+    "issues": [
+      "value-sharing"
+    ],
+    "reviewed": "2026-11-28",
+    "reviewDue": "2027-02-28",
+    "instruments": [],
+    "functions": [],
+    "passages": [
+      {
+        "source": "hewlett-grants-mining",
+        "quote": "for engagement with Chinese mining sector to improve and incorporate community benefit into country and corporate standards"
+      }
+    ],
+    "id": "wcs",
+    "name": "Wildlife Conservation Society",
+    "type": "civil-society",
+    "role": "Conservation organisation. Recorded as the recipient of a grant to engage the Chinese mining sector on community benefit in standards.",
+    "geography": "Not established from our sources",
+    "initiative": "Engagement on community benefit in mining standards",
+    "deliveryModel": "Engagement with industry and standard-setters",
+    "evidenceNote": "Described in the Hewlett Foundation grants database.",
+    "url": null,
+    "sources": [
+      "hewlett-grants-mining"
+    ],
+    "roles": [
+      "recipient"
+    ]
+  },
+  {
+    "countries": [],
+    "minerals": [],
+    "issues": [],
+    "reviewed": "2026-11-28",
+    "reviewDue": "2027-02-28",
+    "instruments": [],
+    "functions": [],
+    "passages": [
+      {
+        "source": "hewlett-grants-minerals",
+        "quote": "for building civil society understanding on transition minerals with Chinese stakeholders in Africa"
+      }
+    ],
+    "id": "resource-justice-network",
+    "name": "Resource Justice Network",
+    "type": "civil-society",
+    "role": "Recorded as the recipient of a small grant to build civil society understanding of transition minerals with Chinese stakeholders in Africa.",
+    "geography": "Africa",
+    "initiative": "Civil society understanding of transition minerals",
+    "deliveryModel": "Capacity building",
+    "evidenceNote": "Described in the Hewlett Foundation grants database.",
+    "url": null,
+    "sources": [
+      "hewlett-grants-minerals"
+    ],
+    "roles": [
+      "recipient"
+    ]
+  },
+  {
+    "countries": [],
+    "minerals": [],
+    "issues": [],
+    "reviewed": "2026-11-28",
+    "reviewDue": "2027-02-28",
+    "instruments": [],
+    "functions": [],
+    "passages": [
+      {
+        "source": "hewlett-grants-minerals",
+        "quote": "for Minerals for a New Industrial Age"
+      }
+    ],
+    "id": "stimson",
+    "name": "Stimson Center",
+    "type": "research",
+    "role": "Policy research organisation. Recorded as the recipient of a grant for a cross-regional project on minerals supply chains.",
+    "geography": "Not established from our sources",
+    "initiative": "Minerals for a New Industrial Age",
+    "deliveryModel": "Applied research and convening",
+    "evidenceNote": "Described in the Hewlett Foundation grants database.",
+    "url": null,
+    "sources": [
+      "hewlett-grants-minerals"
+    ],
+    "roles": [
+      "recipient"
+    ]
+  },
+  {
+    "countries": [
+      "indonesia"
+    ],
+    "minerals": [
+      "nickel"
+    ],
+    "issues": [],
+    "reviewed": "2026-11-28",
+    "reviewDue": "2027-02-28",
+    "instruments": [],
+    "functions": [],
+    "passages": [],
+    "id": "iisd",
+    "name": "International Institute for Sustainable Development",
+    "type": "research",
+    "role": "Policy research institute. Listed as an implementing organisation of the FCDO SEMESTA programme in Indonesia.",
+    "geography": "Not established from our sources",
+    "initiative": "SEMESTA (implementing organisation)",
+    "deliveryModel": "Implementation and research",
+    "evidenceNote": "Role from the FCDO DevTracker record.",
+    "url": null,
+    "sources": [
+      "devtracker-semesta"
+    ],
+    "roles": [
+      "recipient"
+    ],
+    "shortTitle": "IISD research institute"
+  },
+  {
+    "countries": [
+      "indonesia"
+    ],
+    "minerals": [
+      "nickel"
+    ],
+    "issues": [],
+    "reviewed": "2026-11-28",
+    "reviewDue": "2027-02-28",
+    "instruments": [],
+    "functions": [],
+    "passages": [],
+    "id": "undp",
+    "name": "United Nations Development Programme",
+    "type": "intergovernmental",
+    "role": "UN development agency. Listed as an implementing organisation of the FCDO SEMESTA programme in Indonesia.",
+    "geography": "Global",
+    "initiative": "SEMESTA (implementing organisation)",
+    "deliveryModel": "Programme implementation",
+    "evidenceNote": "Role from the FCDO DevTracker record.",
+    "url": "https://www.undp.org/",
+    "sources": [
+      "devtracker-semesta"
+    ],
+    "roles": [
+      "recipient"
     ]
   }
 ]

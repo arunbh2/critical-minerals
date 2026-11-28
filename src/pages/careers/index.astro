@@ -4,12 +4,13 @@ import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { fundingData, groupOpportunities, audienceOf } from '../../lib/funding';
 import { CONTRIBUTIONS } from '../../lib/careers';
+import OpportunityCounts from '../../components/funding/OpportunityCounts.astro';
 import { hrefFor } from '../../lib/content';
 import { url } from '../../lib/url';
 const pathways = (await getCollection('pathways')).filter((p) => !p.data.draft).sort((a, b) => a.data.order - b.data.order);
 const { orgs, opportunities } = await fundingData();
 const employers = orgs.filter((o) => o.data.roles.some((r) => r === 'employer' || r === 'procurer'));
-const g = groupOpportunities(opportunities.filter((o) => audienceOf(o.data.type) === 'careers'));
+const careerOps = opportunities.filter((o) => audienceOf(o.data.type) === 'careers');
 ---
 <Base title="The mineral transition needs more than mining expertise" shortTitle="Careers in minerals" searchType="Careers" description="Career pathways for development, policy, finance, rights, environment and data professionals in the mineral transition, with skill gaps, employers and verified opportunities.">
   <div class="wrap">
@@ -23,7 +24,7 @@ const g = groupOpportunities(opportunities.filter((o) => audienceOf(o.data.type)
       <li class="panel"><h2><a href={url('careers/pathways/')}>Career pathways</a></h2><p>{pathways.length} role families: what the work is, who hires, which skills transfer and what is missing.</p></li>
       <li class="panel"><h2><a href={url('careers/explorer/')}>Find where your skills fit</a></h2><p>Choose your experience and interests and see which pathways match, and why. No sign-up, nothing stored.</p></li>
       <li class="panel"><h2><a href={url('careers/employers/')}>Employers</a></h2><p>{employers.length} organisations with official recruitment or procurement routes. Listing is not endorsement.</p></li>
-      <li class="panel"><h2><a href={url('careers/opportunities/')}>Vacancies, consultancies and tenders</a></h2><p>{g.open.length === 0 ? 'No verified opening listed right now.' : `${g.open.length} verified open now, checked against the issuer's own page.`} Applications always go to the issuer.</p></li>
+      <li class="panel"><h2><a href={url('careers/opportunities/')}>Vacancies, consultancies and tenders</a></h2><OpportunityCounts ops={careerOps} asOf={false} /><p>Checked against each issuer&rsquo;s own page. Applications always go to the issuer.</p></li>
     </ul>
     <section class="reading" aria-labelledby="contrib-h">
       <h2 id="contrib-h">Four ways to contribute</h2>

@@ -10,7 +10,7 @@ interface Props { ops: any[]; noun: string; emptyNext?: string; name: (id: strin
 const { ops, noun, emptyNext, name } = Astro.props;
 const g = groupOpportunities(ops);
 const asOf = new Date().toISOString().slice(0, 10);
-const Row = (o: any) => o;
+const WHO: Record<string, string> = { 'firm-tender': 'open to firms, not individuals', 'individual-consultancy': 'for individual consultants', employment: 'a staff position' };
 ---
 <section aria-labelledby="open-h">
   <h2 id="open-h">Verified open now</h2>
@@ -23,7 +23,7 @@ const Row = (o: any) => o;
     <ul class="record-list">{g.open.map(({ o }) => (
       <li data-op-scope>
         <h3><a href={hrefFor('opportunities', o.id)}>{o.data.title}</a></h3>
-        <p class="meta">{vocabLabel('opportunityTypes', o.data.type)} · {name(o.data.organisation)} · {vocabLabel('relevance', o.data.relevance)} relevance</p>
+        <p class="meta"><strong>{vocabLabel('opportunityTypes', o.data.type)}</strong>{WHO[o.data.type] ? ` (${WHO[o.data.type]})` : ''} · {name(o.data.organisation)} · {vocabLabel('relevance', o.data.relevance)} relevance</p>
         <p>{o.data.summary}</p>
         <dl class="facts compact">
           <dt>Who can apply</dt><dd>{o.data.eligibleApplicants}</dd>

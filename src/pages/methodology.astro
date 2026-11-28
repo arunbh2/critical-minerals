@@ -4,6 +4,10 @@ import { url } from '../lib/url';
 import vocab from '../data/vocab.json';
 import { EVIDENCE_LABELS, EVIDENCE_STEPS, REVIEW_STATUS, AI_USE } from '../../tools/site-text.js';
 import counts from '../data/site/counts.json';
+import { CADENCE, AUTOMATED } from '../../tools/review-policy.js';
+import { maintenanceStatus } from '../lib/maintenance';
+import { formatDate } from '../lib/status.js';
+const m = await maintenanceStatus();
 ---
 <Page title="Methodology" shortTitle="Editorial methodology" kicker="How we work" description="How Critical Minerals selects, verifies, labels and reviews evidence, and how it keeps facts, interpretation and open questions apart."
   standfirst="How we decide what to publish, how we label what we know, and how we keep records current.">
@@ -34,15 +38,22 @@ import counts from '../data/site/counts.json';
   <dl class="facts">{vocab.relationship.map((v) => <><dt>{v.label}</dt><dd>{({ documented: 'The link is shown by evidence for this specific case.', plausible: 'A credible mechanism exists, but evidence for this case is incomplete.', hypothesis: 'A proposed link that has not yet been tested.' } as Record<string, string>)[v.id]}</dd></>)}</dl>
   <h2>Finance records</h2>
   <p>Funding records distinguish five states: strategy or stated interest, historical precedent, defined programme, open opportunity, and award or deployment. The instrument is recorded separately: grant, loan, equity, guarantee, technical assistance, public budget or mixed. We never add overlapping amounts into a total. We distinguish pledged, committed, awarded and disbursed money. A record is shown as open only with a verified application route. It is shown as closed automatically once its deadline passes. A record without a deadline is never closed automatically; it is flagged for re-verification.</p>
-  <h2>Review intervals</h2>
-  <ul>
-    <li>Open opportunities: weekly.</li>
-    <li>Source evidence: re-checked automatically each month; anything that stops passing is reported for review.</li>
-    <li>Active programmes and fast-moving policy: monthly.</li>
-    <li>Country, organisation and mineral records: quarterly.</li>
-    <li>Explainers: at least annually.</li>
-  </ul>
-  <p>These are editorial operating standards, not automated processes. Each page shows when it was last reviewed and when its next review is due. A page past its review date is marked as overdue.</p>
+  <h2 id="maintenance">Maintenance: what we intend, and what has been done</h2>
+  <h3>Intended review cadence</h3>
+  <dl class="facts">{CADENCE.map((c) => <><dt>{c.what}</dt><dd>{c.every}</dd></>)}</dl>
+  <p>This is the cadence for one accountable editor. Each page shows when it was last reviewed and when its next review is due, and is marked as overdue once that date passes.</p>
+  <h3>Automated checks</h3>
+  <ul>{Object.values(AUTOMATED).map((a) => <li>{a}</li>)}</ul>
+  <p>Automated checks are technical. They never change a record or its review date; a build date is not a review date.</p>
+  <h3>Checks actually completed</h3>
+  <dl class="facts">
+    <dt>Most recent editorial review</dt><dd>{m.lastReview ? formatDate(m.lastReview) : 'None recorded'}</dd>
+    <dt>Records reviewed in the last 30 days</dt><dd>{m.reviewedLast30} of {m.records}</dd>
+    <dt>Records past their review date</dt><dd>{m.overdue}</dd>
+    <dt>Latest automated claim check</dt><dd>{m.lastClaimCheck ? formatDate(m.lastClaimCheck) : 'None'}</dd>
+    <dt>Latest automated passage check</dt><dd>{m.lastPassageCheck ? formatDate(m.lastPassageCheck) : 'None'}</dd>
+  </dl>
+  <p class="meta">Computed from the records when the site was built.</p>
   <h2>Editorial workflow</h2>
   <p>Research → draft → passage located → passage read against the claim → substantive review → publish → scheduled review → correction or archive. Substantive changes are recorded in the public version history of the site's repository.</p>
   <h2>AI and automation</h2>

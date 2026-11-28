@@ -1,0 +1,26 @@
+---
+// Separate counts by kind, so a job seeker sees at once whether any employment is open,
+// distinct from individual consultancies and tenders open only to firms.
+import { effectiveStatus } from '../../lib/opportunity.js';
+interface Props { ops: { data: any }[]; asOf?: boolean }
+const { ops, asOf = true } = Astro.props;
+const now = new Date();
+const open = ops.filter((o) => effectiveStatus(o.data, now).verifiedOpen);
+const kinds = [
+  { label: 'Jobs', types: ['employment'] },
+  { label: 'Individual consultancies', types: ['individual-consultancy'] },
+  { label: 'Tenders for firms', types: ['firm-tender'] },
+  { label: 'Fellowships and internships', types: ['fellowship', 'internship'] },
+];
+const today = now.toISOString().slice(0, 10);
+---
+<dl class="op-counts" aria-label="Verified open opportunities by kind">
+  {kinds.map((k) => { const n = open.filter((o) => k.types.includes(o.data.type)).length; return <div><dt>{k.label}</dt><dd>{n === 0 ? 'None verified open' : `${n} verified open`}</dd></div>; })}
+</dl>
+{asOf && <p class="meta">As of <time datetime={today}>{today}</time>. Each listing&rsquo;s status is recomputed in your browser from its deadline.</p>}
+<style>
+  .op-counts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); gap: 8px; margin: 0.5rem 0; font-family: var(--font-sans); }
+  .op-counts div { border-top: 2px solid var(--london-20); padding-top: 4px; }
+  .op-counts dt { font-weight: 700; font-size: 0.95rem; }
+  .op-counts dd { margin: 0; font-size: 0.95rem; }
+</style>

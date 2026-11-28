@@ -90,7 +90,7 @@ const updates = defineCollection({
 });
 
 /** A short verbatim passage from a cited source, for traceability. */
-const passage = z.object({ source: z.string(), quote: z.string().max(400) });
+const passage = z.object({ source: z.string(), quote: z.string().max(400), /** English rendering when the quote is in another language. */ translation: z.string().optional() });
 /** Native amount: never converted, never summed across bases. */
 const money = z.object({
   value: z.number().nullable().optional(),
@@ -233,6 +233,8 @@ const programmes = defineCollection({
     applicants: z.string().nullable(), exclusions: z.string().nullable(), accessRoute: z.string(),
     programmeStatus: z.enum(['active', 'paused', 'closed', 'unknown']),
     whyItMatters: z.string(), notEstablished: z.string(),
+    /** Organisations that implement the programme (recipients of programme money, amounts not stated). */
+    implementers: z.array(z.string()).default([]), implementerNote: z.string().optional(),
     sources: z.array(z.string()).min(1), passages: z.array(passage).min(1),
     lastChecked: date, reviewDue: date,
   }),
@@ -244,6 +246,10 @@ const awards = defineCollection({
     title: z.string(), shortTitle: z.string().optional(), published: date, funder: z.string(), administrator: z.string().nullable(), recipient: z.string(), programme: z.string().nullable(),
     instrument: ids('instruments'),
     period: z.object({ start: z.string().regex(/^\d{4}-\d{2}$/), end: z.string().regex(/^\d{4}-\d{2}$/).nullable() }),
+    /** Date the funder reports the award was made, and its term, when stated. */
+    awarded: date.optional(), termMonths: z.number().optional(), funderStatus: z.string().optional(),
+    /** Set when the recipient passes money on (regranting); onward grants are separate records. */
+    onwardGranting: z.string().optional(),
     amount: money, activity: z.string(), geography: z.string(), relevance: ids('relevance'),
     intendedOutcomes: z.string(), resultsEvidence: z.string().nullable(),
     countries: z.array(z.string()).default([]), minerals: z.array(z.string()).default([]), issues: z.array(z.string()).default([]),

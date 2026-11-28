@@ -7,13 +7,19 @@ import { hrefFor, vocabLabel } from '../../../lib/content';
 import { formatMoney, formatPeriod } from '../../../lib/opportunity.js';
 import { url } from '../../../lib/url';
 import vocab from '../../../data/vocab.json';
-const { awards, name } = await fundingData();
+const { awards, name, org } = await fundingData();
+const srcs = new Map((await (await import('astro:content')).getCollection('sources')).map((s) => [s.id, s.data]));
+const recipients = new Set(awards.map((a) => a.data.recipient));
+const byWindow = new Map<string, number>();
+for (const a of awards) { const s = srcs.get(a.data.sources[0]); const k = s ? `${s.publisher}: ${s.title.startsWith('Grants database') ? 'its own grants database' : s.title === 'Funders' ? 'its list of funders' : s.title}` : a.data.sources[0]; byWindow.set(k, (byWindow.get(k) ?? 0) + 1); }
+const windows = [...byWindow].map(([label, n]) => ({ label, n }));
 const list = [...awards].sort((a, b) => b.data.period.start.localeCompare(a.data.period.start));
 const funders = [...new Set(list.map((a) => a.data.funder))];
 const currencies = [...new Set(list.map((a) => a.data.amount.currency))];
 const filters = [
   { name: 'relevance', label: 'Mineral relevance', options: vocab.relevance.map((r) => ({ value: r.id, label: r.label })) },
   { name: 'funder', label: 'Funder', options: funders.map((f) => ({ value: f, label: name(f) })) },
+  { name: 'rtype', label: 'Kind of recipient', options: vocab.orgTypes.filter((t) => list.some((a) => org.get(a.data.recipient)?.data.type === t.id)).map((t) => ({ value: t.id, label: t.label })) },
   { name: 'issue', label: 'Issue', options: [...new Set(list.flatMap((a) => a.data.issues))].map((i) => ({ value: i, label: i.replace(/-/g, ' ') })) },
 ];
 ---
@@ -27,20 +33,21 @@ const filters = [
     </header>
     <div class="notice reading">
       <p><strong>These are precedents, not opportunities.</strong> An award shows what a funder has supported; it does not mean the funder is accepting applications.</p>
-      <p>Amounts are in original currency ({currencies.join(', ')}) and are never added up: they differ in currency, period and basis, and a trust-fund contribution and its downstream award would otherwise be counted twice. All {list.length} awards here come from recipient disclosures, so they show one recipient&rsquo;s funding, not a funder&rsquo;s whole portfolio.</p>
+      <p>Amounts are in original currency ({currencies.join(', ')}) and are never added up: they differ in currency, period and basis, and a trust-fund contribution and its downstream award would otherwise be counted twice. </p>
+      <p><strong>Where these records come from.</strong> {windows.map((w, i) => <>{i > 0 && (i === windows.length - 1 ? ' and ' : ', ')}{w.n} from {w.label}</>)}. That is {recipients.size} recipients, but still a few windows onto the field, not a map of it. Each window has its own bias: a recipient lists only its own funders; a funder lists only its own grants.</p>
     </div>
     <FilterShell filters={filters} noun="awards">
       <ol class="record-list ledger">
         {list.map((a) => { const d = a.data; return (
-          <li data-filter-item data-relevance={d.relevance} data-funder={d.funder} data-issue={d.issues.join(' ')}>
+          <li data-filter-item data-relevance={d.relevance} data-funder={d.funder} data-rtype={org.get(d.recipient)?.data.type ?? ''} data-issue={d.issues.join(' ')}>
             <p class="flow sans" aria-label={`Funder ${name(d.funder)}, administrator ${d.administrator ? name(d.administrator) : 'not separate'}, recipient ${name(d.recipient)}`}>
               <a href={hrefFor('organisations', d.funder)}>{name(d.funder)}</a>
               <span aria-hidden="true"> → </span>{d.administrator && d.administrator !== d.funder ? <><a href={hrefFor('organisations', d.administrator)}>{name(d.administrator)}</a><span aria-hidden="true"> → </span></> : d.programme ? <><a href={hrefFor('programmes', d.programme)}>trust fund</a><span aria-hidden="true"> → </span></> : null}
               <a href={hrefFor('organisations', d.recipient)}>{name(d.recipient)}</a>
             </p>
-            <h3><a href={hrefFor('awards', a.id)}>{formatMoney(d.amount)}</a> <span class="meta">{vocabLabel('amountBases', d.amount.basis).toLowerCase()} · {formatPeriod(d.period)}</span></h3>
+            <h3><a href={hrefFor('awards', a.id)}>{formatMoney(d.amount)}</a> <span class="meta">{vocabLabel('amountBases', d.amount.basis).toLowerCase()} · {d.period.end ? formatPeriod(d.period) : d.awarded ? `awarded ${formatPeriod({ start: d.period.start, end: null }).replace('From ', '')}${d.termMonths ? `, ${d.termMonths}-month term` : ''}` : formatPeriod(d.period)}</span></h3>
             <p>{d.activity}</p>
-            <p class="meta">{d.geography} · {vocabLabel('relevance', d.relevance)} relevance · Results evidence: {d.resultsEvidence ?? 'none located'}</p>
+            <p class="meta">{d.geography} · {vocabLabel('relevance', d.relevance)} relevance · Results evidence: {d.resultsEvidence ?? 'none located'}{d.onwardGranting ? ' · The recipient regrants: see record' : ''}</p>
           </li>
         ); })}
       </ol>

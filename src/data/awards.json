@@ -6,9 +6,10 @@
     "instrument": "grant",
     "resultsEvidence": null,
     "sources": [
-      "nrgi-funders"
+      "nrgi-funders",
+      "devtracker-emerge"
     ],
-    "lastChecked": "2026-11-21",
+    "lastChecked": "2026-11-28",
     "reviewDue": "2027-02-21",
     "countries": [],
     "minerals": [],
@@ -31,11 +32,16 @@
           "value": 4300000,
           "currency": "USD",
           "note": "USD figure as given by the recipient"
+        },
+        {
+          "value": 3015000,
+          "currency": "GBP",
+          "note": "The FCDO programme record says \"up to £3.015 million\" over two years. The recipient discloses £3,258,348. We show the recipient's figure as the award and flag the difference; neither source explains it"
         }
       ]
     },
     "activity": "Ensuring Minerals Enable Responsible Growth and Economic Development (EMERGE): supporting sustainable economic development in Africa and the resilience of global supply chains.",
-    "geography": "Africa",
+    "geography": "Africa (the FCDO record lists the Democratic Republic of the Congo and developing countries, unspecified)",
     "relevance": "direct",
     "intendedOutcomes": "Sustainable economic development in Africa and more resilient global supply chains, as stated in the purpose.",
     "passages": [
@@ -46,6 +52,10 @@
       {
         "source": "nrgi-funders",
         "quote": "September 2024 - September 2026"
+      },
+      {
+        "source": "devtracker-emerge",
+        "quote": "This programme will spend up to £3.015 million over two years"
       }
     ],
     "shortTitle": "FCDO EMERGE award",
@@ -315,5 +325,394 @@
     ],
     "shortTitle": "EGPS trust fund award",
     "published": "2026-11-21"
+  },
+  {
+    "administrator": null,
+    "programme": null,
+    "instrument": "grant",
+    "resultsEvidence": null,
+    "published": "2026-11-28",
+    "lastChecked": "2026-11-28",
+    "reviewDue": "2027-05-28",
+    "countries": [],
+    "minerals": [],
+    "issues": [
+      "value-sharing",
+      "community-consent"
+    ],
+    "funder": "hewlett",
+    "id": "hewlett-tjna-2025",
+    "title": "Hewlett Foundation grant to Tax Justice Network Africa on mineral benefit-sharing",
+    "shortTitle": "TJNA minerals grant",
+    "recipient": "tjna",
+    "period": {
+      "start": "2025-11",
+      "end": null
+    },
+    "awarded": "2025-11-08",
+    "termMonths": 36,
+    "funderStatus": "Active",
+    "amount": {
+      "value": 2000000,
+      "currency": "USD",
+      "basis": "award",
+      "reported": []
+    },
+    "activity": "A programme on the responsible and equitable sourcing of minerals for energy transition, to strengthen community participation in benefit-sharing and accountability and promote inclusive fiscal and industrial policies.",
+    "geography": "Africa",
+    "relevance": "direct",
+    "intendedOutcomes": "Stronger community participation in benefit-sharing and accountability processes; local distribution of revenue.",
+    "sources": [
+      "hewlett-grants-minerals"
+    ],
+    "passages": [
+      {
+        "source": "hewlett-grants-minerals",
+        "quote": "for a program on the responsible and equitable sourcing of minerals for energy transition"
+      },
+      {
+        "source": "hewlett-grants-minerals",
+        "quote": "Awarded: November 8, 2025"
+      }
+    ]
+  },
+  {
+    "administrator": null,
+    "programme": null,
+    "instrument": "grant",
+    "resultsEvidence": null,
+    "published": "2026-11-28",
+    "lastChecked": "2026-11-28",
+    "reviewDue": "2027-05-28",
+    "countries": [],
+    "minerals": [],
+    "issues": [
+      "value-sharing"
+    ],
+    "funder": "hewlett",
+    "id": "hewlett-acf-2025",
+    "title": "Hewlett Foundation grant to the African Climate Foundation for its critical minerals strategy",
+    "shortTitle": "African Climate Foundation grant",
+    "recipient": "african-climate-foundation",
+    "period": {
+      "start": "2025-11",
+      "end": null
+    },
+    "awarded": "2025-11-04",
+    "termMonths": 36,
+    "funderStatus": "Active",
+    "amount": {
+      "value": 2000000,
+      "currency": "USD",
+      "basis": "award",
+      "reported": []
+    },
+    "activity": "Support for a regranter's critical minerals strategy: national efforts on critical minerals and green industrial policy, regional cooperation and community benefits.",
+    "geography": "Africa",
+    "relevance": "direct",
+    "intendedOutcomes": "National critical-minerals and green industrial policy, regional cooperation and community benefits, as stated.",
+    "onwardGranting": "The recipient is described as a regranter, so part of this money is likely to be passed on to other organisations. Those onward grants are not recorded here.",
+    "sources": [
+      "hewlett-grants-minerals"
+    ],
+    "passages": [
+      {
+        "source": "hewlett-grants-minerals",
+        "quote": "for responsible and equitable sourcing of minerals for energy transition"
+      },
+      {
+        "source": "hewlett-grants-minerals",
+        "quote": "Awarded: November 4, 2025"
+      }
+    ]
+  },
+  {
+    "administrator": null,
+    "programme": null,
+    "instrument": "grant",
+    "resultsEvidence": null,
+    "published": "2026-11-28",
+    "lastChecked": "2026-11-28",
+    "reviewDue": "2027-05-28",
+    "countries": [],
+    "minerals": [],
+    "issues": [],
+    "funder": "hewlett",
+    "id": "hewlett-climateworks-2025",
+    "title": "Hewlett Foundation grant to ClimateWorks Foundation for its minerals programme",
+    "shortTitle": "ClimateWorks minerals grant",
+    "recipient": "climateworks",
+    "period": {
+      "start": "2025-10",
+      "end": null
+    },
+    "awarded": "2025-10-14",
+    "termMonths": 24,
+    "funderStatus": "Active",
+    "amount": {
+      "value": 1600000,
+      "currency": "USD",
+      "basis": "award",
+      "reported": []
+    },
+    "activity": "Support for the Minerals for the Energy Transition strategy: responsible minerals supply for clean technologies and global cooperation.",
+    "geography": "Not stated",
+    "relevance": "direct",
+    "intendedOutcomes": "Reliable access to responsible minerals supply and stronger global cooperation, as stated.",
+    "onwardGranting": "The recipient is itself a grant-maker; its minerals programme works through grantees. This is a funder funding a funder.",
+    "sources": [
+      "hewlett-grants-minerals"
+    ],
+    "passages": [
+      {
+        "source": "hewlett-grants-minerals",
+        "quote": "for Minerals for the Energy Transition Program"
+      },
+      {
+        "source": "hewlett-grants-minerals",
+        "quote": "Awarded: October 14, 2025"
+      }
+    ]
+  },
+  {
+    "administrator": null,
+    "programme": null,
+    "instrument": "grant",
+    "resultsEvidence": null,
+    "published": "2026-11-28",
+    "lastChecked": "2026-11-28",
+    "reviewDue": "2027-05-28",
+    "countries": [],
+    "minerals": [],
+    "issues": [
+      "water-climate-risk"
+    ],
+    "funder": "hewlett",
+    "id": "hewlett-csp-2025",
+    "title": "Hewlett Foundation grant to Conservation Science Partners for critical minerals mapping",
+    "shortTitle": "Minerals mapping grant",
+    "recipient": "conservation-science-partners",
+    "period": {
+      "start": "2025-10",
+      "end": null
+    },
+    "awarded": "2025-10-07",
+    "termMonths": 24,
+    "funderStatus": "Active",
+    "amount": {
+      "value": 500000,
+      "currency": "USD",
+      "basis": "award",
+      "reported": []
+    },
+    "activity": "Research and best practice on critical minerals mining that also protects biodiversity and cultural resources, with mapping and convening.",
+    "geography": "Not stated",
+    "relevance": "direct",
+    "intendedOutcomes": "Best practices for critical minerals mining that protect biodiversity and cultural resources.",
+    "sources": [
+      "hewlett-grants-minerals"
+    ],
+    "passages": [
+      {
+        "source": "hewlett-grants-minerals",
+        "quote": "for critical minerals mapping and convening project"
+      },
+      {
+        "source": "hewlett-grants-minerals",
+        "quote": "Awarded: October 7, 2025"
+      }
+    ]
+  },
+  {
+    "administrator": null,
+    "programme": null,
+    "instrument": "grant",
+    "resultsEvidence": null,
+    "published": "2026-11-28",
+    "lastChecked": "2026-11-28",
+    "reviewDue": "2027-05-28",
+    "countries": [],
+    "minerals": [],
+    "issues": [],
+    "funder": "hewlett",
+    "id": "hewlett-stimson-2025",
+    "title": "Hewlett Foundation grant to the Stimson Center on minerals supply chains",
+    "shortTitle": "Stimson minerals grant",
+    "recipient": "stimson",
+    "period": {
+      "start": "2025-11",
+      "end": null
+    },
+    "awarded": "2025-11-06",
+    "termMonths": 18,
+    "funderStatus": "Active",
+    "amount": {
+      "value": 350000,
+      "currency": "USD",
+      "basis": "award",
+      "reported": []
+    },
+    "activity": "A cross-regional, cross-sectoral project to build consensus for policies on a safer, cleaner and more resilient minerals supply chain.",
+    "geography": "Cross-regional",
+    "relevance": "direct",
+    "intendedOutcomes": "Policy consensus on safer, cleaner and more resilient minerals supply chains.",
+    "sources": [
+      "hewlett-grants-minerals"
+    ],
+    "passages": [
+      {
+        "source": "hewlett-grants-minerals",
+        "quote": "for Minerals for a New Industrial Age"
+      },
+      {
+        "source": "hewlett-grants-minerals",
+        "quote": "Awarded: November 6, 2025"
+      }
+    ]
+  },
+  {
+    "administrator": null,
+    "programme": null,
+    "instrument": "grant",
+    "resultsEvidence": null,
+    "published": "2026-11-28",
+    "lastChecked": "2026-11-28",
+    "reviewDue": "2027-05-28",
+    "countries": [],
+    "minerals": [],
+    "issues": [
+      "accountability-remedy"
+    ],
+    "funder": "hewlett",
+    "id": "hewlett-irma-2025",
+    "title": "Hewlett Foundation general operating support to IRMA",
+    "shortTitle": "IRMA operating support",
+    "recipient": "irma",
+    "period": {
+      "start": "2025-11",
+      "end": null
+    },
+    "awarded": "2025-11-04",
+    "termMonths": 24,
+    "funderStatus": "Active",
+    "amount": {
+      "value": 400000,
+      "currency": "USD",
+      "basis": "award",
+      "reported": []
+    },
+    "activity": "General operating support for an independent mining assurance standard covering the impacts of industrial-scale mines.",
+    "geography": "Global",
+    "relevance": "direct",
+    "intendedOutcomes": "Not project-specific: general operating support.",
+    "sources": [
+      "hewlett-grants-mining"
+    ],
+    "passages": [
+      {
+        "source": "hewlett-grants-mining",
+        "quote": "Initiative for Responsible Mining Assurance"
+      },
+      {
+        "source": "hewlett-grants-mining",
+        "quote": "Awarded: November 4, 2025"
+      }
+    ]
+  },
+  {
+    "administrator": null,
+    "programme": null,
+    "instrument": "grant",
+    "resultsEvidence": null,
+    "published": "2026-11-28",
+    "lastChecked": "2026-11-28",
+    "reviewDue": "2027-05-28",
+    "countries": [],
+    "minerals": [],
+    "issues": [
+      "value-sharing"
+    ],
+    "funder": "hewlett",
+    "id": "hewlett-wcs-2024",
+    "title": "Hewlett Foundation grant to the Wildlife Conservation Society on community benefit in mining standards",
+    "shortTitle": "Community benefit standards grant",
+    "recipient": "wcs",
+    "period": {
+      "start": "2024-09",
+      "end": null
+    },
+    "awarded": "2024-09-28",
+    "termMonths": 12,
+    "funderStatus": "Closed",
+    "amount": {
+      "value": 200000,
+      "currency": "USD",
+      "basis": "award",
+      "reported": []
+    },
+    "activity": "Engagement with the Chinese mining sector to improve and incorporate community benefit into country and corporate standards.",
+    "geography": "Not stated",
+    "relevance": "direct",
+    "intendedOutcomes": "Community benefit incorporated into country and corporate standards.",
+    "sources": [
+      "hewlett-grants-mining"
+    ],
+    "passages": [
+      {
+        "source": "hewlett-grants-mining",
+        "quote": "for engagement with Chinese mining sector to improve and incorporate community benefit into country and corporate standards"
+      },
+      {
+        "source": "hewlett-grants-mining",
+        "quote": "Awarded: September 28, 2024"
+      }
+    ]
+  },
+  {
+    "administrator": null,
+    "programme": null,
+    "instrument": "grant",
+    "resultsEvidence": null,
+    "published": "2026-11-28",
+    "lastChecked": "2026-11-28",
+    "reviewDue": "2027-05-28",
+    "countries": [],
+    "minerals": [],
+    "issues": [],
+    "funder": "hewlett",
+    "id": "hewlett-rjn-2024",
+    "title": "Hewlett Foundation grant to Resource Justice Network on transition minerals",
+    "shortTitle": "Resource Justice Network grant",
+    "recipient": "resource-justice-network",
+    "period": {
+      "start": "2024-09",
+      "end": null
+    },
+    "awarded": "2024-09-28",
+    "termMonths": 12,
+    "funderStatus": "Closed",
+    "amount": {
+      "value": 50000,
+      "currency": "USD",
+      "basis": "award",
+      "reported": []
+    },
+    "activity": "Building civil society understanding of transition minerals with Chinese stakeholders in Africa.",
+    "geography": "Africa",
+    "relevance": "direct",
+    "intendedOutcomes": "Greater civil society understanding of transition minerals with Chinese stakeholders.",
+    "sources": [
+      "hewlett-grants-minerals"
+    ],
+    "passages": [
+      {
+        "source": "hewlett-grants-minerals",
+        "quote": "for building civil society understanding on transition minerals with Chinese stakeholders in Africa"
+      },
+      {
+        "source": "hewlett-grants-minerals",
+        "quote": "Awarded: September 28, 2024"
+      }
+    ]
   }
 ]

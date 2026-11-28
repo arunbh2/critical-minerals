@@ -37,7 +37,7 @@
     "issues": [
       "accountability-remedy"
     ],
-    "lastChecked": "2026-11-21",
+    "lastChecked": "2026-11-28",
     "id": "eiti-kazakhstan-independent-administrator-2026",
     "title": "Independent Administrator for Kazakhstan EITI reporting, financial years 2025 and 2026",
     "shortTitle": "EITI Kazakhstan administrator",
@@ -67,13 +67,13 @@
         "quote": "The following opportunities are currently open for applications or bids."
       }
     ],
-    "reviewDue": "2026-11-28"
+    "reviewDue": "2026-12-05"
   },
   {
     "programme": "dutch-diamonds-partnerships",
     "administrator": null,
     "instrument": "grant",
-    "relevance": "adjacent",
+    "relevance": "direct",
     "opens": {
       "date": "2026-12-07",
       "time": "09:00",
@@ -101,7 +101,8 @@
     "questions": [
       "The source labels these winter times CEST (UTC+02:00); Dutch winter time is normally CET (UTC+01:00). We show the times as stated.",
       "The source says dates moved later than planned and may change again.",
-      "Whether a mineral-related project would qualify is not established."
+      "How RVO defines \"CRM\" for this programme, and whether a given mineral project qualifies, is not established.",
+      "The Dutch partner-country page shows an \"open for applications\" label; the English programme page says temporarily closed. We follow the programme page."
     ],
     "roleFamilies": [],
     "seniority": null,
@@ -109,25 +110,28 @@
     "remote": null,
     "duration": null,
     "workAuthorisation": null,
-    "countries": [],
+    "countries": [
+      "india"
+    ],
     "minerals": [],
     "issues": [
       "water-climate-risk"
     ],
-    "lastChecked": "2026-11-21",
+    "lastChecked": "2026-11-28",
     "id": "dutch-diamonds-partnerships-2026-27",
     "title": "Dutch Diamonds Partnerships: application round 2026–27",
     "shortTitle": "DDP application round",
     "type": "grant",
     "organisation": "rvo",
-    "summary": "An expected application window for partnership subsidies of €500,000 to €3 million on water security, food security and sustainable market development. Minerals are not a named theme.",
+    "summary": "An expected application window for partnership subsidies of €500,000 to €3 million. Critical raw materials (CRM) are an eligible sector under sustainable market development for India and South Africa, not for Indonesia.",
     "status": "forecast",
     "statusBasis": "The page says \"Temporarily closed for application\" and gives start and end dates for the window.",
     "eligibleApplicants": "Partnerships led by an organisation registered, or with a branch, in the Netherlands, including at least one Dutch business and one local partner.",
     "applicantLocation": "Lead applicant in the Netherlands",
     "beneficiaryGeography": "Low- and middle-income partner countries",
     "sources": [
-      "rvo-ddp"
+      "rvo-ddp",
+      "rvo-ddp-countries"
     ],
     "passages": [
       {
@@ -141,9 +145,14 @@
       {
         "source": "rvo-ddp",
         "quote": "Monday 15 February 2027"
+      },
+      {
+        "source": "rvo-ddp-countries",
+        "quote": "Landbouw, tuinbouw, afvalmanagement, CRM",
+        "translation": "India: agriculture, horticulture, waste management, CRM"
       }
     ],
-    "reviewDue": "2026-12-01"
+    "reviewDue": "2026-12-08"
   },
   {
     "programme": "a2d-facility",
@@ -350,5 +359,77 @@
       }
     ],
     "reviewDue": "2027-02-21"
+  },
+  {
+    "id": "eiti-validation-consultant-pool-2026",
+    "title": "Consultants to support the EITI International Secretariat's Validation work",
+    "shortTitle": "EITI Validation consultants",
+    "summary": "The EITI International Secretariat is forming a pool of consultants under a framework agreement. Each assignment covers one country Validation: 15 to 25 desk-based days over six to eight months.",
+    "type": "individual-consultancy",
+    "organisation": "eiti",
+    "programme": null,
+    "administrator": null,
+    "instrument": "contract",
+    "relevance": "adjacent",
+    "status": "open",
+    "statusBasis": "Listed under \"Current opportunities\", which the page describes as \"currently open for applications or bids\".",
+    "eligibleApplicants": "Individual consultants with English and at least one other language used in EITI countries, knowledge of the EITI Standard, and expertise in evaluation, financial or economic analysis, accounting, public policy or anti-corruption.",
+    "applicantLocation": "Not stated",
+    "beneficiaryGeography": "EITI implementing countries",
+    "exclusions": null,
+    "funding": null,
+    "fee": "Not disclosed. Applicants state their own daily rate in US dollars, by separate email.",
+    "partnership": null,
+    "coFinancing": null,
+    "opens": null,
+    "deadline": {
+      "date": "2026-12-31",
+      "time": null,
+      "utcOffset": null,
+      "stated": "complete all three steps by 31 December 2026"
+    },
+    "published": null,
+    "applicationSteps": "Complete the online application form, email a CV of up to four pages, and send a daily rate in a separate email, as set out on the source page.",
+    "documents": "Online form; CV (maximum four pages) showing competence in an additional language; daily rate in USD.",
+    "questions": [
+      "Inclusion in the pool does not guarantee any assignment, according to the source.",
+      "The closing time and timezone are not stated.",
+      "Relevance to minerals: Validation covers the whole extractive sector, including oil and gas."
+    ],
+    "roleFamilies": [
+      "policy-governance",
+      "research-data"
+    ],
+    "seniority": "Experienced consultant",
+    "location": "Desk-based",
+    "remote": "The work is described as desk-based, with virtual consultations. Location restrictions are not stated.",
+    "duration": "15 to 25 consultancy days per assignment, over 6 to 8 months",
+    "workAuthorisation": "Not stated",
+    "lifecycle": [],
+    "countries": [],
+    "minerals": [],
+    "issues": [
+      "accountability-remedy"
+    ],
+    "sources": [
+      "eiti-validation-pool-2026",
+      "eiti-consultancies"
+    ],
+    "passages": [
+      {
+        "source": "eiti-validation-pool-2026",
+        "quote": "Each assignment relates to one Validation and is expected to take 15–25 consultancy days over 6–8 months."
+      },
+      {
+        "source": "eiti-validation-pool-2026",
+        "quote": "complete all three steps by 31 December 2026"
+      },
+      {
+        "source": "eiti-validation-pool-2026",
+        "quote": "It does not constitute accreditation, certification or endorsement by the EITI, and it does not guarantee any assignment."
+      }
+    ],
+    "lastChecked": "2026-11-28",
+    "reviewDue": "2026-12-05"
   }
 ]

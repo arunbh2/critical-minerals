@@ -145,7 +145,7 @@
     "id": "dutch-diamonds-partnerships",
     "title": "Dutch Diamonds Partnerships (DDP)",
     "shortTitle": "Dutch Diamonds Partnerships",
-    "summary": "Dutch subsidy programme for public-private partnerships on water security, food security and sustainable market development in low- and middle-income countries. Minerals are not a named theme.",
+    "summary": "Dutch subsidy programme for public-private partnerships in low- and middle-income countries. Its sustainable market development theme lists critical raw materials (CRM) as an eligible sector for India and South Africa, but not for Indonesia.",
     "funders": [
       "nl-mfa"
     ],
@@ -155,19 +155,25 @@
     "instruments": [
       "grant"
     ],
-    "relevance": "adjacent",
-    "lifecycle": [],
+    "relevance": "direct",
+    "lifecycle": [
+      "exploration-extraction",
+      "processing-refining",
+      "collection-recycling"
+    ],
     "themes": [
       "community-development"
     ],
     "geography": "Low- and middle-income partner countries",
-    "countries": [],
+    "countries": [
+      "india"
+    ],
     "minerals": [],
     "issues": [
       "water-climate-risk"
     ],
     "objectives": "Sustainable, climate-friendly change in water and food sectors and market development in other sectors and value chains.",
-    "mineralScope": "Not a named theme. The sustainable market development theme covers specific sectors and value chains linked to partner countries; whether any mineral chain qualifies is not established.",
+    "mineralScope": "The partner-country table for the sustainable market development theme (€21 million) lists CRM for India (alongside agriculture, horticulture and waste management) and for South Africa (alongside horticulture and green hydrogen). Indonesia's entries are horticulture and palm oil. The Global Gateway route also covers the Lobito Corridor (Angola, the Democratic Republic of the Congo, Zambia).",
     "envelope": {
       "value": 51000000,
       "currency": "EUR",
@@ -184,10 +190,11 @@
     "exclusions": null,
     "accessRoute": "Application window expected from 7 December 2026 to 15 February 2027, according to the source. The source says it is temporarily closed until then.",
     "programmeStatus": "active",
-    "whyItMatters": "Included to show a common trap: a large, well-run programme with an upcoming window, but no stated mineral purpose.",
-    "notEstablished": "That a mineral-related project would be eligible.",
+    "whyItMatters": "The programme overview never mentions minerals; the eligibility detail does. A partnership on critical raw materials in India or South Africa has a route here that the headline description hides.",
+    "notEstablished": "That any particular project qualifies, how RVO interprets \"CRM\" for this programme, or that applications are open. The country page carries an \"open for applications\" label while the main programme page says it is temporarily closed; we follow the main page.",
     "sources": [
-      "rvo-ddp"
+      "rvo-ddp",
+      "rvo-ddp-countries"
     ],
     "passages": [
       {
@@ -197,10 +204,25 @@
       {
         "source": "rvo-ddp",
         "quote": "Temporarily closed for application"
+      },
+      {
+        "source": "rvo-ddp-countries",
+        "quote": "Landbouw, tuinbouw, afvalmanagement, CRM",
+        "translation": "India: agriculture, horticulture, waste management, CRM"
+      },
+      {
+        "source": "rvo-ddp-countries",
+        "quote": "Tuinbouw, groene waterstof, CRM",
+        "translation": "South Africa: horticulture, green hydrogen, CRM"
+      },
+      {
+        "source": "rvo-ddp-countries",
+        "quote": "Tuinbouw (open en bedekte teelt en zaadsector ontwikkeling), palmolie",
+        "translation": "Indonesia: horticulture (open and covered cultivation and seed-sector development), palm oil"
       }
     ],
-    "lastChecked": "2026-11-21",
-    "reviewDue": "2026-12-05",
+    "lastChecked": "2026-11-28",
+    "reviewDue": "2026-12-08",
     "published": "2026-11-21"
   },
   {
@@ -385,5 +407,64 @@
     "lastChecked": "2026-11-21",
     "reviewDue": "2027-02-21",
     "published": "2026-11-21"
+  },
+  {
+    "id": "semesta",
+    "title": "Supporting Environmentally-friendly Mineral Extraction and Sustainable Trade in Agriculture (SEMESTA)",
+    "shortTitle": "SEMESTA, Indonesia",
+    "published": "2026-11-28",
+    "summary": "An FCDO programme in Indonesia that supports sustainable commodity standards and aims to establish a national system for other strategic commodities, including nickel. Implemented by IISD, UNDP and an Indonesian company.",
+    "funders": [
+      "fcdo"
+    ],
+    "administrators": [],
+    "instruments": [
+      "technical-assistance"
+    ],
+    "relevance": "direct",
+    "lifecycle": [
+      "exploration-extraction"
+    ],
+    "themes": [
+      "governance"
+    ],
+    "geography": "Indonesia",
+    "countries": [
+      "indonesia"
+    ],
+    "minerals": [
+      "nickel"
+    ],
+    "issues": [
+      "water-climate-risk",
+      "accountability-remedy"
+    ],
+    "objectives": "Decouple commodity production from deforestation by strengthening Indonesia's commodity standards and licensing.",
+    "mineralScope": "Supporting the establishment of a national system for other strategic commodities, including nickel.",
+    "envelope": null,
+    "perAward": null,
+    "period": null,
+    "applicants": null,
+    "exclusions": null,
+    "accessRoute": "None. Delivered through implementing organisations named in the programme record.",
+    "programmeStatus": "active",
+    "whyItMatters": "One of few donor programmes found that names nickel in Indonesia directly. It works through standards and licensing, which shape what companies must disclose and prove.",
+    "notEstablished": "The budget, the share for nickel versus timber and palm oil, the start and end dates, and any community or worker component. The programme record's budget figures were not read.",
+    "implementers": [
+      "iisd",
+      "undp"
+    ],
+    "implementerNote": "The record also lists an Indonesian company and a cost line as implementing entries; they are not profiled here.",
+    "sources": [
+      "devtracker-semesta"
+    ],
+    "passages": [
+      {
+        "source": "devtracker-semesta",
+        "quote": "establish national system for other strategic commodities, including nickel"
+      }
+    ],
+    "lastChecked": "2026-11-28",
+    "reviewDue": "2027-02-28"
   }
 ]

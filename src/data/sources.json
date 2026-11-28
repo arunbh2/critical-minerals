@@ -903,5 +903,71 @@
     "retrieved": "2026-11-21",
     "reuse": "Link and short attributed quotation only.",
     "note": "Course page. Editions, dates and fees change; check the page for the current offer."
+  },
+  {
+    "id": "rvo-ddp-countries",
+    "title": "Partnerlanden Dutch Diamonds Partnerships (DDP)",
+    "publisher": "Rijksdienst voor Ondernemend Nederland (RVO)",
+    "url": "https://www.rvo.nl/subsidies-financiering/partnerlanden-ddp",
+    "type": "official",
+    "published": "2026-09-10",
+    "retrieved": "2026-11-28",
+    "reuse": "Link and short attributed quotation only.",
+    "note": "Dutch-language list of partner countries and the sectors or value chains eligible under each theme. Page states \"De inhoud van deze pagina is gecontroleerd op 10 september 2026\"."
+  },
+  {
+    "id": "eiti-validation-pool-2026",
+    "title": "Consultancy opportunity: Consultants to support the International Secretariat's Validation work",
+    "publisher": "Extractive Industries Transparency Initiative",
+    "url": "https://eiti.org/call-for-proposals/consultancy-opportunity-consultants-support-international-secretariats-validation",
+    "type": "issuer",
+    "published": null,
+    "retrieved": "2026-11-28",
+    "reuse": "Link and short attributed quotation only.",
+    "note": "Official call. Contact details are not reproduced here."
+  },
+  {
+    "id": "hewlett-grants-minerals",
+    "title": "Grants database: search \"minerals\"",
+    "publisher": "William and Flora Hewlett Foundation",
+    "url": "https://hewlett.org/grants/?_grant_search=minerals",
+    "type": "issuer",
+    "published": null,
+    "retrieved": "2026-11-28",
+    "reuse": "Link and short attributed quotation only.",
+    "note": "Funder-reported grants database. Lists grants once reported to and approved by the board."
+  },
+  {
+    "id": "hewlett-grants-mining",
+    "title": "Grants database: search \"mining\"",
+    "publisher": "William and Flora Hewlett Foundation",
+    "url": "https://hewlett.org/grants/?_grant_search=mining",
+    "type": "issuer",
+    "published": null,
+    "retrieved": "2026-11-28",
+    "reuse": "Link and short attributed quotation only.",
+    "note": "Funder-reported grants database."
+  },
+  {
+    "id": "devtracker-emerge",
+    "title": "Ensuring Minerals Enable Responsible Growth and Economic Development (EMERGE), GB-GOV-1-400214",
+    "publisher": "UK Foreign, Commonwealth and Development Office (DevTracker)",
+    "url": "https://devtracker.fcdo.gov.uk/programme/GB-GOV-1-400214/summary",
+    "type": "official",
+    "published": null,
+    "retrieved": "2026-11-28",
+    "reuse": "Link and short attributed quotation only.",
+    "note": "Official aid-transparency record of the programme."
+  },
+  {
+    "id": "devtracker-semesta",
+    "title": "Supporting Environmentally-friendly Mineral Extraction and Sustainable Trade in Agriculture (SEMESTA), GB-GOV-1-400230",
+    "publisher": "UK Foreign, Commonwealth and Development Office (DevTracker)",
+    "url": "https://devtracker.fcdo.gov.uk/programme/GB-GOV-1-400230/summary",
+    "type": "official",
+    "published": null,
+    "retrieved": "2026-11-28",
+    "reuse": "Link and short attributed quotation only.",
+    "note": "Official aid-transparency record of the programme. Budget figures load separately and were not read."
   }
 ]
